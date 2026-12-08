@@ -1,7 +1,33 @@
-# Release permission pending
+# Licensing and third-party materials
 
-This is a candidate package for author review, not a declaration of an open-source license. The research authors must agree on the license for their original code and release permissions for the derived evidence. Do not interpret the absence of a license as permission for third-party redistribution.
+Original author-owned software is licensed under the
+MIT License in LICENSE.
 
-DeepB3P, B3BPFN, ESM2, TabPFN and other external dependencies retain their own terms. No third-party model weights or full upstream dataset repositories are bundled. Check upstream licenses, attribution conditions and the permissibility of releasing the derived labels, hashed identifiers, splits, predictions and sequence-related statistics before making the GitHub repository public. Hashes are not anonymization. Historical code and records may retain author-side filesystem paths. The package was screened for common credential-like patterns, not formally cleared for privacy or licensing. Authors should review the historical scripts and metadata before release.
+Third-party materials are not covered by this license.
 
-Replace this file with an approved code license and third-party notices as appropriate. Do not apply an author-selected license to upstream materials whose rights are not held by the authors.
+## External resources
+
+- DeepB3P: https://github.com/GreatChenLab/deepB3P
+- B3BPFN: https://github.com/Carsonn-Liu/B3BPFN
+- ESM2: https://huggingface.co/facebook/esm2_t33_650M_UR50D
+- TabPFN: https://github.com/PriorLabs/TabPFN
+
+## TabPFN V2.6
+
+The checkpoint is subject to the Prior Labs
+TABPFN-2.6 Non-Commercial License:
+
+https://huggingface.co/Prior-Labs/tabpfn_2_6/blob/main/LICENSE
+
+Model outputs are subject to its non-commercial use
+restrictions. No third-party model weights are distributed.
+
+## Redistribution
+
+Public availability of upstream datasets does not
+automatically grant unrestricted redistribution rights.
+
+Derived data, identifiers, labels and numerical evidence
+remain subject to applicable upstream terms. Redistribution
+clearance for these materials must be confirmed separately
+from the authors' approval of the original research code.

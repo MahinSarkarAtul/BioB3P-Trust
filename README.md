@@ -2,7 +2,7 @@
 
 Research code and numerical evidence for *Leakage-audited performance and reliability evaluation of blood–brain barrier-penetrating peptide prediction: BioB3P-Trust*.
 
-The study evaluates frozen ESM2-650M embeddings and physicochemical descriptors with fold-local mutual-information selection and TabPFN V2.6. It examines leakage, class imbalance, operating policies, calibration, uncertainty and representation controls. This repository is a manuscript release candidate; author and license approvals remain pending.
+The study evaluates frozen ESM2-650M embeddings and physicochemical descriptors with fold-local mutual-information selection and TabPFN V2.6. It examines leakage, class imbalance, operating policies, calibration, uncertainty and representation controls. The authors have approved release of the research repository. Original author-owned software is licensed under the MIT License. Third-party materials retain their respective terms.
 
 ## Verify the results
 
@@ -62,4 +62,4 @@ Third-party weights, raw datasets and certain local binary artifacts are not inc
 
 ## Release and citation
 
-Review [licensing](LICENSE_PENDING.md) and the [release checklist](RELEASE_CHECKLIST.md) before public distribution. Citation metadata will be finalized after author approval. The repository does not claim a journal DOI or full end-to-end reproduction from a clean clone.
+Original author-owned software is available under the [MIT License](LICENSE). See the [third-party licensing notices](LICENSE_PENDING.md) and [release checklist](RELEASE_CHECKLIST.md). Citation metadata will be finalized with the manuscript. The repository does not claim a journal DOI or full end-to-end reproduction from a clean clone.
