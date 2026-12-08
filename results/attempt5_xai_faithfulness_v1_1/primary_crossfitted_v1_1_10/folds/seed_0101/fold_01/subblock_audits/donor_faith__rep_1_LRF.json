@@ -1,0 +1,19 @@
+{
+  "block": "donor_faith",
+  "block_key": "rep_1_LRF",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/donor_faith__rep_1_LRF.csv",
+  "data_sha256": "f453c9249f870101cfeb54893efbd526a9394f7d55f9ec3a422396f026800742",
+  "donor_rep": 1,
+  "elapsed_seconds": 495.8964636325836,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "95abe3056d5e3e6729c3cd7357b38df809a6f3715086606868875e78faa76cf8",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 429,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "strategy": "LRF",
+  "subblock_audit_payload_sha256": "c06e8562761c7e7d1fab6326b611aebc5eb74c9a4538224bea9cbeccec3ac969",
+  "version": "1.1.10"
+}

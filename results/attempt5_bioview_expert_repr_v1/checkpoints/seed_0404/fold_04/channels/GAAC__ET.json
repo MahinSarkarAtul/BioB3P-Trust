@@ -1,0 +1,53 @@
+{
+  "channel": "GAAC__ET",
+  "fingerprint": "2ac008aae398e560e659f760837d8003b5c70c0cbad5121a5d7e93c8409e6651",
+  "inner_done": [
+    1,
+    1,
+    1
+  ],
+  "inner_meta": [
+    {
+      "dimension": 5,
+      "inner_fold": 1,
+      "model_seed": 575022961,
+      "train_index_sha256": "455a42afbc125907c1ffc5d71aa63dc7d0c48571cf66e1d41b1bfd596681497e",
+      "train_rows": 3798,
+      "val_index_sha256": "948298b1d4135f3f21e3dbe95461afe894697666d8ca6e881055d734130b24a6",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 5,
+      "inner_fold": 2,
+      "model_seed": 264461156,
+      "train_index_sha256": "0af1acb0320552b6308745b13b54f32ac6226fef09acd994100a93cb6bf2fb56",
+      "train_rows": 3798,
+      "val_index_sha256": "980eb88bfa07c51024be4221ccf11e96eff3ef65f6890bc01a21c7d2445e63c7",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 5,
+      "inner_fold": 3,
+      "model_seed": 1973758743,
+      "train_index_sha256": "3a61da38b6bbea3cd1f0fbc854d4ecc719cc181770eb7aba6da5da46f3310d20",
+      "train_rows": 3798,
+      "val_index_sha256": "59e46bc1a88ef2d47ff91f2a887449656b489e68091058bbb4a617eef836bddd",
+      "val_rows": 1899
+    }
+  ],
+  "outer_done": 1,
+  "outer_fold": 4,
+  "outer_meta": {
+    "dimension": 5,
+    "model_seed": 520086084,
+    "train_index_sha256": "073f6071084f1d7454c43152385d0be84621e65fec48f5512d1a4f8450265f05",
+    "train_rows": 5697,
+    "val_index_sha256": "801351625c2f2e4fd5d07924a10e8b2f65827242df27fa2396288eaa1efa0a3a",
+    "val_rows": 1424
+  },
+  "seed": 404,
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "state_npz_sha256": "2b361abb51b79b656a264b225634a86ac67f5aa0ef042753793e695f79b8710a",
+  "status": "COMPLETE",
+  "version": "1.0.0"
+}

@@ -1,0 +1,79 @@
+{
+  "completed_local": "2026-08-26T17:56:45+06:00",
+  "decision": "PROMOTE_D1_TARGET_PRIOR_POLICY",
+  "execution_lock_sha256": "97244bc8a3ffc6e3ecc3826f33da74a530ddc20b520b19013f22bfbe7efdf2c9",
+  "fold_evaluations": 25,
+  "fold_level_descriptive": {
+    "D0_balanced_accuracy": {
+      "mean": 0.7395166693071996,
+      "sd": 0.027104277960250438
+    },
+    "D0_sensitivity": {
+      "mean": 0.48393009377664115,
+      "sd": 0.05606325477799934
+    },
+    "D0_specificity": {
+      "mean": 0.995103244837758,
+      "sd": 0.003199547610170787
+    },
+    "D0_target_mcc": {
+      "mean": 0.5574390337019699,
+      "sd": 0.04105667688276203
+    },
+    "D0_threshold": {
+      "mean": 0.43979999999999997,
+      "sd": 0.08235441700358276
+    },
+    "D1_balanced_accuracy": {
+      "mean": 0.8515623656157345,
+      "sd": 0.021218432333882563
+    },
+    "D1_sensitivity": {
+      "mean": 0.8146291560102301,
+      "sd": 0.05848100107627611
+    },
+    "D1_specificity": {
+      "mean": 0.888495575221239,
+      "sd": 0.032779800475586936
+    },
+    "D1_target_mcc": {
+      "mean": 0.707366763669491,
+      "sd": 0.03932593287365097
+    },
+    "D1_target_mcc_losses_or_ties": 0,
+    "D1_target_mcc_wins": 25,
+    "D1_threshold": {
+      "mean": 0.05758726790547371,
+      "sd": 0.01671494234937221
+    },
+    "delta_target_mcc_D1_minus_D0": {
+      "mean": 0.14992772996752113,
+      "sd": 0.04077771161721472
+    }
+  },
+  "integrity": {
+    "combined_oof_records": 35605,
+    "historical_D0_thresholds_rederived_exactly": 25,
+    "inner_oof_complete_folds": 25,
+    "official_prediction_records": 35605
+  },
+  "interpretation_guardrail": "This is development-only nested decision-policy evidence. It does not estimate or imply the protected 85+85 benchmark MCC.",
+  "model_training_performed": false,
+  "promotion_rule": {
+    "consistency": "D1 target-prior MCC must exceed D0 in at least 4 of 5 seed-level pooled OOF evaluations",
+    "interpretation": "promotion changes only the balanced-target decision policy; it is not evidence of protected-test improvement",
+    "primary": "mean seed-level D1 minus D0 target-prior MCC must be > 0"
+  },
+  "protected_test_loaded": false,
+  "seed_evaluations": 5,
+  "seed_level_pooled": {
+    "D1_target_mcc_seed_losses_or_ties": 0,
+    "D1_target_mcc_seed_wins": 5,
+    "mean_delta_target_mcc_D1_minus_D0": 0.1484147809382534
+  },
+  "stage": "ATTEMPT5_T4_TARGET_PRIOR_DECISION_AUDIT",
+  "status": "PASS",
+  "summary_sha256": "965c5b25be4c8aca561bf136f7adf19daa7cb7be1f4d656cfe89efba82b6ab01",
+  "target_positive_prior": 0.5,
+  "version": "1.0"
+}

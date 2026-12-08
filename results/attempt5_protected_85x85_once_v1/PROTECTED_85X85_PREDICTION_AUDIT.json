@@ -1,0 +1,56 @@
+{
+  "completed_local": "2026-08-30T18:21:10+06:00",
+  "deployment_lock_payload_sha256": "7c6134e8200e2b5734c1228cdaa05f2fd8f8c39e23c7aaa9c53d23d00662087b",
+  "feature_matrix_sha256": "e728ea48376c4acc12dfc8a8de42ec161ad2ae55d056418d9c353069de8878f2",
+  "final_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+  "post_result_model_change_allowed": false,
+  "prediction_csv_sha256": "d9f0db67c890988e60ad908be9552eb45f3990ce8602319d5c6b7fd3a459aae2",
+  "probability_aggregation": "arithmetic mean",
+  "protected_prediction_event": "ONE_TIME_FROZEN_EVENT",
+  "protected_tuning_performed": false,
+  "rows": 170,
+  "seed_artifacts": {
+    "101": {
+      "mix_seed": 1370998825,
+      "model_seed": 1627438100,
+      "preprocessor_sha256": "4b499c6e6c1fb247301ab04434e0bd170c27483201b7bc34726a8ff0f47e575c",
+      "train_permutation_sha256": "a6561c822464eb7049c997443e65f0627bc7b9864b699d278682158ea7c5be3a"
+    },
+    "202": {
+      "mix_seed": 1954645194,
+      "model_seed": 1470518688,
+      "preprocessor_sha256": "6227a374e4cd67315b039e9d4f860db83723f4182f287a49610fa413acdcd7d1",
+      "train_permutation_sha256": "1dddb920b7a57fcecb731ceda9c2677a1c5341eebd8fcde020b0206ea3c38d73"
+    },
+    "303": {
+      "mix_seed": 1696742861,
+      "model_seed": 1095085965,
+      "preprocessor_sha256": "8a255f3a9124db8bea7acbebf29ed44c30bd432ae8fb2509381e8598578c939c",
+      "train_permutation_sha256": "3285a763e9c0781d1496d2dc460e97a298fffc0ea7d341095b3083a80dfa4a6e"
+    },
+    "404": {
+      "mix_seed": 656844520,
+      "model_seed": 15483252,
+      "preprocessor_sha256": "76666882421e45867b9ff1e56c6580b8b44062a1a736818efa854f5e674831db",
+      "train_permutation_sha256": "7c66cb277fe42121c804c74f45a6b330bda5492e9e2669843dfb81090ba51872"
+    },
+    "505": {
+      "mix_seed": 859107962,
+      "model_seed": 1800157561,
+      "preprocessor_sha256": "828d9d850943de567586489449be476a7deb23c46ceacacd31a42d31d5e38b80",
+      "train_permutation_sha256": "d000517338ecaa01322bafef0ebc893a288b578e4dccb564e25920bbca753852"
+    }
+  },
+  "seed_models": 5,
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "stage": "attempt5_protected_85x85_once_v1",
+  "status": "PASS",
+  "threshold": 0.050780270248651505,
+  "threshold_hex": "0x1.9ffdf20000000p-5"
+}

@@ -1,0 +1,12 @@
+torch	2.7.0+cu128
+numpy	1.26.4
+scipy	1.15.2
+scikit-learn	1.7.2
+pandas	2.3.3
+tabpfn	8.4.0
+peft	0.20.0
+accelerate	1.14.0
+huggingface-hub	1.28.0
+tokenizers	0.23.1
+transformers	5.16.0.dev0
+safetensors	0.8.0

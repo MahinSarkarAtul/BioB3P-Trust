@@ -1,0 +1,215 @@
+{
+  "D1_primary_reference": {
+    "T4_D1_hard": {
+      "balanced_accuracy": 0.8586875751520342,
+      "fn": 58,
+      "fp": 763,
+      "mcc": 0.43271244091367594,
+      "sensitivity": 0.8299120234604106,
+      "specificity": 0.8874631268436578,
+      "target_mcc": 0.7185661293287454,
+      "tn": 6017,
+      "tp": 283
+    },
+    "class_rescue": {
+      "reference_false_negative_count": 58,
+      "reference_false_negative_rescue_fraction_at_0p5": 0.0,
+      "reference_false_negative_rescued_by_natural_at_0p5": 0,
+      "reference_false_positive_count": 763,
+      "reference_false_positive_rescue_fraction_at_0p5": 0.9554390563564875,
+      "reference_false_positive_rescued_by_natural_at_0p5": 729
+    },
+    "error_overlap": {
+      "both_correct": 6169,
+      "both_wrong": 92,
+      "fraction_of_natural_errors_corrected_by_reference": 0.5874439461883408,
+      "fraction_of_reference_errors_corrected_by_natural_at_0p5": 0.8879415347137637,
+      "natural_errors": 223,
+      "natural_only_correct_reference_rescue": 729,
+      "reference_errors": 821,
+      "reference_only_correct": 131
+    },
+    "natural_hard_at_0p5": {
+      "balanced_accuracy": 0.7217590550091264,
+      "fn": 188,
+      "fp": 35,
+      "mcc": 0.5906957819087583,
+      "sensitivity": 0.44868035190615835,
+      "specificity": 0.9948377581120944,
+      "target_mcc": 0.5294584440927911,
+      "tn": 6745,
+      "tp": 153
+    },
+    "oracle_headroom_target_mcc": 0.11780505888032988
+  },
+  "artifact_sha256": {
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_BOOTSTRAP_95CI.csv": "741c2fe29037c975603293dd9eb836ed0d969ae0183ee18d4d4d442e29853e55",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_CLASS_RESCUE.csv": "f051572a75b7de3d3e3440e14d268b829617144045938d54a51fa70778d4b821",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_FOLD_COMPLEMENTARITY.csv": "22308bae8817d3e137de6d4484177d3f1d44dbb16e4ea7fdf78fa73682a07079",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_FOLD_COMPLEMENTARITY.tex": "57066a000d7aa2948c401df55aa690a5adc52b60bacadb5d88d831bc2247c76c",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_POOLED_ERROR_OVERLAP.csv": "c690f68b4ca710a911911e19be0b97e2c7016e79f2977af313e451fdf87a4709",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_POOLED_HARD_METRICS.csv": "af7f4fe97f336d45dc3b0a959e4173e085b5f9d087ece77cfb1e15eee4d236fe",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_POOLED_SCORE_METRICS.csv": "1f1498ab98eba2e0921246a34458e7f1df6ac5b15f6f27921376f95942accf46",
+    "reports/attempt5_raic_v2_stageB5/TABLE_RAIC_STAGEB5_SUPPORT_STRATA.csv": "83bfcfb5430e686e6faa0a10270403857b0b94707340f5c7afa6b1a9045d613b",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_HARD_ERROR_RESCUE.pdf": "bc5540230ab67f93f0d2b105a9555e45cae7068007b3c5c2d59cf948566335df",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_HARD_ERROR_RESCUE.png": "46741f73adbc813622ea0e61e2814b557cfe526b4122c4212dfa62091cc2ce1c",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_HARD_ERROR_RESCUE.svg": "2e720c746c7f1db3d4dac548ea77bf4a409884d1e83586a5f8c53ada81bfa147",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_RESIDUAL_ERROR_AUROC.pdf": "bf06844c16ea2ec4b00f543537ceb417d42dae119fa5c2a4309dd2c553d4d363",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_RESIDUAL_ERROR_AUROC.png": "7f65ddfedbbd16db20a3200657eb79e6658b9adc51e414fcb846e7a7a75db800",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_RESIDUAL_ERROR_AUROC.svg": "260d70f1208437f9cfda17467052668df8244b0c43a6fece939cf49130ece054",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_SUPPORT_STRATUM_COMPLEMENTARITY.pdf": "938db19191bb47393df7aead25b1ea6874b56d8a988d5a29ac5d85a61949102c",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_SUPPORT_STRATUM_COMPLEMENTARITY.png": "b780d5754b4594f565094fcfff8efaf9295a9c51ea13c6090cdbdab5860f07fe",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_SUPPORT_STRATUM_COMPLEMENTARITY.svg": "ee442339b5ab5278ba17d55305450853f9f73f72d68687a4a1c0ce21a69b5e65",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_T4_VS_NATURAL_SCORE_SCATTER.pdf": "850420d01bdcd3da1b8609fa916953866e102121b9cc0320cb06c5ad8a202dc6",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_T4_VS_NATURAL_SCORE_SCATTER.png": "f1203d2b97a65e7b7e7e0fbaeed27d6df9b7d9909e0ec1c862e1a53c2fc9c45a",
+    "reports/attempt5_raic_v2_stageB5/figures/FIG_RAIC_STAGEB5_T4_VS_NATURAL_SCORE_SCATTER.svg": "d46b5a5307011cf01852b3553787cbf993e3e006ceab8af79efa4419292789da",
+    "results/attempt5_raic_v2_stageB5/RAIC_STAGEB5_ALIGNED_OOF.csv": "e001b69700e3a5bba1fdcf2eabd73f1813ec0479aeccce3904c8b2095d2c6f6f"
+  },
+  "bootstrap_95CI": {
+    "d1_error_rescue_fraction_at_0p5": {
+      "lower": 0.8661707690285757,
+      "mean": 0.8877486515406974,
+      "upper": 0.9085531870301059
+    },
+    "natural_AUROC_within_T4_D1_errors": {
+      "lower": 0.17873864509422877,
+      "mean": 0.23137122745966468,
+      "upper": 0.28871994621955077
+    },
+    "oracle_d1_target_mcc_gain": {
+      "lower": 0.10937444871144847,
+      "mean": 0.11765609814813313,
+      "upper": 0.12627754814084247
+    },
+    "oracle_raw_target_mcc_gain": {
+      "lower": 0.029016557139032197,
+      "mean": 0.04708704645333792,
+      "upper": 0.06685298116098524
+    },
+    "raw_error_rescue_fraction_at_0p5": {
+      "lower": 0.12870933521923622,
+      "mean": 0.1807893979289938,
+      "upper": 0.23529411764705882
+    }
+  },
+  "completed_local": "2026-09-01T14:21:27+06:00",
+  "current_paper_boundary": {
+    "next": "XAI/faithfulness regardless of complementarity outcome",
+    "official_predictor": "T4+D1 unchanged",
+    "post_protected_fusion_training": "FORBIDDEN",
+    "protected_reuse": "FORBIDDEN"
+  },
+  "decision": {
+    "checks": {
+      "bootstrap_lower_oracle_D1_target_MCC_headroom": {
+        "operator": ">",
+        "pass": true,
+        "threshold": 0.0,
+        "value": 0.10937444871144847
+      },
+      "bootstrap_lower_residual_AUROC": {
+        "operator": ">",
+        "pass": false,
+        "threshold": 0.5,
+        "value": 0.17873864509422877
+      },
+      "fold_consistency_residual_AUROC": {
+        "operator": ">=",
+        "pass": false,
+        "threshold": 4,
+        "value": 0
+      },
+      "pooled_residual_AUROC": {
+        "operator": ">",
+        "pass": false,
+        "threshold": 0.5,
+        "value": 0.23127852849459934
+      }
+    },
+    "complementarity_signal_supported": false,
+    "decision": "RAG_COMPLEMENTARITY_SIGNAL_NOT_SUPPORTED_CLOSE_RAG_PERFORMANCE_BRANCH",
+    "important_scope": "Analysis-only post-protected result. It cannot authorize fusion, retraining, threshold changes, or replacement of the official T4+D1 protected result.",
+    "next_for_current_paper": "PROCEED_TO_XAI_FAITHFULNESS_WITH_OFFICIAL_T4_D1_UNCHANGED"
+  },
+  "hyperparameter_search": false,
+  "new_model_inference": false,
+  "new_training": false,
+  "official_predictor_changed": false,
+  "outer_folds": 5,
+  "pooled_score_metrics": {
+    "NATURAL_K32": {
+      "auprc": 0.6360036347264615,
+      "auroc": 0.899378022301231
+    },
+    "T4_RAW": {
+      "auprc": 0.6848187045561197,
+      "auroc": 0.9353249163055043
+    }
+  },
+  "predictive_candidate_selection": false,
+  "primary_residual_complementarity": {
+    "bootstrap_95CI": {
+      "lower": 0.17873864509422877,
+      "mean": 0.23137122745966468,
+      "upper": 0.28871994621955077
+    },
+    "fold_AUROC_gt_0p5": 0,
+    "natural_AUROC_within_T4_D1_errors_pooled": 0.23127852849459934,
+    "reference": "T4_D1"
+  },
+  "protected_benchmark_accessed": false,
+  "raw_T4_secondary_reference": {
+    "T4_RAW_hard_at_0p5": {
+      "balanced_accuracy": 0.7370855284215261,
+      "fn": 178,
+      "fp": 26,
+      "mcc": 0.629893169113581,
+      "sensitivity": 0.4780058651026393,
+      "specificity": 0.996165191740413,
+      "target_mcc": 0.5544018066010427,
+      "tn": 6754,
+      "tp": 163
+    },
+    "class_rescue": {
+      "reference_false_negative_count": 178,
+      "reference_false_negative_rescue_fraction_at_0p5": 0.10674157303370786,
+      "reference_false_negative_rescued_by_natural_at_0p5": 19,
+      "reference_false_positive_count": 26,
+      "reference_false_positive_rescue_fraction_at_0p5": 0.6923076923076923,
+      "reference_false_positive_rescued_by_natural_at_0p5": 18
+    },
+    "error_overlap": {
+      "both_correct": 6861,
+      "both_wrong": 167,
+      "fraction_of_natural_errors_corrected_by_reference": 0.25112107623318386,
+      "fraction_of_reference_errors_corrected_by_natural_at_0p5": 0.18137254901960784,
+      "natural_errors": 223,
+      "natural_only_correct_reference_rescue": 37,
+      "reference_errors": 204,
+      "reference_only_correct": 56
+    },
+    "natural_AUROC_within_T4_RAW_errors_pooled": 0.1776145203111495,
+    "oracle_headroom_target_mcc": 0.047166274783053574
+  },
+  "report_payload_sha256": "f3cefcc7ba79b65464f842603a9ca17fb85c5ee275ff2a30729f7960a74e2c68",
+  "rows": 7121,
+  "scientific_interpretation_guardrails": [
+    "Residual AUROC is a development-OOF error-set diagnostic, not a new predictor.",
+    "Oracle results use true labels and are diagnostic upper bounds only.",
+    "A positive complementarity signal does not authorize post-protected fusion for the current paper.",
+    "Natural hard predictions use the Stage-B fixed 0.5 threshold; no threshold is tuned here.",
+    "Support similarity is frozen 2-mer/3-mer k-mer neighborhood support, not sequence identity."
+  ],
+  "score_dependence": {
+    "mean_fold_pearson": 0.8932826931474407,
+    "mean_fold_spearman": 0.6875515817496044,
+    "sd_fold_pearson": 0.015473962845133263,
+    "sd_fold_spearman": 0.01774837435426345
+  },
+  "seed": 101,
+  "stage": "attempt5_raic_v2_stageB5_complementarity",
+  "stageB5_lock_payload_sha256": "fa5da47ae46009f01fbf22c4c88c7f30e65d8ed64fcc784e10ca8a6e4d3cec57",
+  "status": "PASS",
+  "threshold_fitting": false,
+  "version": "2.2.1"
+}

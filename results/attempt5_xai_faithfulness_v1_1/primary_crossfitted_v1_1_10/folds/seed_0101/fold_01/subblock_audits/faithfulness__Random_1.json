@@ -1,0 +1,23 @@
+{
+  "block": "faithfulness",
+  "block_key": "Random_1",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/faithfulness__Random_1.csv",
+  "data_sha256": "0b01a07314871bee0f28187b5384cb2c9b5adf3c6b9d53fc15031aa6d48ce35c",
+  "elapsed_seconds": 0.0,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "1a26c8450b5c2135aff3ae60a0fa7b66b8a7372cba54845dfe9e615efb3a1033",
+  "migrated_from_v1_1_9": true,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 1872,
+  "source_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/faithfulness__Random_1.json",
+  "source_audit_sha256": "261802b74380893eaf6969c1180b05af98df7ef0a209d073a8da333bc0aef8a6",
+  "source_data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/faithfulness__Random_1.csv",
+  "source_data_sha256": "99d1ffb4e2a1785024ff7bca1065956f86073a87172fb475cb610dd09adf2a66",
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "strategy": "Random_1",
+  "subblock_audit_payload_sha256": "bc786797b4808b83dfc23ff0b455b5ed313b62c0182dd85a8a813dc33aa6afdb",
+  "version": "1.1.10"
+}

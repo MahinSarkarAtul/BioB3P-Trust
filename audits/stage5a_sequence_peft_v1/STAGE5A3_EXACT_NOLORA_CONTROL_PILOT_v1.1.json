@@ -1,0 +1,22 @@
+{
+  "backbone": "E2_650",
+  "backbone_trainable_parameters": 0,
+  "checkpoint_roundtrip": "PASS",
+  "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+  "effective_batch_size": 32,
+  "grad_accum": 4,
+  "label_dependent_operations": false,
+  "micro_batch": 8,
+  "optimizer_exactly_head_only": true,
+  "optimizer_updates": 2,
+  "peak_cuda_allocated_mib": 1345.72705078125,
+  "peak_nvidia_smi_mib": 1798.0,
+  "pilot_type": "label-blind live E2_650 exact no-LoRA technical pilot",
+  "preflight_audit_sha256": "24e2a3bccfea2dfa06ac1c5e02ea3b5aaad32870845c6702d67e87c0fefd87b3",
+  "protected_test_loaded": false,
+  "runner_sha256": "736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957",
+  "runtime_sha256": "459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94",
+  "scientific_spec_sha256": "ae116249d7ea770adf15b31ce056be70311ffc732fca185aa6b58e0ecb58bb1a",
+  "status": "PASS",
+  "true_labels_used": false
+}

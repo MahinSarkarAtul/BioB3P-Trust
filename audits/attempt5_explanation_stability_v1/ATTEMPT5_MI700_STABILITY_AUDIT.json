@@ -1,0 +1,38 @@
+{
+  "artifact_sha256": {
+    "results/attempt5_explanation_stability_v1/mi700_stability/MI700_SELECTION_MATRIX.npz": "7dbfde00a05ab96d04aaecfd9fa53e3c6b04cac2a6a6bd11fc49f509bd03ba8e",
+    "results/attempt5_explanation_stability_v1/mi700_stability/TABLE_MI700_FEATURE_FREQUENCY.csv": "bff3575092cd98cf52681aadaccf566f4c6edcc052ebc435c38cdb644762fbd6",
+    "results/attempt5_explanation_stability_v1/mi700_stability/TABLE_MI700_FOLD_GROUP_COUNTS.csv": "e0294c1bdc44247ac51d1fbc792ccbb3e4b28e568329fc7ca4a0755e5c7cff38",
+    "results/attempt5_explanation_stability_v1/mi700_stability/TABLE_MI700_GROUP_STABILITY.csv": "513d5e2f3220aceed75b888fa070b9c6f7095d094331b9a7e23f43eba8b92749",
+    "results/attempt5_explanation_stability_v1/mi700_stability/TABLE_MI700_PAIRWISE_JACCARD.csv": "50f90fc92677f945a016bd3a102ae49eb731e9f5ea4a4c1004aa4e989e8a8fb7",
+    "results/attempt5_explanation_stability_v1/mi700_stability/TABLE_MI700_TOP50_STABLE_RICHREP.csv": "f8b743f7c27284d716b0cb8c47d6e7cac7d188ffb88e19a650339017e32bd6cf"
+  },
+  "challenge_predictions_used": false,
+  "created_local": "2026-08-29T18:59:08+06:00",
+  "lock_payload_sha256": "eeea66865de48d31925bcf9bcca542da8518b2b7e0dba23fae6027a268b1b0e9",
+  "model_fitting_performed": false,
+  "outer_selected_sets": 25,
+  "protected_benchmark_accessed": false,
+  "selected_k": 700,
+  "source": "frozen hash-bound BioFusion M0 outer selected-index lists; variance eligibility reconstructed from outer-training data; no MI selector refit",
+  "stage": "attempt5_explanation_stability_v1",
+  "status": "PASS",
+  "summary": {
+    "cross_seed_jaccard_mean": 0.6541348608969261,
+    "esm2_selected_occurrence_share": 0.5570857142857143,
+    "features_never_selected": 848,
+    "features_selected_all_25_folds": 259,
+    "features_selected_at_least_20_folds": 484,
+    "jaccard_max": 0.6887816646562123,
+    "jaccard_mean": 0.6507584746148936,
+    "jaccard_median": 0.6509433962264151,
+    "jaccard_min": 0.6073478760045924,
+    "jaccard_sd": 0.016213079142841078,
+    "mean_variance_eligible_features_per_fold": 2121.0,
+    "overall_selection_rate_within_variance_eligible": 0.33003300330033003,
+    "pair_count": 300,
+    "richrep_selected_occurrence_share": 0.4429142857142857,
+    "same_seed_jaccard_mean": 0.6338765432047304
+  },
+  "version": "1.0.0"
+}

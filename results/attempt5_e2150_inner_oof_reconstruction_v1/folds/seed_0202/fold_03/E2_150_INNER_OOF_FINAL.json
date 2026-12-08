@@ -1,0 +1,22 @@
+{
+  "inner_mcc_exact_match": true,
+  "lock_payload_sha256": "2707fd7dbe502ba2f9eaaec29171a78f1bd7bde3e28ffa24864b98fbbea9bc95",
+  "new_scientific_model_search": false,
+  "npz_sha256": "0ddc16b44d7caffab41e2ce93f49670701d3201338a368e7a645e6e27b6a371b",
+  "original_inner_oof_mcc": 0.5060369739476632,
+  "original_threshold": 0.73,
+  "outer_fold": 3,
+  "outer_train_index_sha256": "64795a946bf005a70141887e7bd0af044133722a8116457afaab719c056b5598",
+  "outer_train_rows": 5697,
+  "outer_val_index_sha256": "bb9cbce2931bf090566ff20d9f52feee70f4d63c04310fb6c341f4ff073c1188",
+  "protected_benchmark_accessed": false,
+  "reconstructed_inner_oof_mcc": 0.5060369739476632,
+  "reconstructed_threshold": 0.73,
+  "reconstruction_training_performed": true,
+  "seed": 202,
+  "selected_expert": "E2_150",
+  "stage": "attempt5_e2150_inner_oof_reconstruction_v1",
+  "status": "PASS",
+  "threshold_exact_match": true,
+  "version": "1.0.0"
+}

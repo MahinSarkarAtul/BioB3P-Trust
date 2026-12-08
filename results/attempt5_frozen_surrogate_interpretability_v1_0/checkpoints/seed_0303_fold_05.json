@@ -1,0 +1,22 @@
+{
+  "config_fingerprint": "ba123040ac86ab951dfcf3caf0155eda5dafd6c70affdf635aa4ffb20ec4910f",
+  "family_csv": "seed_0303_fold_05.csv",
+  "family_csv_sha256": "e5e89e6b6bb874db42d0017f0b2d0f34380a17f467cd495abb8305923f45a258",
+  "feature_csv": "seed_0303_fold_05.csv",
+  "feature_csv_sha256": "88f7d4ad5f4cefa47c2a9cae56f517577f93b9a793e81286afd30145adcab621",
+  "fold": 5,
+  "metrics": {
+    "elapsed_seconds": 5.811869859695435,
+    "mae": 0.029861609441323853,
+    "max_abs_error": 0.940387075766921,
+    "pearson": 0.7706205536024175,
+    "r2": 0.561556158426439,
+    "rmse": 0.08697113369049188,
+    "spearman": 0.8449672612299868,
+    "teacher": "frozen_inner_oof_to_frozen_outer_probability",
+    "train_rows": 5697,
+    "val_rows": 1424
+  },
+  "seed": 303,
+  "version": "1.0"
+}

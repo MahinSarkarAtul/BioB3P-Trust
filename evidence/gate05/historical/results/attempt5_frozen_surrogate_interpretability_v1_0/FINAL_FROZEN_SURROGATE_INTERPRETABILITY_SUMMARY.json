@@ -1,0 +1,67 @@
+{
+  "historical_refit_census_classification": "D1_DECISION_FIDELITY_FAILURE",
+  "interpretability_semantics": "Validated cross-fitted surrogate of frozen T4 teacher probabilities; not exact historical TabPFN intervention XAI.",
+  "n_folds": 25,
+  "payload_sha256": "5557a5ae9cafb4f358c390b5f7fbb17e72ac4fc6f7f7596403d59530be7d4b49",
+  "predictor_threshold_calibration_changed": false,
+  "protected_benchmark_accessed": false,
+  "selection_vs_attribution_spearman": 1.0,
+  "status": "COMPLETE",
+  "surrogate_fidelity_summary": [
+    {
+      "ci95_high": 0.6456243967625478,
+      "ci95_low": 0.6136458345764993,
+      "max": 0.7034905260583089,
+      "mean": 0.6292893691132777,
+      "median": 0.6138817906712073,
+      "metric": "r2",
+      "min": 0.561556158426439
+    },
+    {
+      "ci95_high": 0.8516515926000755,
+      "ci95_low": 0.843806606580243,
+      "max": 0.8665081591221196,
+      "mean": 0.8477938594761567,
+      "median": 0.8479591283820713,
+      "metric": "spearman",
+      "min": 0.823530830385623
+    },
+    {
+      "ci95_high": 0.8148685091607112,
+      "ci95_low": 0.7948734281439154,
+      "max": 0.8552307952584584,
+      "mean": 0.8047494799113286,
+      "median": 0.796321929649887,
+      "metric": "pearson",
+      "min": 0.7587522134535815
+    },
+    {
+      "ci95_high": 0.031838790963718555,
+      "ci95_low": 0.03027013915622703,
+      "max": 0.03477053416387301,
+      "mean": 0.031044114719283433,
+      "median": 0.031101987096892294,
+      "metric": "mae",
+      "min": 0.027338636646668135
+    },
+    {
+      "ci95_high": 0.08788636482481696,
+      "ci95_low": 0.08269060797490295,
+      "max": 0.09459593663501384,
+      "mean": 0.085316863483667,
+      "median": 0.08607171219456279,
+      "metric": "rmse",
+      "min": 0.07115127162971525
+    },
+    {
+      "ci95_high": 0.9132998087331652,
+      "ci95_low": 0.8835798400249333,
+      "max": 0.9736743085086346,
+      "mean": 0.898269807845354,
+      "median": 0.908135324716568,
+      "metric": "max_abs_error",
+      "min": 0.8179834876209497
+    }
+  ],
+  "version": "1.0"
+}

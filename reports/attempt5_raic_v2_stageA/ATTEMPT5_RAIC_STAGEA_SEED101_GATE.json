@@ -1,0 +1,31 @@
+{
+  "completed_local": "2026-09-01T00:34:50+06:00",
+  "gate": {
+    "auprc_fold_losses": 0,
+    "auprc_fold_wins": 5,
+    "decision": "CLEAR_PASS_PROCEED_TO_STAGE_B",
+    "mean_delta_auprc_R1_minus_RANDOM": 0.4722264450937469,
+    "mean_delta_auroc_R1_minus_RANDOM": 0.16674984345411886,
+    "rule": {
+      "borderline": "otherwise run Seed 202 once; no other redesign/tuning",
+      "clear_fail": "both mean ranking deltas <=0 OR Random wins AUPRC >=4/5 folds",
+      "clear_pass": "mean \u0394AUPRC>0 AND mean \u0394AUROC>0 AND AUPRC wins >=4/5 folds"
+    }
+  },
+  "note": "Pooled OOF metrics are descriptive; the predeclared gate uses paired outer-fold means/directions.",
+  "outer_folds": 5,
+  "pooled_oof_descriptive": {
+    "R1_auprc": 0.5989212507428042,
+    "R1_auroc": 0.9078058633725206,
+    "RANDOM_auprc": 0.11824882364051459,
+    "RANDOM_auroc": 0.7416660178721269
+  },
+  "protected_benchmark_accessed": false,
+  "queries": 7121,
+  "report_payload_sha256": "b894f4f01d24c3bca0639ac68f653e69473fe25261a744898a3f837dbfcb6b91",
+  "seed": 101,
+  "stage": "attempt5_raic_v2_stageA",
+  "status": "PASS",
+  "v2_lock_payload_sha256": "6a482cdce928d54716a9645499dad40258aaaa203167313bd0e3127700125704",
+  "version": "2.0.0"
+}

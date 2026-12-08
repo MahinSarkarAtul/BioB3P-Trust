@@ -1,0 +1,16 @@
+family,seed,fold,path,exists,sha256,hash_bound_by_bioview_lock,inner_oof_shape,inner_done,finite,status
+T4,101,1,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4_STATE.npz,True,1ed72df8488377a0ca204c1ea965e25afa0598d97dc71d4b343aa656ff9c891f,True,"(5696,)","1,1,1",True,VERIFIED
+T4,101,2,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4_STATE.npz,True,b9679d7d5e6e46f6537206405e0e2708431c88f2a0d6dc18fbe3f2ffc29ad41d,True,"(5697,)","1,1,1",True,VERIFIED
+T4,101,3,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4_STATE.npz,True,0d7d01b4dab724d70b29ded94fa0fab142a23da0cf6bd824bc8eee839698812e,True,"(5697,)","1,1,1",True,VERIFIED
+T4,101,4,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4_STATE.npz,True,da3be8a7b2b9ef6a1b1e9d0d811cff42e171b2be0c00e0b469d5d37835e03063,True,"(5697,)","1,1,1",True,VERIFIED
+T4,101,5,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4_STATE.npz,True,a12f020868747e009aa5c2f96fe72fd949e972b3efaf66213f7e4d5ecc90e242,True,"(5697,)","1,1,1",True,VERIFIED
+T4,202,1,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4_STATE.npz,True,20d5039cf099f86ed8229cc908b5a551625f7df652aa1a9c479d9239909a297b,True,"(5696,)","1,1,1",True,VERIFIED
+T4,202,2,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4_STATE.npz,True,8fb3d1b17f69f5295423a52ae54b6d0cb450eee1b1dac2c38e01bcb4a7ee345d,True,"(5697,)","1,1,1",True,VERIFIED
+T4,202,3,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4_STATE.npz,True,9e5ddbc6a5ed7b46d265f40bda1c08631f8555ecfdefd8922643fc1479515521,True,"(5697,)","1,1,1",True,VERIFIED
+T4,202,4,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4_STATE.npz,True,56bffdc7b675c11ea1f1ec126125a95190fbaf10a695d886e4a516003bc0ee97,True,"(5697,)","1,1,1",True,VERIFIED
+T4,202,5,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4_STATE.npz,True,cdbbc5bcb73008b76390b5ec26f5242902b6d4ad3d8f43bbd26ec716a792514e,True,"(5697,)","1,1,1",True,VERIFIED
+T4,303,1,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4_STATE.npz,True,e5c932d84df19e52ca6a499e862a205ac6c16b0e6c944e8ab3024b7ecfb3c71a,True,"(5696,)","1,1,1",True,VERIFIED
+T4,303,2,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4_STATE.npz,True,838629c9f72b878a237cee3b4d619b45e26c6d7baec02134a89c257c0b43dccb,True,"(5697,)","1,1,1",True,VERIFIED
+T4,303,3,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4_STATE.npz,True,870dc5fc54a7e4b4c676769372c83555887c5839d3a60898206ffb5f92615aa2,True,"(5697,)","1,1,1",True,VERIFIED
+T4,303,4,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4_STATE.npz,True,7b3320ab739c1dbee33d12c9e9d02faf0ca893f09d2d2b10fafe9e227ebccb12,True,"(5697,)","1,1,1",True,VERIFIED
+T4,303,5,results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4_STATE.npz,True,2d5038d1587732ff58fe92accb130e4477a3902a9666af21797420b24dd2f5a0,True,"(5697,)","1,1,1",True,VERIFIED

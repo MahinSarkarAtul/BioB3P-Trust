@@ -1,0 +1,32 @@
+{
+  "MI_seed": 901204091,
+  "branch": "rich_tabpfn",
+  "config": {
+    "auto_scale_n_estimators": false,
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "device": "cuda",
+    "factory": "TabPFNClassifier.create_default_for_version(ModelVersion.V2_6)",
+    "fit_mode": "low_memory",
+    "ignore_pretraining_limits": true,
+    "inference_precision": "autocast",
+    "memory_saving_mode": "auto",
+    "model_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+    "n_estimators": 8,
+    "n_preprocessing_jobs": 1,
+    "random_state": 118194579,
+    "softmax_temperature": 0.9
+  },
+  "effective_n_estimators": 8,
+  "fit_seconds": 0.12774708700089832,
+  "inner": 2,
+  "lock_sha256": "2e7c900d1eb925e57ecb18aad9824a715592a4319558ee56d04f34140aaf6e3d",
+  "model_seed": 118194579,
+  "npz_sha256": "d449a6b96114129481aceb5afeae6b4bb0c11f98502153d7cd50f6a56198506f",
+  "outer": 3,
+  "peak_allocated_GiB": 2.515456199645996,
+  "peak_reserved_GiB": 3.158203125,
+  "predict_seconds": 29.534095700000762,
+  "preprocess_seconds": 4.700423371999932,
+  "reused_pilot": false
+}

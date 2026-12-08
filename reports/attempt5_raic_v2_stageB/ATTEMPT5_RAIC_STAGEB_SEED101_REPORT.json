@@ -1,0 +1,56 @@
+{
+  "completed_local": "2026-09-01T11:54:24+06:00",
+  "decision": {
+    "R1_AUPRC_wins_vs_KNN": 1,
+    "R1_AUPRC_wins_vs_NATURAL": 0,
+    "class_balance_earned": false,
+    "decision": "CLASS_BALANCE_NOT_EARNED_STOP_BEFORE_STAGE_C",
+    "mean_delta_auprc_R1_minus_KNN": -0.00969830415644406,
+    "mean_delta_auprc_R1_minus_NATURAL": -0.036698948690654085,
+    "mean_delta_auroc_R1_minus_KNN": -0.005573457740156451,
+    "mean_delta_auroc_R1_minus_NATURAL": 0.008416494403327635,
+    "rule": {
+      "class_balance": "mean \u0394AUPRC>0, mean \u0394AUROC>=0, AUPRC wins >=4/5",
+      "tabpfn": "mean \u0394AUPRC>0, mean \u0394AUROC>=0, AUPRC wins >=4/5"
+    },
+    "tabpfn_earned_over_weighted_knn": false
+  },
+  "natural_context_composition": {
+    "natural_one_or_fewer_positive_queries": 5256.0,
+    "natural_positive_count_mean": 1.1640219070355287,
+    "natural_positive_count_median": 0.0,
+    "natural_positive_fraction_mean": 0.03637568459486027,
+    "natural_single_class_fallback_queries": 3961.0,
+    "natural_zero_positive_queries": 3961.0,
+    "queries": 7121.0
+  },
+  "note": "Stage-B gate uses paired outer-fold metrics. Pooled OOF curves/metrics are descriptive. No threshold was tuned and no protected data were accessed.",
+  "outer_folds": 5,
+  "parent_v2_lock_payload_sha256": "6a482cdce928d54716a9645499dad40258aaaa203167313bd0e3127700125704",
+  "pooled_oof_descriptive": {
+    "Balanced weighted kNN": {
+      "auprc": 0.6019568391565173,
+      "auroc": 0.9141305288108029
+    },
+    "Natural k=32 TabPFN": {
+      "auprc": 0.6360036347264615,
+      "auroc": 0.899378022301231
+    },
+    "RAIC balanced TabPFN": {
+      "auprc": 0.5989212507428042,
+      "auroc": 0.9078058633725206
+    },
+    "Random-balanced TabPFN": {
+      "auprc": 0.11824882364051459,
+      "auroc": 0.7416660178721269
+    }
+  },
+  "protected_benchmark_accessed": false,
+  "queries": 7121,
+  "report_payload_sha256": "164fa13a11fbfcb18324d08767166f9c0a0c863882279638260b8337df05ca5c",
+  "seed": 101,
+  "stage": "attempt5_raic_v2_stageB",
+  "stageB_lock_payload_sha256": "b2a0f046e8ce31265a763ece3b55b20c917be830cf1b1f1d14c772c8c391fbb6",
+  "status": "PASS",
+  "version": "2.1.0"
+}

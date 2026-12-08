@@ -1,0 +1,35 @@
+{
+  "created_local": "2026-08-30T18:16:41+06:00",
+  "feature_matrix_sha256": "e728ea48376c4acc12dfc8a8de42ec161ad2ae55d056418d9c353069de8878f2",
+  "feature_parity_canary": {
+    "canary_indices": [
+      0,
+      17,
+      340,
+      341,
+      1000,
+      7120
+    ],
+    "esm_canary_indices": [
+      0,
+      340,
+      341,
+      7120
+    ],
+    "esm_max_abs": 6.103515625e-05,
+    "esm_min_cosine": 0.9999999403953552,
+    "richrep_max_abs": 3.711597344135953e-06
+  },
+  "final_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+  "inf_values": 0,
+  "model_or_threshold_change_allowed": false,
+  "model_prediction_performed": false,
+  "nan_values": 24,
+  "protected_manifest_sha256": "8edb39070c1006be6cf667d60f86cad26bd35114ffd3aa533ee475025db5fc12",
+  "shape": [
+    170,
+    2121
+  ],
+  "stage": "attempt5_protected_85x85_once_v1",
+  "status": "PASS"
+}

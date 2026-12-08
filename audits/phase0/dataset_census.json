@@ -1,0 +1,178 @@
+[
+  {
+    "file": "external_repos/B3BPFN/data/all_negative.fasta",
+    "records": 6865,
+    "unique_exact_sequences": 6865,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 26.170138383102696,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/all_positive.fasta",
+    "records": 426,
+    "unique_exact_sequences": 426,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 15.631455399061032,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/fit_train_mixed_order.fasta",
+    "records": 2046,
+    "unique_exact_sequences": 2046,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 24.854349951124146,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/fit_train_neg_undersampled.fasta",
+    "records": 1705,
+    "unique_exact_sequences": 1705,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 26.627565982404693,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/fit_train_pos.fasta",
+    "records": 341,
+    "unique_exact_sequences": 341,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 15.988269794721408,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/test_neg.fasta",
+    "records": 85,
+    "unique_exact_sequences": 85,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 25.541176470588237,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/test_pos.fasta",
+    "records": 85,
+    "unique_exact_sequences": 85,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 49,
+    "mean_length": 14.2,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/train_neg_pool.fasta",
+    "records": 6780,
+    "unique_exact_sequences": 6780,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 26.178023598820058,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/B3BPFN/data/final_model_split/train_pos.fasta",
+    "records": 341,
+    "unique_exact_sequences": 341,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 15.988269794721408,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/neg_test.fasta",
+    "records": 99,
+    "unique_exact_sequences": 99,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 49,
+    "mean_length": 22.848484848484848,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/neg_train.fasta",
+    "records": 6851,
+    "unique_exact_sequences": 6851,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 26.19106699751861,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/pos.fasta",
+    "records": 428,
+    "unique_exact_sequences": 426,
+    "duplicate_sequence_groups": 2,
+    "duplicate_extra_rows": 2,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 15.658878504672897,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/pos_test.fasta",
+    "records": 99,
+    "unique_exact_sequences": 98,
+    "duplicate_sequence_groups": 1,
+    "duplicate_extra_rows": 1,
+    "min_length": 5,
+    "max_length": 49,
+    "mean_length": 18.252525252525253,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/test.fasta",
+    "records": 1,
+    "unique_exact_sequences": 1,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 5,
+    "mean_length": 5.0,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/train_neg_org.fasta",
+    "records": 3362,
+    "unique_exact_sequences": 3362,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 46,
+    "mean_length": 16.896490184414038,
+    "invalid_standard_aa_records": 0
+  },
+  {
+    "file": "external_repos/deepB3P/data/train_pos_org.fasta",
+    "records": 329,
+    "unique_exact_sequences": 329,
+    "duplicate_sequence_groups": 0,
+    "duplicate_extra_rows": 0,
+    "min_length": 5,
+    "max_length": 50,
+    "mean_length": 14.878419452887538,
+    "invalid_standard_aa_records": 0
+  }
+]

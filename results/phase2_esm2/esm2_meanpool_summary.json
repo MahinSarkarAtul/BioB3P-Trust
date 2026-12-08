@@ -1,0 +1,62 @@
+{
+  "status": "COMPLETE",
+  "protected_test_read": false,
+  "model_name": "esm2_t30_150M_UR50D",
+  "representation_layer": 30,
+  "embedding_dimension": 640,
+  "rows": 7121,
+  "positive": 341,
+  "negative": 6780,
+  "cv": {
+    "outer_folds": 5,
+    "inner_folds_for_threshold_selection": 3,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "threshold_rule": "maximize MCC on inner OOF outer-training predictions only"
+  },
+  "mean": {
+    "mcc": 0.3946464964341988,
+    "auprc": 0.41885044337826094,
+    "auroc": 0.883507084591778,
+    "balanced_accuracy": 0.6969637014739204,
+    "sensitivity": 0.4243108837737994,
+    "specificity": 0.9696165191740411,
+    "f1": 0.4178122410697006,
+    "threshold": 0.8553333333333332
+  },
+  "sd": {
+    "mcc": 0.04435004618227406,
+    "auprc": 0.05100592055870362,
+    "auroc": 0.016694314657701936,
+    "balanced_accuracy": 0.03574112516781822,
+    "sensitivity": 0.08083549022321825,
+    "specificity": 0.012825438813461223,
+    "f1": 0.041557324811468226,
+    "threshold": 0.09093692214674856
+  },
+  "cache": {
+    "pooled_path": "/home/mahin/BioB3P_Trust/cache/esm2_150m/b_primary_train_meanpool.npy",
+    "residue_path": "/home/mahin/BioB3P_Trust/cache/esm2_150m/b_primary_train_residue_fp16.pt",
+    "manifest_path": "/home/mahin/BioB3P_Trust/cache/esm2_150m/b_primary_train_manifest.csv",
+    "metadata_path": "/home/mahin/BioB3P_Trust/cache/esm2_150m/esm2_150m_cache_metadata.json",
+    "cache_reused": false
+  },
+  "software": {
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39"
+  },
+  "notes": [
+    "Frozen ESM2; no PLM fine-tuning.",
+    "Mean pooling excludes BOS/EOS tokens.",
+    "Scaling is fitted inside each CV training fold.",
+    "Threshold is selected using inner OOF predictions only.",
+    "Protected B3BPFN test set is not parsed.",
+    "Residue embeddings are cached for later attention/BiGRU/BiMamba experiments."
+  ]
+}

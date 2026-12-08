@@ -1,0 +1,25 @@
+{
+  "HIST_claim_boundary": "Immutable historical T4+D1 reference.",
+  "M0_claim_boundary": "Versioned current-environment refit, not exact historical TabPFN-7.1.1 reproduction.",
+  "M1_vs_HIST_gate": {
+    "fold_wins": 15,
+    "mean_auroc_delta": 0.0005601230488347797,
+    "mean_target_auprc_delta": 0.00024527412021146944,
+    "mean_target_mcc_delta": 0.004545130640243418,
+    "pass": false,
+    "seed_wins": 3
+  },
+  "M1_vs_M0_gate": {
+    "fold_wins": 13,
+    "mean_auroc_delta": 0.000564288175190546,
+    "mean_target_auprc_delta": 0.000506513038277605,
+    "mean_target_mcc_delta": 0.0009821928524507007,
+    "pass": false,
+    "seed_wins": 4
+  },
+  "decision": "DO_NOT_PROMOTE_BIOFUSION700",
+  "fold_evaluations": 25,
+  "protected_benchmark_accessed": false,
+  "seed_evaluations": 5,
+  "status": "PASS"
+}

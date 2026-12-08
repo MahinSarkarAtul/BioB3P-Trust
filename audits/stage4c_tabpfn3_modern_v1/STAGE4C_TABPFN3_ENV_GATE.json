@@ -1,0 +1,99 @@
+{
+  "checkpoints": {
+    "v3_binary": {
+      "feature_subsampling_method": "random",
+      "filename": "tabpfn-v3-classifier-v3_20260417_binary.ckpt",
+      "inference_config_public_fields": {
+        "CLASS_SHIFT_METHOD": "shuffle",
+        "ENABLE_GPU_PREPROCESSING": "True",
+        "FEATURE_SHIFT_METHOD": "shuffle",
+        "FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT": "50",
+        "FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT": "auto",
+        "FEATURE_SUBSAMPLING_METHOD": "random",
+        "FINGERPRINT_FEATURE": "True",
+        "FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM": "True",
+        "MAX_CPU_SAMPLES": "5000",
+        "MAX_NUMBER_OF_CLASSES": "160",
+        "MAX_NUMBER_OF_FEATURES": "2000",
+        "MAX_NUMBER_OF_SAMPLES": "1000000",
+        "MAX_UNIQUE_FOR_CATEGORICAL_FEATURES": "30",
+        "MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE": "100",
+        "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": "4",
+        "OUTLIER_REMOVAL_STD": "auto",
+        "PASSTHROUGH_INF": "False",
+        "POLYNOMIAL_FEATURES": "no",
+        "PREPROCESS_TRANSFORMS": "[PreprocessorConfig(name='squashing_scaler_default', categorical_name='ordinal_very_common_categories_shuffled', append_original=False, max_features_per_estimator=500, global_transformer_name='svd_quarter_components', max_onehot_cardinality=None, differentiable=False), PreprocessorConfig(name='none', categorical_name='numeric', append_original=False, max_features_per_estimator=500, global_transformer_name=None, max_onehot_cardinality=None, differentiable=False)]",
+        "REGRESSION_Y_PREPROCESS_TRANSFORMS": "(None, 'safepower')",
+        "SUBSAMPLE_SAMPLES": "None",
+        "USE_SKLEARN_16_DECIMAL_PRECISION": "False"
+      },
+      "inference_config_repr": "InferenceConfig(PREPROCESS_TRANSFORMS=[PreprocessorConfig(name='squashing_scaler_default', categorical_name='ordinal_very_common_categories_shuffled', append_original=False, max_features_per_estimator=500, global_transformer_name='svd_quarter_components', max_onehot_cardinality=None, differentiable=False), PreprocessorConfig(name='none', categorical_name='numeric', append_original=False, max_features_per_estimator=500, global_transformer_name=None, max_onehot_cardinality=None, differentiable=False)], MAX_UNIQUE_FOR_CATEGORICAL_FEATURES=30, MIN_UNIQUE_FOR_NUMERICAL_FEATURES=4, MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE=100, OUTLIER_REMOVAL_STD='auto', FEATURE_SHIFT_METHOD='shuffle', CLASS_SHIFT_METHOD='shuffle', FINGERPRINT_FEATURE=True, POLYNOMIAL_FEATURES='no', SUBSAMPLE_SAMPLES=None, ENABLE_GPU_PREPROCESSING=True, FEATURE_SUBSAMPLING_METHOD='random', FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT=50, FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT='auto', REGRESSION_Y_PREPROCESS_TRANSFORMS=(None, 'safepower'), USE_SKLEARN_16_DECIMAL_PRECISION=False, MAX_NUMBER_OF_CLASSES=160, MAX_NUMBER_OF_FEATURES=2000, MAX_NUMBER_OF_SAMPLES=1000000, MAX_CPU_SAMPLES=5000, FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM=True, PASSTHROUGH_INF=False, _REGRESSION_DEFAULT_OUTLIER_REMOVAL_STD=None, _CLASSIFICATION_DEFAULT_OUTLIER_REMOVAL_STD=12.0)",
+      "max_features": 2000,
+      "max_samples": 1000000,
+      "path": "/home/mahin/.cache/tabpfn/tabpfn-v3-classifier-v3_20260417_binary.ckpt",
+      "sha256": "1f9949fd52e20b6ed8ece20b3b37242d2abbbf337d14b461a4244f9318031a88"
+    },
+    "v3_default": {
+      "feature_subsampling_method": "auto",
+      "filename": "tabpfn-v3-classifier-v3_default.ckpt",
+      "inference_config_public_fields": {
+        "CLASS_SHIFT_METHOD": "shuffle",
+        "ENABLE_GPU_PREPROCESSING": "True",
+        "FEATURE_SHIFT_METHOD": "shuffle",
+        "FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT": "50",
+        "FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT": "150",
+        "FEATURE_SUBSAMPLING_METHOD": "auto",
+        "FINGERPRINT_FEATURE": "True",
+        "FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM": "True",
+        "MAX_CPU_SAMPLES": "5000",
+        "MAX_NUMBER_OF_CLASSES": "160",
+        "MAX_NUMBER_OF_FEATURES": "2000",
+        "MAX_NUMBER_OF_SAMPLES": "1000000",
+        "MAX_UNIQUE_FOR_CATEGORICAL_FEATURES": "30",
+        "MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE": "100",
+        "MIN_UNIQUE_FOR_NUMERICAL_FEATURES": "4",
+        "OUTLIER_REMOVAL_STD": "auto",
+        "PASSTHROUGH_INF": "False",
+        "POLYNOMIAL_FEATURES": "no",
+        "PREPROCESS_TRANSFORMS": "[PreprocessorConfig(name='squashing_scaler_default', categorical_name='ordinal_very_common_categories_shuffled', append_original=False, max_features_per_estimator=200, global_transformer_name='svd_quarter_components', max_onehot_cardinality=None, differentiable=False), PreprocessorConfig(name='quantile_uni', categorical_name='numeric', append_original=False, max_features_per_estimator=200, global_transformer_name=None, max_onehot_cardinality=None, differentiable=False)]",
+        "REGRESSION_Y_PREPROCESS_TRANSFORMS": "(None, 'safepower')",
+        "SUBSAMPLE_SAMPLES": "None",
+        "USE_SKLEARN_16_DECIMAL_PRECISION": "False"
+      },
+      "inference_config_repr": "InferenceConfig(PREPROCESS_TRANSFORMS=[PreprocessorConfig(name='squashing_scaler_default', categorical_name='ordinal_very_common_categories_shuffled', append_original=False, max_features_per_estimator=200, global_transformer_name='svd_quarter_components', max_onehot_cardinality=None, differentiable=False), PreprocessorConfig(name='quantile_uni', categorical_name='numeric', append_original=False, max_features_per_estimator=200, global_transformer_name=None, max_onehot_cardinality=None, differentiable=False)], MAX_UNIQUE_FOR_CATEGORICAL_FEATURES=30, MIN_UNIQUE_FOR_NUMERICAL_FEATURES=4, MIN_NUMBER_SAMPLES_FOR_CATEGORICAL_INFERENCE=100, OUTLIER_REMOVAL_STD='auto', FEATURE_SHIFT_METHOD='shuffle', CLASS_SHIFT_METHOD='shuffle', FINGERPRINT_FEATURE=True, POLYNOMIAL_FEATURES='no', SUBSAMPLE_SAMPLES=None, ENABLE_GPU_PREPROCESSING=True, FEATURE_SUBSAMPLING_METHOD='auto', FEATURE_SUBSAMPLING_CONSTANT_FEATURE_COUNT=50, FEATURE_SUBSAMPLING_IMPORTANCE_TOP_K_COUNT=150, REGRESSION_Y_PREPROCESS_TRANSFORMS=(None, 'safepower'), USE_SKLEARN_16_DECIMAL_PRECISION=False, MAX_NUMBER_OF_CLASSES=160, MAX_NUMBER_OF_FEATURES=2000, MAX_NUMBER_OF_SAMPLES=1000000, MAX_CPU_SAMPLES=5000, FIX_NAN_BORDERS_AFTER_TARGET_TRANSFORM=True, PASSTHROUGH_INF=False, _REGRESSION_DEFAULT_OUTLIER_REMOVAL_STD=None, _CLASSIFICATION_DEFAULT_OUTLIER_REMOVAL_STD=12.0)",
+      "max_features": 2000,
+      "max_samples": 1000000,
+      "path": "/home/mahin/.cache/tabpfn/tabpfn-v3-classifier-v3_default.ckpt",
+      "sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988"
+    }
+  },
+  "created_local": "2026-08-24T22:50:53+06:00",
+  "development_assets": {
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "parent_peak_note": "User-observed Stage 4B3D T4 peak; kept as contextual hardware metadata, not re-derived here.",
+    "parent_t4_user_reported_peak_vram_gb": 6.5,
+    "total_vram_bytes": 16611409920
+  },
+  "protected_test_loaded": false,
+  "software": {
+    "cuda_runtime": "12.8",
+    "lightgbm": "4.7.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3",
+    "tabpfn": "8.4.0",
+    "torch": "2.7.0+cu128",
+    "transformers": "4.55.4"
+  },
+  "stage": "4C",
+  "status": "PASS",
+  "version": "1.0"
+}

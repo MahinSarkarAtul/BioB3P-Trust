@@ -1,0 +1,189 @@
+{
+  "M0": {
+    "dimension": 700,
+    "pipeline": "zero-impute -> VarianceThreshold(0) -> StandardScaler -> train-only MI top700",
+    "representation": "Fusion2121"
+  },
+  "M1": {
+    "dimension": 700,
+    "mandatory_biocore": [
+      "length",
+      "molecular_weight",
+      "net_charge_pH7_4",
+      "charge_density_pH7_4",
+      "isoelectric_point",
+      "gravy",
+      "aromatic_fraction",
+      "hydrophobic_fraction",
+      "polar_fraction",
+      "positive_residue_fraction",
+      "negative_residue_fraction",
+      "proline_fraction",
+      "glycine_fraction"
+    ],
+    "mandatory_count": 13,
+    "representation": "BioFusion700",
+    "residual": "train-only MI687(Fusion2121)"
+  },
+  "code_sha256": {
+    "code/63_attempt5_lock_biofusion700_v1_2.py": "870ab33416e346d96a3db1e2529c13d06f13d48454ceb3961a8be2962e4faef1",
+    "code/64_attempt5_tabpfn_row_order_canary_v1_2.py": "94545cff9edfe84f1dcabf221ec311b08886b5027359d029bbaebccc8383d8a4",
+    "code/65_attempt5_biofusion700_matched_v1_2.py": "03601f33fbb6deb3e9987b1303fec34d29f2cef74d05e403f3e76971d4838e22",
+    "code/66_attempt5_biofusion700_q1_v1_2.py": "71d67f9a80e2a76113793e88ea1ae6bbe7db60fbb81a9a3cddd2b1860525950c",
+    "code/67_pack_attempt5_biofusion700_evidence_v1_2.sh": "e41a2f83c091cfb78a3690edbe1fd32ca71c3febe0f6cd0ea337b4e7a202d3e5",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566"
+  },
+  "created_local": "2026-08-26T21:28:23+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "name": "B-PRIMARY development",
+    "negative": 6780,
+    "positive": 341,
+    "protected_benchmark_allowed": false,
+    "rows": 7121
+  },
+  "decision_policy": {
+    "candidate_thresholds": "exact observed-score boundaries plus >max all-negative sentinel; exact promoted Phase-1 convention",
+    "objective": "target-prior MCC",
+    "outer_validation": "untouched until threshold locked",
+    "target_prior": 0.5,
+    "threshold": "branch-specific inner-OOF only"
+  },
+  "environment": {
+    "checkpoint_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "purpose": "Versioned matched refit under current frozen software. Historical T4 used TabPFN distribution 7.1.1; M0 is NOT claimed as exact historical reproduction.",
+    "runtime": {
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "python": "3.10.19",
+      "torch": "2.7.0+cu128",
+      "versions": {
+        "numpy": "1.26.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.15.2",
+        "tabpfn": "8.4.0"
+      }
+    },
+    "tabpfn_model_version": "V2_6"
+  },
+  "forbidden": [
+    "protected benchmark prediction/tuning",
+    "hyperparameter search",
+    "changing 13+687 or K700 after results",
+    "changing target prior after results",
+    "using canary to select favorable row order",
+    "silent library/weight substitution"
+  ],
+  "fusion_matrix_path": "/home/mahin/BioB3P_Trust/cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy",
+  "fusion_matrix_sha256": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+  "fusion_names_source": "authoritative:FUSED_2121_FEATURE_NAMES.json",
+  "input_hashes": {
+    "biocore_code": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+    "biocore_csv": "1be9d8bfc9250daa4e399996e0d4762830cfe9d14ba7c76e2d8d977c4b8800b8",
+    "fusion_matrix": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "manifest": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "rich_names": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "richrep": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9",
+    "t4_oof": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7",
+    "target_prior_audit": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "target_prior_lock": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "target_prior_paired": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36"
+  },
+  "lock_payload_sha256": "f94a257cbeb5fa56c3bab3cd7b3dd33c2fe455bc4ba7c47ea7f9d0484c0dd94c",
+  "promotion": {
+    "manual_override": false,
+    "must_pass_vs_HIST": {
+      "fold_wins": ">=15/25",
+      "mean_target_mcc_delta": ">0",
+      "ranking": "AUROC or target-AUPRC improves and neither declines >0.002",
+      "seed_wins": ">=4/5"
+    },
+    "must_pass_vs_M0": {
+      "fold_wins": ">=15/25",
+      "mean_target_mcc_delta": ">0",
+      "ranking": "AUROC or target-AUPRC improves and neither declines >0.002",
+      "seed_wins": ">=4/5"
+    }
+  },
+  "reporting": {
+    "figures": [
+      "PNG 600 DPI",
+      "PDF vector",
+      "SVG vector"
+    ],
+    "fold_mean_sd": "descriptive only",
+    "typography": "bold readable labels/ticks/numeric annotations"
+  },
+  "resume": {
+    "atomic_state": true,
+    "checkpoint_after_each_inner_branch_fit": true,
+    "second_signal": "emergency stop; prior checkpoints valid",
+    "single_signal": "safe pause after fit/checkpoint"
+  },
+  "splits": {
+    "inner": "StratifiedKFold(3,shuffle=True,random_state=seed+outer_fold*10000+17)",
+    "outer": "StratifiedKFold(5,shuffle=True,random_state=seed)",
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "stage": "attempt5_biofusion700_matched_v1_2",
+  "status": "LOCKED",
+  "supersedes": {
+    "parent_lock_file_sha256": "23214f4339b93a334e49b20f527f20ca3c2a371740babb21391ae5db8b3d2233",
+    "parent_lock_path": "locks/attempt5_biofusion700_v1_1/ATTEMPT5_BIOFUSION700_LOCK_v1.1.json",
+    "parent_lock_payload_sha256": "9abff2ed30670962f4615b32601810eef5b87b68805fcfe29bcb75825e31e6cd",
+    "reason": "pre-result threshold-policy correction: v1.1 used midpoint thresholds, while the already-promoted Phase-1 policy and original locked BioView runner use exact observed-score boundaries; no BioFusion scientific outer fold had completed"
+  },
+  "t4_state_hashes": {
+    "101:1": "1ed72df8488377a0ca204c1ea965e25afa0598d97dc71d4b343aa656ff9c891f",
+    "101:2": "b9679d7d5e6e46f6537206405e0e2708431c88f2a0d6dc18fbe3f2ffc29ad41d",
+    "101:3": "0d7d01b4dab724d70b29ded94fa0fab142a23da0cf6bd824bc8eee839698812e",
+    "101:4": "da3be8a7b2b9ef6a1b1e9d0d811cff42e171b2be0c00e0b469d5d37835e03063",
+    "101:5": "a12f020868747e009aa5c2f96fe72fd949e972b3efaf66213f7e4d5ecc90e242",
+    "202:1": "20d5039cf099f86ed8229cc908b5a551625f7df652aa1a9c479d9239909a297b",
+    "202:2": "8fb3d1b17f69f5295423a52ae54b6d0cb450eee1b1dac2c38e01bcb4a7ee345d",
+    "202:3": "9e5ddbc6a5ed7b46d265f40bda1c08631f8555ecfdefd8922643fc1479515521",
+    "202:4": "56bffdc7b675c11ea1f1ec126125a95190fbaf10a695d886e4a516003bc0ee97",
+    "202:5": "cdbbc5bcb73008b76390b5ec26f5242902b6d4ad3d8f43bbd26ec716a792514e",
+    "303:1": "e5c932d84df19e52ca6a499e862a205ac6c16b0e6c944e8ab3024b7ecfb3c71a",
+    "303:2": "838629c9f72b878a237cee3b4d619b45e26c6d7baec02134a89c257c0b43dccb",
+    "303:3": "870dc5fc54a7e4b4c676769372c83555887c5839d3a60898206ffb5f92615aa2",
+    "303:4": "7b3320ab739c1dbee33d12c9e9d02faf0ca893f09d2d2b10fafe9e227ebccb12",
+    "303:5": "2d5038d1587732ff58fe92accb130e4477a3902a9666af21797420b24dd2f5a0",
+    "404:1": "87c7068a55817f21fe85f232d24b9c2cb8d6779bcdb08232afe1748866720b99",
+    "404:2": "5f8b95dfd9c57cab5841e8d51227c7f544a35e6f2eebb3e5536a5978e441489f",
+    "404:3": "c937ca62d04ca4ecf2307fabe1b8dcb55f70ef5fbc9d61808a750afc2b6105ff",
+    "404:4": "62a971212f9f01c6668c3167d018f548973fba8946dc9510f7a787cc5bf029a0",
+    "404:5": "91cba6bebec9c804dc8697d05f64291df2a93ea65b634ef475ffc17e67dca780",
+    "505:1": "2955b30f8db6855849d4c95d643c6f04cc37181a70e92c3da189bb04a5eb862c",
+    "505:2": "575ed69404e4b821831d1073c62dce9dd5b0749ea3a9484ff48aa0c55733b2b4",
+    "505:3": "f1646601d35002a644a7fb3d5dd2cf6dd033ef70a43f94821e1fb0f7d8f363ea",
+    "505:4": "113ba3c6ab24e6e95586efcec46a3160273d1a810c2f192e1d039535a0115d87",
+    "505:5": "cc20b76589102da38b5f374768fa9b32ee54a917123938fe1239bf84d49893c7"
+  },
+  "tabpfn": {
+    "auto_scale_n_estimators": false,
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "compatibility_guard": "validate n_estimators before fit and n_estimators_ after fit",
+    "factory": "create_default_for_version(ModelVersion.V2_6) with explicit overrides",
+    "fit_mode": "low_memory",
+    "memory_saving_mode": "auto",
+    "model": "V2_6",
+    "n_estimators": 8,
+    "softmax_temperature": 0.9
+  },
+  "training_row_policy": {
+    "canary_role": "diagnostic only; cannot change main policy",
+    "main": "deterministically mixed for EVERY TabPFN fit in BOTH M0 and M1",
+    "same_seed_lineage_between_branches": true
+  },
+  "version": "1.2.0"
+}

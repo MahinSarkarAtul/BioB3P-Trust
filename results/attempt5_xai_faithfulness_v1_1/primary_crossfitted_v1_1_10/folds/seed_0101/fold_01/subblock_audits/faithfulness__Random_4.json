@@ -1,0 +1,18 @@
+{
+  "block": "faithfulness",
+  "block_key": "Random_4",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/faithfulness__Random_4.csv",
+  "data_sha256": "83df7df8ef07832a0eda19bd6965ad413383baf7121c0aa1fc5325bf11a7e4e2",
+  "elapsed_seconds": 457.3583445549011,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "7977cf556e3f2a0e702956e7af86bc3e367778b71b42a3206ffca86aa0c55c2f",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 1872,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "strategy": "Random_4",
+  "subblock_audit_payload_sha256": "b2ab6e419d57595948fceb4ce456ffab26d9a6f8606e75c0e6f31b0742bbfa1c",
+  "version": "1.1.10"
+}

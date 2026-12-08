@@ -1,0 +1,122 @@
+{
+  "analysis": {
+    "bootstrap": {
+      "cluster_rule": "resample row_index; retain all seed-level records for sampled row",
+      "interval": "percentile 95%",
+      "random_seed": 20260827,
+      "replicates": 5000,
+      "targets": [
+        "T4 total-error rescue rate",
+        "T4 false-negative rescue rate",
+        "T4 false-positive rescue rate",
+        "sequence-only-correct rate",
+        "net unique-correctness rate"
+      ],
+      "unit": "unique development peptide row_index"
+    },
+    "candidate_ranking": [
+      "higher pooled T4 total-error rescue rate",
+      "higher pooled sequence-only-correct rate",
+      "lower median per-seed Spearman probability correlation",
+      "lexical expert key"
+    ],
+    "candidate_ranking_role": "descriptive prioritization for a future separately locked fusion experiment; this audit itself does not promote a fusion model",
+    "metrics": [
+      "Pearson probability correlation",
+      "Spearman probability correlation",
+      "binary error-indicator correlation",
+      "both-correct / both-wrong / T4-only-correct / sequence-only-correct",
+      "T4 false-negative rescue",
+      "T4 false-positive rescue",
+      "sequence false-negative rescue by T4",
+      "sequence false-positive rescue by T4",
+      "class-specific unique correctness",
+      "per-seed and per-fold rescue"
+    ],
+    "new_feature_selection": false,
+    "new_model_training": false,
+    "new_threshold_fitting": false,
+    "protected_benchmark_access": false
+  },
+  "authoritative_inputs": {
+    "biofusion_audit": {
+      "path": "audits/attempt5_biofusion700_v1_2/ATTEMPT5_BIOFUSION700_AUDIT_SUMMARY.json",
+      "sha256": "6864bca7267ebb4f06180edb5e6af32880f5e1cf3378705a64977c058697a9eb"
+    },
+    "d1_audit": {
+      "path": "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json",
+      "sha256": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2"
+    },
+    "d1_paired": {
+      "path": "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv",
+      "sha256": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36"
+    },
+    "manifest": {
+      "path": "cache/stage5a_sequence_peft_v1/DEV_MANIFEST.csv",
+      "sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2"
+    },
+    "stage5a1_lock": {
+      "path": "locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_EXECUTION_LOCK_v1.0.json",
+      "sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b"
+    },
+    "stage5a1_oof": {
+      "path": "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_OOF_PREDICTIONS.csv",
+      "sha256": "5619066b5c0e1e549d215cbd138b654788a8919b0815c3b84702332387f341a5"
+    },
+    "stage5a1_outer": {
+      "path": "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_OUTER_METRICS.csv",
+      "sha256": "a3fcf62851725a9b1f7103be1383369a0bacd17e0005a49a74c31818d705fd51"
+    },
+    "stage5a1_summary": {
+      "path": "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_SUMMARY.csv",
+      "sha256": "ef162a69edf00fc2e76e51a3a4d5c10aed70dbeda2bcc4e466f06ec2da5aa37f"
+    },
+    "t4_oof": {
+      "path": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv",
+      "sha256": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+    }
+  },
+  "code_sha256": {
+    "code/68_attempt5_lock_seqcomp_v1.py": "fcdea8f9f466200d5ac576cd3c038592859fbd4c5c222405d162be736d084624",
+    "code/69_attempt5_seqcomp_audit_v1.py": "7893c43461e0689613b3e178944b543534f0f0732e17dba15d1e8d82205a84a7",
+    "code/70_attempt5_seqcomp_q1_v1.py": "69c51d97888a68e8392413465e5a768ad3d85b84a01137170f182e20db15f0bb",
+    "code/71_pack_attempt5_seqcomp_evidence_v1.sh": "7728f65161086f668b042413a42fb29836b7124dd08e77bef2e70de1ddfd62dc"
+  },
+  "created_local": "2026-08-27T21:20:23+06:00",
+  "dataset": {
+    "name": "B-PRIMARY development",
+    "negative": 6780,
+    "positive": 341,
+    "protected_benchmark_allowed": false,
+    "rows": 7121
+  },
+  "decision_policy": {
+    "no_adaptive_threshold_reopening": true,
+    "no_model_zoo": true,
+    "post_audit_action": "Review locked complementarity evidence. If scientifically meaningful, create a separate pre-result fusion lock; otherwise close sequence fusion and move to the bounded descriptor-gap stage.",
+    "this_stage_decision": "NO_FUSION_PROMOTION"
+  },
+  "lock_payload_sha256": "c749fef9a17af0d8b1f01d856c40df61f4e65d9c9dbe055613bb6d4022b71a1d",
+  "matched_scope": {
+    "expected_seed_row_records_per_expert": 21363,
+    "fold_alignment": "T4 and Stage5A1 seed/fold assignments must match exactly for every row",
+    "hard_error_interpretation": "policy-specific descriptive complementarity; sequence thresholds are not retuned to target prior",
+    "mandatory_sequence_experts": [
+      "E2_150",
+      "E2_650"
+    ],
+    "outer_folds_per_seed": 5,
+    "ranking_complementarity": "threshold-free Pearson/Spearman probability correlation",
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "sequence_policy": "immutable Stage5A1 frozen fold probability and its already-selected Stage5A1 threshold",
+    "t4_policy": "historical T4 probability with exact already-promoted Phase-1 D1 fold threshold"
+  },
+  "purpose": "Zero-new-training OOF complementarity audit of the frozen T4+D1 anchor versus the two validated Stage5A1 frozen residue-sequence experts.",
+  "stage": "attempt5_sequence_complementarity_v1",
+  "status": "SCIENTIFIC_AUDIT_LOCK",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "environment_gate_sha256": "c575db91c66fc60f2647842c2d2e23e27c8e95b5e68b3ff004b23e75315879c7",
+  "gate_revision": "1.7",
+  "manifest_audit_sha256": "a4f088c28400ff9862c9e87c2c8cc9ad2365f6777577e939f11fe66e632a6197",
+  "manifest_sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+  "negative": 6780,
+  "positive": 341,
+  "protected_test_loaded": false,
+  "rows": 7121,
+  "scientific_backbones": [
+    "E2_150",
+    "E2_650"
+  ],
+  "source_counts": {
+    "train_neg_pool.fasta": 6780,
+    "train_pos.fasta": 341
+  },
+  "status": "PASS",
+  "technical_exclusions": {
+    "EC_300": {
+      "expected_hidden": 960,
+      "reason": "398 missing + 398 unexpected checkpoint keys under the tested HF-native EsmcForMaskedLM path; no lossless automatic mapping was demonstrated.",
+      "reconsideration_rule": "Only in a future separately versioned stage after an official/stable lossless loader is independently verified; never retroactively added to Stage 5A-1.",
+      "repo": "biohub/ESMC-300M",
+      "status": "TECHNICAL_NO_GO_PRE_RESULT"
+    }
+  },
+  "unique_sequences": 7121
+}

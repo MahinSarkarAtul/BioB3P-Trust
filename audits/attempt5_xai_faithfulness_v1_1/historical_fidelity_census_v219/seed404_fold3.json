@@ -1,0 +1,48 @@
+{
+  "calibration_changed": false,
+  "fold": 3,
+  "metrics": {
+    "d1_hard_mismatch_count": 1,
+    "d1_hard_mismatch_rate": 0.0007022471910112359,
+    "fold": 3,
+    "max_abs_delta": 0.0065221488475799005,
+    "mean_abs_delta": 0.0001273741461519624,
+    "median_abs_delta": 7.586553692773019e-06,
+    "n_val": 1424,
+    "p95_abs_delta": 0.0007643669843673721,
+    "p99_abs_delta": 0.0022725838422775076,
+    "parent_ceiling": 0.005,
+    "parent_ceiling_pass": false,
+    "peak_cuda_mb": 5201.21240234375,
+    "runtime_seconds": 46.93699240684509,
+    "seed": 404
+  },
+  "model_seed": 1710908230,
+  "payload_sha256": "0b13a4e57e0938a46514f903eff2b45fa7e4da60543702270d4b1f45388d4d4e",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "runner32_sha256": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+  "runtime": {
+    "historical_environment": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "python": "3.10.19",
+      "scikit_learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn_distribution": "7.1.1",
+      "tabpfn_import_path": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1/tabpfn/__init__.py",
+      "torch": "2.7.0+cu128"
+    },
+    "python": "3.10.19"
+  },
+  "scientific_xai_outputs_written": false,
+  "scientific_xai_values_read": false,
+  "seed": 404,
+  "status": "FOLD_COMPLETE",
+  "threshold_changed": false,
+  "threshold_hex": "0x1.9e936e0000000p-5",
+  "version": "219.1"
+}

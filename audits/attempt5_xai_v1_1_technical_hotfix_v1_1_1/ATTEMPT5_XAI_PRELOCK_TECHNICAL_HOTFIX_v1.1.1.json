@@ -1,0 +1,33 @@
+{
+  "created_local": "2026-09-01T15:37:31+06:00",
+  "fusion_names_source": "authoritative:FUSED_2121_FEATURE_NAMES.json",
+  "fusion_semantic_checks": {
+    "esm2_name_encoding": "ESM2_650M_MASKED_SUM::dim_0000..1279",
+    "first_841_numeric_identity_after_float32_cast": true,
+    "fusion_loader_name_source": "authoritative:FUSED_2121_FEATURE_NAMES.json",
+    "fusion_name_count": 2121,
+    "fusion_name_uniqueness": 2121,
+    "last_1280_numeric_identity_float32": true,
+    "richrep_name_encoding": "RichRep::<authoritative RichRep name>",
+    "stage4b3b_integrity_report_status": "PASS"
+  },
+  "new_inference": false,
+  "new_training": false,
+  "post_code_sha256": {
+    "167_attempt5_lock_xai_protocol_v1_1.py": "1d36614b396a65ac84e5cae67237fbce86012b193ea6adfd610ff8288dfe5726",
+    "168_attempt5_xai_primary_crossfitted_v1_1.py": "a874bf2a73f1d1e091105799a4a088dffe854346fec1d2248a1f22b3cd289e7c",
+    "attempt5_xai_common_v1_1.py": "210cbbb1e077d459eecce0de3ee918f9c8660926527b0fc3331b369496499261"
+  },
+  "pre_code_sha256": {
+    "167_attempt5_lock_xai_protocol_v1_1.py": "de793e17598782b24c5bb3610344ee717aacfc587ea6dee4e10647c9c3daf846",
+    "168_attempt5_xai_primary_crossfitted_v1_1.py": "f63879f757cd9ad82f356acda7ab9455a9bb100da47f8dca903ee1d5ac37606a",
+    "attempt5_xai_common_v1_1.py": "d8f44059e63e8a14f8c92d198c2674f01a16ec65cbbe819a5c4fef8b588cb6fa"
+  },
+  "protected_benchmark_accessed": false,
+  "reason_1": "The frozen Stage4B3B builder intentionally stores prefixed Fusion names (RichRep::<name>), while XAI v1.1 compared them to unprefixed RichRep names.",
+  "reason_2": "The original canary reconstruction API required full outer-fold coverage but the runner passed only the explanation subset. v1.1.1 verifies the full held-out fold against authoritative T4 OOF, then subsets the transformed held-out rows for XAI.",
+  "scientific_settings_changed": false,
+  "stage": "attempt5_xai_v1_1_prelock_technical_hotfix_v1_1_1",
+  "status": "PASS",
+  "tabpfn_checkpoint": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt"
+}

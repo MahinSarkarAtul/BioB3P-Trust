@@ -1,0 +1,19 @@
+{
+  "accelerate": "1.14.0",
+  "esmc_config_class": "EsmcConfig",
+  "esmc_tokenizer_class": "TokenizersBackend",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "peft": "0.20.0",
+  "pinned_transformers_commit": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+  "scipy_metadata": "1.15.2",
+  "scipy_runtime": "1.15.2",
+  "sklearn": "1.7.2",
+  "status": "PASS",
+  "tokenizers_version_metadata": "0.23.1",
+  "tokenizers_version_runtime": "0.23.1",
+  "torch": "2.7.0+cu128",
+  "transformers_commit": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+  "transformers_version_metadata": "5.16.0.dev0",
+  "transformers_version_runtime": "5.16.0.dev0"
+}

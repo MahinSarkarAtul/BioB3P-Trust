@@ -1,0 +1,27 @@
+{
+  "artifact_sha256": {
+    "results/attempt5_raic_balanced_retrieval_v1/preflight/RAIC_GEOMETRY_QUERY_DIAGNOSTICS.csv": "0c042cd843e8e3913cd7c478c3c5d15d2b8259567cc3095b1157a8edd5d318d9"
+  },
+  "completed_local": "2026-08-31T18:23:56+06:00",
+  "exact_sequence_hash_overlap_selected_neighbors": 0,
+  "interpretation_guardrail": "normalized edit similarity is a diagnostic, not sequence identity and not a homology percentage",
+  "max_selected_normalized_edit_similarity": 0.975,
+  "mean_esm_support_margin": -0.017480719136074185,
+  "mean_mi_support_margin": -4.9414652980910345,
+  "mean_natural_positive_fraction": 0.10888671875,
+  "mean_negative_view_topk_jaccard": 0.2540642368833192,
+  "mean_positive_view_topk_jaccard": 0.2882924586756139,
+  "median_natural_positive_fraction": 0.0625,
+  "outer_fold": 1,
+  "protected_benchmark_accessed": false,
+  "protocol_lock_payload_sha256": "3814dcee7cbb1d4931ba71b110e27cf234963d97832130924caefb868d4c97ef",
+  "query_n": 64,
+  "query_negative": 32,
+  "query_positive": 32,
+  "scientific_performance_evaluated": false,
+  "seed": 101,
+  "stage": "attempt5_raic_balanced_retrieval_v1",
+  "status": "PASS",
+  "summary_payload_sha256": "03cf43232a425c06ec3068ad02ddffd59d36657640560da03b1cd43b9dcf6158",
+  "version": "1.0.0"
+}

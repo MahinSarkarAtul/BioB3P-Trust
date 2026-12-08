@@ -1,0 +1,46 @@
+{
+  "calibration_change_allowed": false,
+  "created_local": "2026-08-30T18:10:26+06:00",
+  "deployment_lock_payload_sha256": "7c6134e8200e2b5734c1228cdaa05f2fd8f8c39e23c7aaa9c53d23d00662087b",
+  "deployment_preprocessor_audit_sha256": "76a4a091d9b8b3742abedd8d3416df3aabc8f2a9d675de83fa95a581e4f1d1c3",
+  "deployment_preprocessor_sha256": {
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0101.npz": "4b499c6e6c1fb247301ab04434e0bd170c27483201b7bc34726a8ff0f47e575c",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0202.npz": "6227a374e4cd67315b039e9d4f860db83723f4182f287a49610fa413acdcd7d1",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0303.npz": "8a255f3a9124db8bea7acbebf29ed44c30bd432ae8fb2509381e8598578c939c",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0404.npz": "76666882421e45867b9ff1e56c6580b8b44062a1a736818efa854f5e674831db",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0505.npz": "828d9d850943de567586489449be476a7deb23c46ceacacd31a42d31d5e38b80"
+  },
+  "deployment_threshold": 0.050780270248651505,
+  "deployment_threshold_hex": "0x1.9ffdf20000000p-5",
+  "development_negative": 6780,
+  "development_positive": 341,
+  "development_rows": 7121,
+  "external_closure_sha256": "fd646c7b0f1f16eac43120fcc871bc92956be2f2a4a871d4a13ac30a49292089",
+  "external_validation_route": "CLOSED_NO_STRICT_PANEL_NO_PREDICTION",
+  "feature_change_allowed": false,
+  "model_change_allowed": false,
+  "performance_candidate_search": "CLOSED",
+  "protected_benchmark_accessed_by_this_preflight": false,
+  "protected_prediction_exists": false,
+  "protected_runner_code_sha256": {
+    "code/134_attempt5_protected_85x85_integrity_open_v1.py": "30c4e183dbd3ee6211f4c685f1591cd8226285be711edddc4de16d538e7fd821",
+    "code/135_attempt5_build_protected_85x85_fusion2121_v1.py": "959126a6c48ac0ca52442095556553c04bb2864f55c944355346868b316dfc5a",
+    "code/136_attempt5_predict_protected_85x85_once_v1.py": "0d98787100117bfd41529a62b02be376b18eba050b4ee2dc9ab0434d54189dd5",
+    "code/137_attempt5_analyze_protected_85x85_v1.py": "ab5156a55af37b6bed99740221e90b478d369da61f2297b727bf2ae3c8d9fc68",
+    "code/138_pack_attempt5_protected_85x85_final_evidence_v1.sh": "eb814845f39b5f755990a33d8bf91f8f82723efd1303b92e486d3cf4ec19ac9f",
+    "code/attempt5_final_protected_common_v1.py": "58191cc22afb1b40479e87b98a10b2acbbe4b9eba1763b8c2caf281b51000757"
+  },
+  "runtime_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.2",
+    "tabpfn": "8.4.0"
+  },
+  "stage": "attempt5_final_preprotected_freeze_v1",
+  "status": "PASS",
+  "tabpfn_checkpoint_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+  "tabpfn_checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "threshold_change_allowed": false,
+  "version": "1.0.0"
+}

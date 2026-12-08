@@ -1,0 +1,32 @@
+{
+  "amendment_payload_sha256": "ee849cc832552e0ac2b00261c8e912859a78be101169e197897eeab3d22617f0",
+  "d1_threshold_candidate_count": 4644,
+  "d1_threshold_full_precision": 0.044258590787649155,
+  "d1_threshold_hex": "0x1.6a90fe0000000p-5",
+  "elapsed_seconds": 17.08568000793457,
+  "fingerprint": "26df3bd750f7c5b33bbef4eceb2451dbff8b1d1b1d340e0b7f49c1e48efbbc40",
+  "fold_preflight_payload_sha256": "c8d2e073e5dcf8f6e13acf6aabd60a4be34f24c695772eebbb805afdcca4416d",
+  "historical_execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+  "historical_final_npz_arrays": [
+    "classifier_sample_local_indices",
+    "outer_pred_labels",
+    "outer_probabilities",
+    "outer_val_indices",
+    "selected_source_indices"
+  ],
+  "historical_mi_seed": 1148403326,
+  "historical_model_seed": 1973301985,
+  "mi700_reconstructed": true,
+  "outer_fold": 5,
+  "outer_train_hash": "352d794588838aaf04587b60dfe4f5c312e30d65cc064b091a29783170a96db9",
+  "outer_train_rows": 5697,
+  "outer_val_hash": "0ec3fab196b157292400a4020f1b7cfadbc9acec6e37f1dffd478155dbd317d1",
+  "outer_val_rows": 1424,
+  "saved_final_vs_authoritative_oof_max_abs_delta": 1.1102230246251565e-16,
+  "seed": 101,
+  "selected_source_indices_sha256": "5f132ce4eb2de1162f414eef76539a2fbf9e690acbf4cfc6cb749b4f2570bf78",
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "PASS",
+  "variance_kept": 2121,
+  "version": "1.1.5"
+}

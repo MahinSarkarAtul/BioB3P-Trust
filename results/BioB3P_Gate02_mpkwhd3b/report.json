@@ -1,0 +1,162 @@
+{
+  "status": "GROUP_SPLIT_FEASIBLE",
+  "model_fitting_performed": false,
+  "protected_data_read": false,
+  "manifest_sha256": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+  "esm_lock_manifest_hash_matches": true,
+  "manifest_columns": [
+    "canonical_sequence",
+    "label"
+  ],
+  "parasail_version": "1.3.4",
+  "rule": "NW BLOSUM62 gap open 10 extend 1, parasail stats-selected global alignment matches / all alignment columns >= 0.80; connected components; not maximum over alternative alignments",
+  "seed": 101,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "groups": 5331,
+  "positive_bearing_groups": 261,
+  "negative_bearing_groups": 5076,
+  "largest_group": 291,
+  "singletons": 4919,
+  "alignments_evaluated": 5501011,
+  "same_component_pairs_skipped": 56199,
+  "component_merges": 1790,
+  "folds": [
+    {
+      "outer_fold": 1,
+      "validation_n": 1883,
+      "validation_positive": 68,
+      "training_positive": 273,
+      "validation_groups": 1065,
+      "inner": [
+        {
+          "fold": 1,
+          "validation_n": 1766,
+          "validation_positive": 94,
+          "training_positive": 179
+        },
+        {
+          "fold": 2,
+          "validation_n": 1738,
+          "validation_positive": 89,
+          "training_positive": 184
+        },
+        {
+          "fold": 3,
+          "validation_n": 1734,
+          "validation_positive": 90,
+          "training_positive": 183
+        }
+      ]
+    },
+    {
+      "outer_fold": 2,
+      "validation_n": 1354,
+      "validation_positive": 72,
+      "training_positive": 269,
+      "validation_groups": 1074,
+      "inner": [
+        {
+          "fold": 1,
+          "validation_n": 1926,
+          "validation_positive": 86,
+          "training_positive": 183
+        },
+        {
+          "fold": 2,
+          "validation_n": 1804,
+          "validation_positive": 98,
+          "training_positive": 171
+        },
+        {
+          "fold": 3,
+          "validation_n": 2037,
+          "validation_positive": 85,
+          "training_positive": 184
+        }
+      ]
+    },
+    {
+      "outer_fold": 3,
+      "validation_n": 1207,
+      "validation_positive": 67,
+      "training_positive": 274,
+      "validation_groups": 1045,
+      "inner": [
+        {
+          "fold": 1,
+          "validation_n": 2122,
+          "validation_positive": 101,
+          "training_positive": 173
+        },
+        {
+          "fold": 2,
+          "validation_n": 2038,
+          "validation_positive": 93,
+          "training_positive": 181
+        },
+        {
+          "fold": 3,
+          "validation_n": 1754,
+          "validation_positive": 80,
+          "training_positive": 194
+        }
+      ]
+    },
+    {
+      "outer_fold": 4,
+      "validation_n": 1363,
+      "validation_positive": 66,
+      "training_positive": 275,
+      "validation_groups": 1071,
+      "inner": [
+        {
+          "fold": 1,
+          "validation_n": 2054,
+          "validation_positive": 82,
+          "training_positive": 193
+        },
+        {
+          "fold": 2,
+          "validation_n": 1790,
+          "validation_positive": 103,
+          "training_positive": 172
+        },
+        {
+          "fold": 3,
+          "validation_n": 1914,
+          "validation_positive": 90,
+          "training_positive": 185
+        }
+      ]
+    },
+    {
+      "outer_fold": 5,
+      "validation_n": 1314,
+      "validation_positive": 68,
+      "training_positive": 273,
+      "validation_groups": 1076,
+      "inner": [
+        {
+          "fold": 1,
+          "validation_n": 1838,
+          "validation_positive": 98,
+          "training_positive": 175
+        },
+        {
+          "fold": 2,
+          "validation_n": 2194,
+          "validation_positive": 89,
+          "training_positive": 184
+        },
+        {
+          "fold": 3,
+          "validation_n": 1775,
+          "validation_positive": 86,
+          "training_positive": 187
+        }
+      ]
+    }
+  ],
+  "note": "Feasibility only: both classes present and no group overlap. Audit balance and minimum class sizes before approving any fit."
+}

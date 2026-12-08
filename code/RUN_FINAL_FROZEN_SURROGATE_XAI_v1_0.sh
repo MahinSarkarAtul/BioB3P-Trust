@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="${1:-$HOME/BioB3P_Trust}"
+cd "$ROOT"
+echo "========================================================================================================================"
+echo "BioB3P-Trust FINAL FROZEN-SURROGATE INTERPRETABILITY PIPELINE v1.0"
+echo "No fresh TabPFN refit | No protected access | 25 cross-fitted surrogate folds"
+echo "========================================================================================================================"
+python code/220_freeze_intervention_xai_closure_v1_0.py --root "$ROOT"
+python code/221_run_frozen_output_surrogate_xai_v1_0.py --root "$ROOT"
+python code/222_analyze_frozen_output_surrogate_xai_v1_0.py --root "$ROOT"
+echo "========================================================================================================================"
+echo "PIPELINE COMPLETE"
+echo "Results: $ROOT/results/attempt5_frozen_surrogate_interpretability_v1_0"
+echo "========================================================================================================================"

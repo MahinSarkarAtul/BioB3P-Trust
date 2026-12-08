@@ -1,0 +1,176 @@
+{
+  "status": "COMPLETE",
+  "protected_test_read": false,
+  "development_dataset": {
+    "name": "B_PRIMARY_B3BPFN_training_pool",
+    "rows": 7121,
+    "positive": 341,
+    "negative": 6780
+  },
+  "cv": {
+    "outer_folds": 5,
+    "inner_folds_for_threshold_selection": 3,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "threshold_rule": "maximize MCC on inner out-of-fold training predictions only"
+  },
+  "feature_groups": {
+    "length_only": [
+      "length"
+    ],
+    "biology_4": [
+      "length",
+      "net_charge_pH7_4",
+      "gravy",
+      "aromatic_fraction"
+    ],
+    "physchem_full": [
+      "length",
+      "molecular_weight",
+      "net_charge_pH7_4",
+      "charge_density_pH7_4",
+      "isoelectric_point",
+      "gravy",
+      "aromatic_fraction",
+      "hydrophobic_fraction",
+      "polar_fraction",
+      "positive_residue_fraction",
+      "negative_residue_fraction",
+      "proline_fraction",
+      "glycine_fraction"
+    ]
+  },
+  "experiments": {
+    "length_logistic": {
+      "runs": 15,
+      "metric_mean": {
+        "mcc": 0.14628480332924357,
+        "auprc": 0.10643524386965142,
+        "auroc": 0.7233439614783966,
+        "balanced_accuracy": 0.6632756565496533,
+        "sensitivity": 0.6650468883205457,
+        "specificity": 0.6615044247787609,
+        "f1": 0.15819896389112423,
+        "threshold": 0.5333333333333332
+      },
+      "metric_sd": {
+        "mcc": 0.032614542818039736,
+        "auprc": 0.010402726888401471,
+        "auroc": 0.026399836308795933,
+        "balanced_accuracy": 0.03976972251006619,
+        "sensitivity": 0.11790975117166712,
+        "specificity": 0.05821422804975369,
+        "f1": 0.015238889605718361,
+        "threshold": 0.04478785974962838
+      }
+    },
+    "biology4_logistic": {
+      "runs": 15,
+      "metric_mean": {
+        "mcc": 0.2479132730248901,
+        "auprc": 0.18774741262462116,
+        "auroc": 0.7911232355581709,
+        "balanced_accuracy": 0.7044048490243859,
+        "sensitivity": 0.5347684001136687,
+        "specificity": 0.8740412979351031,
+        "f1": 0.2650198212826003,
+        "threshold": 0.6599999999999999
+      },
+      "metric_sd": {
+        "mcc": 0.025846243300417186,
+        "auprc": 0.022033314749466168,
+        "auroc": 0.02190752949107607,
+        "balanced_accuracy": 0.024533929710087353,
+        "sensitivity": 0.0569241756725899,
+        "specificity": 0.016024709398248717,
+        "f1": 0.020138457862825004,
+        "threshold": 0.025424959615082402
+      }
+    },
+    "physchem_logistic": {
+      "runs": 15,
+      "metric_mean": {
+        "mcc": 0.29945450136566726,
+        "auprc": 0.22871229337340052,
+        "auroc": 0.8141593601443825,
+        "balanced_accuracy": 0.7144718179692037,
+        "sensitivity": 0.5141943734015345,
+        "specificity": 0.9147492625368732,
+        "f1": 0.3216380763261439,
+        "threshold": 0.7063333333333334
+      },
+      "metric_sd": {
+        "mcc": 0.04310165442076979,
+        "auprc": 0.02799365223567331,
+        "auroc": 0.022410475277179757,
+        "balanced_accuracy": 0.0343541712076858,
+        "sensitivity": 0.0765852604857258,
+        "specificity": 0.019337049000859644,
+        "f1": 0.03847554613169021,
+        "threshold": 0.03275813239632622
+      }
+    },
+    "physchem_xgboost": {
+      "runs": 15,
+      "metric_mean": {
+        "mcc": 0.44238244671584354,
+        "auprc": 0.43853117984792145,
+        "auroc": 0.8783195637923418,
+        "balanced_accuracy": 0.6976611793877484,
+        "sensitivity": 0.4154305200341006,
+        "specificity": 0.9798918387413963,
+        "f1": 0.4572628979796493,
+        "threshold": 0.7716666666666666
+      },
+      "metric_sd": {
+        "mcc": 0.05358721152820641,
+        "auprc": 0.04965264674737676,
+        "auroc": 0.014782772478850898,
+        "balanced_accuracy": 0.0355548901594575,
+        "sensitivity": 0.07742002789556346,
+        "specificity": 0.01037502928340174,
+        "f1": 0.051688348744494586,
+        "threshold": 0.048168849843421575
+      }
+    },
+    "physchem_logistic_LABEL_PERMUTATION_SANITY": {
+      "runs": 15,
+      "metric_mean": {
+        "mcc": 0.0036010322166177395,
+        "auprc": 0.04725317249184635,
+        "auroc": 0.4797246049888468,
+        "balanced_accuracy": 0.49802016612724354,
+        "sensitivity": 0.7686558681443592,
+        "specificity": 0.22738446411012786,
+        "f1": 0.07247369745957591,
+        "threshold": 0.4149999999999999
+      },
+      "metric_sd": {
+        "mcc": 0.018683158570385144,
+        "auprc": 0.003951536980989978,
+        "auroc": 0.028029501529750176,
+        "balanced_accuracy": 0.014237218475885155,
+        "sensitivity": 0.4052556179335711,
+        "specificity": 0.40321863252224155,
+        "f1": 0.03765452120273599,
+        "threshold": 0.14846837085001352
+      }
+    }
+  },
+  "software": {
+    "python": "3.10.19",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "xgboost": "3.2.0"
+  },
+  "notes": [
+    "No protected B3BPFN test FASTA was parsed.",
+    "No feature selection was performed.",
+    "Scaling was fit inside each training fold only.",
+    "Thresholds were selected using inner OOF predictions from outer-training data only.",
+    "The label-permutation experiment is a sanity control and not a production model."
+  ]
+}

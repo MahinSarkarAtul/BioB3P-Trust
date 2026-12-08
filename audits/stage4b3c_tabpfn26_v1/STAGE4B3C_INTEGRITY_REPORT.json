@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "feature_frequency": "results/stage4b3c_tabpfn26_v1/TABLE_STAGE4B3C_OUTER_FEATURE_FREQUENCY.csv",
+    "nested_summary": "results/stage4b3c_tabpfn26_v1/TABLE_STAGE4B3C_NESTED_SUMMARY.csv",
+    "oof_predictions": "results/stage4b3c_tabpfn26_v1/STAGE4B3C_OOF_PREDICTIONS.csv",
+    "outer_metrics": "results/stage4b3c_tabpfn26_v1/STAGE4B3C_OUTER_METRICS.csv",
+    "pooled_oof_by_seed": "results/stage4b3c_tabpfn26_v1/STAGE4B3C_POOLED_OOF_METRICS_BY_SEED.csv"
+  },
+  "completed_local": "2026-08-23T00:41:37+06:00",
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+  "expected_outer_branch_records": 90,
+  "observed_outer_branch_records": 90,
+  "oof_prediction_records": 128178,
+  "protected_test_loaded": false,
+  "requested_seeds": [
+    101,
+    202,
+    303
+  ],
+  "stage": "4B3C",
+  "status": "PASS",
+  "tabpfn_distribution": "7.1.1",
+  "tabpfn_model_version": "v2.6",
+  "version": "1.0"
+}

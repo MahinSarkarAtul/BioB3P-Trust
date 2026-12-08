@@ -1,0 +1,43 @@
+{
+  "branch": {
+    "id": "T3",
+    "k": 700,
+    "representation": "Fusion2121",
+    "sampling": "undersample_1_to_5"
+  },
+  "execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+  "inner_meta": [
+    {
+      "features_model": 700,
+      "inner_fold": 1,
+      "model_seed": 58416587,
+      "sample_indices_sha256": "4797f7c61a8c83e4b5733fdf764885551cd1fdc6031ce093f2c85a860fe2ca0c",
+      "sampling_seed": 1449100653,
+      "train_rows_before_sampling": 3798,
+      "train_rows_model": 1092,
+      "validation_rows": 1899
+    },
+    {
+      "features_model": 700,
+      "inner_fold": 2,
+      "model_seed": 1490914627,
+      "sample_indices_sha256": "51df14f7a004bfa74b860964f7827e96f7bd64356eedc9470cca9b785a9769cb",
+      "sampling_seed": 1303906685,
+      "train_rows_before_sampling": 3798,
+      "train_rows_model": 1092,
+      "validation_rows": 1899
+    },
+    {
+      "features_model": 700,
+      "inner_fold": 3,
+      "model_seed": 1111046426,
+      "sample_indices_sha256": "9e28abeaead9d4fef6aef34f0010dcf6e6ed9fc5fca673ef3f92ceae46134e46",
+      "sampling_seed": 1428299482,
+      "train_rows_before_sampling": 3798,
+      "train_rows_model": 1092,
+      "validation_rows": 1899
+    }
+  ],
+  "outer_train_hash": "ac74027fb60c9ec52f0c03636b2ddad80f4d5a526ff9cc679fead5a9a8532e20",
+  "status": "IN_PROGRESS"
+}

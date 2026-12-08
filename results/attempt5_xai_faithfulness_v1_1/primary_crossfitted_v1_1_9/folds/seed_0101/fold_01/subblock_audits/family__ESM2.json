@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "ESM2",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__ESM2.csv",
+  "data_sha256": "0fbaf12643f93e65ee9f7e64794614353d0ae2cc9a1ba61b551ac3582856912a",
+  "elapsed_seconds": 38.16952466964722,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "ab79a78548b5a0f8eb03979459eb00a44b1ab9318ada1b0e4f9ede6a77b8b10b",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "fa8c1ed6acda6ecfda31ced996f6c96932216ae639d6b709fccd4d408b31f979",
+  "version": "1.1.9"
+}

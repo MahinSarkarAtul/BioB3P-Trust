@@ -1,0 +1,9 @@
+{
+  "candidate_count": 6,
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "note": "Diagnostic only; smoke results are not part of Stage 4B2 scientific results.",
+  "outer_fold": 1,
+  "outer_seed": 101,
+  "protected_test_loaded": false,
+  "status": "PASS"
+}

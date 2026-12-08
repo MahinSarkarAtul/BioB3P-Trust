@@ -1,0 +1,218 @@
+{
+  "biocore": {
+    "always_retained_in_biohybrid": true,
+    "code_feature_names": [
+      "length",
+      "molecular_weight",
+      "net_charge_pH7_4",
+      "charge_density_pH7_4",
+      "isoelectric_point",
+      "gravy",
+      "aromatic_fraction",
+      "hydrophobic_fraction",
+      "polar_fraction",
+      "positive_residue_fraction",
+      "negative_residue_fraction",
+      "proline_fraction",
+      "glycine_fraction"
+    ],
+    "feature_count": 13,
+    "implementation_authority": "code/05_stage0_1_physchem_baselines.py",
+    "spec_to_code_name_mapping": {
+      "GRAVY": "gravy",
+      "aromatic_fraction": "aromatic_fraction",
+      "charge_density": "charge_density_pH7_4",
+      "glycine_fraction": "glycine_fraction",
+      "hydrophobic_fraction": "hydrophobic_fraction",
+      "isoelectric_point": "isoelectric_point",
+      "length": "length",
+      "molecular_weight": "molecular_weight",
+      "negative_fraction": "negative_residue_fraction",
+      "net_charge_pH_7_4": "net_charge_pH7_4",
+      "polar_fraction": "polar_fraction",
+      "positive_fraction": "positive_residue_fraction",
+      "proline_fraction": "proline_fraction"
+    },
+    "xgboost_scaling": "none; preserve prior BioCore XGBoost representation"
+  },
+  "candidate_space": {
+    "BioCore": 4,
+    "BioHybrid": 16,
+    "RichRep": 16,
+    "total_candidate_inner_evaluations": 540,
+    "total_per_outer_fold": 36
+  },
+  "claims": {
+    "no_sota_from_development_point_estimate": true,
+    "note": "Stage 4B2 is development selection/evaluation only. Final superiority requires paired protected-test uncertainty according to the frozen protocol.",
+    "protected_test_opened_once_after_final_lock": true
+  },
+  "created_local": "2026-08-22T19:37:58+0600",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "imbalance": {
+    "undersample_1_to_5": {
+      "draw_rule": "same deterministic negative draw is reused across representations/profiles for the same seed/fold/draw",
+      "prediction_rule": "average probabilities across the three precommitted draws before thresholding",
+      "sampling_scope": "classifier fitting only; feature preprocessing/MI sees the full current training partition",
+      "scale_pos_weight": 1.0,
+      "screening_draws": 3,
+      "training_rows": "all positives + exactly 5*N_positive negatives when available"
+    },
+    "weighted_full": {
+      "ensemble_draws": 1,
+      "scale_pos_weight": "N_negative/N_positive computed from current training partition only",
+      "training_rows": "all current training-partition rows"
+    }
+  },
+  "input_locks": {
+    "biocore_implementation_sha256": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+    "biocore_spec_sha256": "a645d318ac9e5ecffb962f2025d217a0ef937858ca8cca053dd6aa880d87682e",
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "model_selection_protocol_sha256": "80b843885876a763e704a92b12712fbc57e24408a38b0eff115c78f890bbc7fa",
+    "richrep_dimension": 841,
+    "richrep_raw_inf_values": 0,
+    "richrep_raw_nan_values": 72,
+    "stage4b1_report_sha256": "a44aca8ed3b626b862989cbe3da8adaa1349001f1a8b681ebfc3899d68b1adb3",
+    "stage4b1_sha256s_sha256": "f62b776200f262dd17bd6b50c95249d9cce260d9ed6cf6ad5df8df486846e7fd",
+    "stage4b2_runner_script_sha256": "85846932f7d59a606b2493cb044786af99b0ec71a08adf58e6f4bd1829643091"
+  },
+  "metrics": {
+    "primary": [
+      "MCC",
+      "AUPRC"
+    ],
+    "secondary": [
+      "AUROC",
+      "balanced_accuracy",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "F1"
+    ]
+  },
+  "nested_cv": {
+    "candidate_rank": [
+      "higher inner MCC",
+      "higher inner AUPRC",
+      "lower model complexity",
+      "lexical candidate id"
+    ],
+    "inner_folds": 3,
+    "inner_selection": [
+      "representation",
+      "K",
+      "imbalance strategy",
+      "XGBoost profile",
+      "threshold"
+    ],
+    "inner_splitter": "StratifiedKFold(shuffle=True, random_state=seed + outer_fold*10000 + 17)",
+    "outer_folds": 5,
+    "outer_splitter": "StratifiedKFold(shuffle=True, random_state=seed)",
+    "outer_validation_role": "estimate the entire prespecified nested procedure only; outer validation never chooses K/profile/threshold for its own fold",
+    "screening_seeds": [
+      101,
+      202,
+      303
+    ],
+    "threshold_grid": {
+      "points": 181,
+      "start": 0.05,
+      "stop": 0.95
+    },
+    "threshold_rule": "maximize MCC on inner OOF probabilities; exact tie -> threshold closest to 0.5, then lower threshold"
+  },
+  "procedures_reported_on_outer_validation": [
+    "nested_BioCore",
+    "nested_RichRep",
+    "nested_BioHybrid",
+    "nested_GLOBAL"
+  ],
+  "project": "BioB3P-Trust",
+  "representations": {
+    "BioCore": "13 frozen BioCore features; no K",
+    "BioHybrid_K": "all 13 BioCore features + top-K train-only MI-ranked RichRep features",
+    "RichRep_K": "top-K train-only MI-ranked RichRep features",
+    "biohybrid_redundancy_rule": "No post-hoc correlation pruning in Stage 4B2; no unregistered redundancy threshold is introduced. BioCore is always preserved.",
+    "biohybrid_total_dimensions": {
+      "100": 113,
+      "300": 313,
+      "500": 513,
+      "700": 713
+    }
+  },
+  "resume_contract": {
+    "candidate_checkpoint": "atomic JSON after each completed candidate inner evaluation",
+    "fold_completion_marker": "written only after all four outer procedures are complete",
+    "outer_procedure_checkpoint": "atomic JSON+NPZ after each completed outer procedure evaluation",
+    "rerun": "same command validates signatures and skips completed checkpoints"
+  },
+  "richrep_preprocessing": {
+    "k_grid": [
+      100,
+      300,
+      500,
+      700
+    ],
+    "mi_selector": "mutual_info_classif on scaled RichRep training features only",
+    "mi_tie_break": "descending MI, then original feature index ascending",
+    "nan_transform": "constant_zero",
+    "nan_transform_note": "No rows are dropped. Stage 4B1 raw NaNs remain audited; Stage 4B2 transforms NaN to 0 explicitly within each train/validation pipeline.",
+    "positive_or_negative_infinity": "hard_fail",
+    "raw_dimension": 841,
+    "scaling": "StandardScaler fit on training partition only, before MI ranking",
+    "value_based_deduplication": false,
+    "variance_filter": "VarianceThreshold(threshold=0) fit on training partition only"
+  },
+  "scientific_scope": {
+    "development_only": true,
+    "global_homology_filtering": false,
+    "negative": 6780,
+    "peptide_deletion_for_descriptor_nan": false,
+    "positive": 341,
+    "protected_test_development_access": false,
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "software_at_lock_creation": {
+    "cpu_count": 32,
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19"
+  },
+  "stage": "4B2",
+  "status": "LOCKED_BEFORE_RICHREP_XGBOOST_RESULTS",
+  "version": "1.0",
+  "xgboost": {
+    "execution_threads": "min(user --n-jobs, available CPU); not a selected hyperparameter",
+    "fixed": {
+      "eval_metric": "logloss",
+      "missing": "NaN is not passed to XGBoost; Stage 4B2 explicit zero transform is applied first",
+      "objective": "binary:logistic",
+      "tree_method": "hist",
+      "verbosity": 0
+    },
+    "gpu": false,
+    "profiles": {
+      "XGB_A_BASELINE": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.03,
+        "max_depth": 4,
+        "min_child_weight": 1.0,
+        "n_estimators": 300,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8
+      },
+      "XGB_B_REGULARIZED": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 2.0,
+        "n_estimators": 500,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5.0,
+        "subsample": 0.9
+      }
+    },
+    "rationale": "small locked profile set; no giant hyperparameter search"
+  }
+}

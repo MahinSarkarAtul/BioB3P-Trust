@@ -1,0 +1,216 @@
+{
+  "branches": [
+    {
+      "backbone": "E2_150",
+      "depth": 4,
+      "key": "E2_150|r1|last4",
+      "rank": 1
+    },
+    {
+      "backbone": "E2_150",
+      "depth": 16,
+      "key": "E2_150|r1|last16",
+      "rank": 1
+    },
+    {
+      "backbone": "E2_150",
+      "depth": 4,
+      "key": "E2_150|r4|last4",
+      "rank": 4
+    },
+    {
+      "backbone": "E2_150",
+      "depth": 16,
+      "key": "E2_150|r4|last16",
+      "rank": 4
+    },
+    {
+      "backbone": "E2_650",
+      "depth": 4,
+      "key": "E2_650|r1|last4",
+      "rank": 1
+    },
+    {
+      "backbone": "E2_650",
+      "depth": 16,
+      "key": "E2_650|r1|last16",
+      "rank": 1
+    },
+    {
+      "backbone": "E2_650",
+      "depth": 4,
+      "key": "E2_650|r4|last4",
+      "rank": 4
+    },
+    {
+      "backbone": "E2_650",
+      "depth": 16,
+      "key": "E2_650|r4|last16",
+      "rank": 4
+    }
+  ],
+  "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+  "confirmation_outer_evaluations": 10,
+  "created_before_peft_scientific_results": true,
+  "engineering_config": {
+    "effective_batch_size": 32,
+    "eval_batch_size": 16,
+    "grad_accum": 4,
+    "micro_batch": 8
+  },
+  "engineering_policy": {
+    "checkpoint_every_updates": 25,
+    "effective_batch_size": 32,
+    "eval_batch_multiplier": 2,
+    "pilot_micro_batch_candidates": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "pilot_optimizer_updates": 2,
+    "pilot_sequence_count": 96,
+    "worst_case_branch": {
+      "backbone": "E2_650",
+      "depth": 16,
+      "rank": 4
+    }
+  },
+  "finalists": [
+    "E2_150",
+    "E2_650"
+  ],
+  "frozen_outer_metrics_sha256": "a3fcf62851725a9b1f7103be1383369a0bacd17e0005a49a74c31818d705fd51",
+  "frozen_ranking": [
+    {
+      "auprc_mean": 0.5461573447698246,
+      "auroc_mean": 0.8932774546268424,
+      "backbone": "E2_150",
+      "mcc_mean": 0.515230108862735,
+      "mcc_sd": 0.03588200497907512,
+      "rank": 1
+    },
+    {
+      "auprc_mean": 0.5442013968118875,
+      "auroc_mean": 0.8986587978785203,
+      "backbone": "E2_650",
+      "mcc_mean": 0.5148114935652205,
+      "mcc_sd": 0.04256775040560185,
+      "rank": 2
+    }
+  ],
+  "frozen_ranking_rule": [
+    "mcc_mean desc",
+    "auprc_mean desc",
+    "auroc_mean desc",
+    "mcc_sd asc",
+    "backbone key"
+  ],
+  "frozen_screen_lock_sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b",
+  "frozen_summary_sha256": "ef162a69edf00fc2e76e51a3a4d5c10aed70dbeda2bcc4e466f06ec2da5aa37f",
+  "lock_version": "1.1",
+  "locker_revision": "1.1-pre-result-factorial-depth-amendment",
+  "locker_sha256": "f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e",
+  "model_weight_sha256": {
+    "E2_150": "c3f1da8aea53bddd32c246c86168c23b9fd72341fb9db9a94436f855f5053566",
+    "E2_650": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0"
+  },
+  "name": "full-factorial PEFT backbone x rank x adaptation-depth execution lock",
+  "peft_redesign_closed_after_lock": true,
+  "pilot_audit_sha256": "2081cbb2abe1d2c8ee031fdfdf2b76fe94f83c81c5fdf4f44a202467fd75e005",
+  "pre_result_scientific_amendment": {
+    "all_other_peft_families_closed": true,
+    "change": "adaptation depth expanded from last4 only to predeclared {last4,last16} full factorial",
+    "changed_from_original_last4_only_plan": true,
+    "reason": "bounded literature-supported depth factor added before any Stage 5A-2 scientific result"
+  },
+  "preflight_audit_sha256": "8fc3d130a01ee3156cc6e7936ef0dc4bbe06347453b8c961751988518c28642e",
+  "prelock_spec_sha256": "67cc659b90c41bb09c963a4aca43f332274697d103af6597fb099fee3b66655b",
+  "protected_test_loaded": false,
+  "runner_sha256": "26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad",
+  "runtime_sha256": "4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494",
+  "scientific_spec": {
+    "backbones": [
+      "E2_150",
+      "E2_650"
+    ],
+    "closed_choices": [
+      "no additional backbone",
+      "no LoRA rank outside {1,4}",
+      "no adaptation depth outside {last4,last16}",
+      "Q/K/V projections only",
+      "no QLoRA/DoRA/IA3/AdaLoRA",
+      "no ESM-C/ProtT5/Ankh in Stage 5A-2",
+      "no augmentation",
+      "no balanced sampler",
+      "no focal/Stable-MCC loss",
+      "no protected test"
+    ],
+    "confirmation_outer_evaluations": 10,
+    "confirmation_seeds": [
+      202,
+      303
+    ],
+    "depths": [
+      4,
+      16
+    ],
+    "design": "full_factorial_backbone_rank_depth",
+    "early_stopping": {
+      "calibration_fraction": 0.15,
+      "metric": "train-only calibration AUPRC",
+      "patience": 2
+    },
+    "epochs": 8,
+    "head": {
+      "dropout": 0.2,
+      "feature_selection": "Sparsemax hidden-channel gate trained only in the current model-training partition",
+      "hidden_head": 256,
+      "pooling": "masked_mean + gated_attention"
+    },
+    "inner_folds_for_threshold": 3,
+    "lora_alpha_rule": "2 * rank",
+    "lora_dropout": 0.05,
+    "loss": "weighted BCE only",
+    "lr": 0.0001,
+    "max_grad_norm": 1.0,
+    "optimizer": "AdamW",
+    "outer_folds": 5,
+    "ranks": [
+      1,
+      4
+    ],
+    "scheduler": "10% linear warmup then cosine decay with floor 0.05",
+    "screen_outer_evaluations": 40,
+    "screen_seed": 101,
+    "selection_rule": [
+      "mean MCC desc",
+      "mean AUPRC desc",
+      "mean AUROC desc",
+      "MCC SD asc",
+      "deterministic configuration key"
+    ],
+    "stage": "5A-2",
+    "target_modules": [
+      "Q",
+      "K",
+      "V"
+    ],
+    "threshold_grid_start": 0.05,
+    "threshold_grid_step": 0.0049999999999999975,
+    "threshold_grid_stop": 0.95,
+    "threshold_protocol": "3-fold inner OOF MCC on the current outer-training partition; outer validation untouched",
+    "weight_decay": 0.0001
+  },
+  "scientific_spec_sha256": "a780ec995db8b3f69c0fb618ac586e32a30961052b8d07317d8aca696a6372f7",
+  "screen_outer_evaluations": 40,
+  "stage": "5A-2",
+  "threshold_protocol": "3-fold inner OOF MCC on the current outer-training partition; outer validation untouched",
+  "winner_rule": [
+    "mean MCC desc",
+    "mean AUPRC desc",
+    "mean AUROC desc",
+    "MCC SD asc",
+    "deterministic configuration key"
+  ]
+}

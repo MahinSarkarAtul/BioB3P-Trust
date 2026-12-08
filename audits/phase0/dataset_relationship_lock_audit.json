@@ -1,0 +1,47 @@
+{
+  "deepb3p_release": {
+    "train_positive_rows": 329,
+    "train_positive_unique": 329,
+    "train_negative_rows": 6851,
+    "train_negative_unique": 6851,
+    "test_positive_rows": 99,
+    "test_positive_unique": 98,
+    "test_negative_rows": 99,
+    "test_negative_unique": 99,
+    "test_positive_within_file_duplicate_groups": 1,
+    "positive_exact_train_test_overlap_unique": 1,
+    "positive_test_rows_affected_by_train_overlap": 1,
+    "negative_exact_train_test_overlap_unique": 85,
+    "negative_test_rows_affected_by_train_overlap": 85,
+    "negative_test_overlap_percent_rows": 85.85858585858585,
+    "positive_exact_unseen_unique": 97,
+    "negative_exact_unseen_unique": 14,
+    "pos_fasta_rows": 428,
+    "pos_fasta_unique": 426,
+    "pos_fasta_duplicate_groups": 2
+  },
+  "b3bpfn_release": {
+    "all_positive_unique": 426,
+    "all_negative_unique": 6865,
+    "train_positive_unique": 341,
+    "train_negative_unique": 6780,
+    "test_positive_unique": 85,
+    "test_negative_unique": 85,
+    "fixed_split_exact_disjoint": true
+  },
+  "relationship": {
+    "b3bpfn_all_positive_equals_unique_union_of_deepb3p_train_and_test_positive": true,
+    "b3bpfn_all_negative_equals_unique_union_of_deepb3p_train_and_test_negative": true,
+    "deepb3p_positive_unique_union_count": 426,
+    "deepb3p_negative_unique_union_count": 6865,
+    "b3bpfn_positive_count": 426,
+    "b3bpfn_negative_count": 6865,
+    "interpretation_if_both_equal": "B3BPFN uses the same unique sequence universe as the released DeepB3P benchmark, after exact deduplication and a new fixed split. It is not an independent external dataset relative to DeepB3P."
+  },
+  "track_status_recommendation": {
+    "track_A_release": "Literature-comparable DeepB3P released benchmark. Preserve unchanged for historical reproduction, but do not describe the released split as exact-sequence-disjoint.",
+    "track_B_primary": "B3BPFN fixed split. Internally exact-sequence-disjoint and recommended as the primary development/evaluation split if set-equivalence is confirmed. It is a cleaner re-split of the same sequence universe, not an external dataset.",
+    "track_C": "Robustness suite: similarity, matched random negatives, CPP, length/source analyses.",
+    "track_D": "Strict external experimental data after overlap/provenance decontamination."
+  }
+}

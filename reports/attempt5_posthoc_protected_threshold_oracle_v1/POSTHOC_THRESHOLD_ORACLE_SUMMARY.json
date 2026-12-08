@@ -1,0 +1,65 @@
+{
+  "diagnostic_deltas": {
+    "mcc_oracle_minus_frozen": 0.02268127658641661,
+    "predictions_changed": 2,
+    "sensitivity_oracle_minus_frozen": 0.02352941176470591,
+    "specificity_oracle_minus_frozen": 0.0,
+    "threshold_shift": -0.004631078988313754
+  },
+  "input_artifacts": {
+    "final_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+    "locks/attempt5_final_preprotected_freeze_v1/ATTEMPT5_FINAL_PREPROTECTED_FREEZE_LOCK_v1.0.json": "ba65a6fb37ab4657401f1afcbc6233b0f318376263cc9d1003fdb34c0c2325d9",
+    "results/attempt5_protected_85x85_once_v1/PROTECTED_85X85_FROZEN_PREDICTIONS.csv": "d9f0db67c890988e60ad908be9552eb45f3990ce8602319d5c6b7fd3a459aae2",
+    "results/attempt5_protected_85x85_once_v1/PROTECTED_85X85_METRICS.json": "40b83c5c049eca28ab27c77f2796c2460897cac2f18ab946c7af2f135f17e3ce"
+  },
+  "interpretation_rules": [
+    "Official protected MCC remains the frozen-threshold MCC.",
+    "Oracle MCC may be reported only as a post-hoc threshold-sensitivity diagnostic.",
+    "Do not compare oracle MCC to published protected-test MCC as if both were prospectively frozen.",
+    "Do not update deployment threshold from this diagnostic.",
+    "Do not retrain, recalibrate, or reselect the model based on this result."
+  ],
+  "official_frozen_result": {
+    "balanced_accuracy": 0.888235294117647,
+    "f1": 0.8848484848484849,
+    "fn": 12,
+    "fp": 7,
+    "mcc": 0.7778174593052023,
+    "precision": 0.9125,
+    "predicted_positive": 80,
+    "sensitivity": 0.8588235294117647,
+    "specificity": 0.9176470588235294,
+    "threshold": 0.050780270248651505,
+    "threshold_hex": "0x1.9ffdf20000000p-5",
+    "tn": 78,
+    "tp": 73
+  },
+  "posthoc_oracle_result": {
+    "balanced_accuracy": 0.8999999999999999,
+    "f1": 0.8982035928143712,
+    "fn": 10,
+    "fp": 7,
+    "mcc": 0.8004987358916189,
+    "precision": 0.9146341463414634,
+    "predicted_positive": 82,
+    "sensitivity": 0.8823529411764706,
+    "specificity": 0.9176470588235294,
+    "threshold": 0.04614919126033775,
+    "threshold_hex": "0x1.7a0dde666665bp-5",
+    "tn": 78,
+    "tp": 75
+  },
+  "protected_set": {
+    "n": 170,
+    "negative": 85,
+    "positive": 85
+  },
+  "ranking_metrics_unchanged": {
+    "auprc": 0.9598458637081576,
+    "auroc": 0.9516955017301038
+  },
+  "scientific_status": "POSTHOC_DIAGNOSTIC_ONLY_NOT_VALID_PROTECTED_TUNING",
+  "stage": "attempt5_posthoc_protected_threshold_oracle_v1",
+  "status": "PASS",
+  "warning": "The oracle threshold was selected using the protected 85+85 labels. It is not a legitimate protected operating threshold and must not replace the official frozen result."
+}

@@ -1,0 +1,202 @@
+{
+  "deepb3p": {
+    "counts": {
+      "train_pos": {
+        "rows": 329,
+        "unique": 329
+      },
+      "train_neg": {
+        "rows": 6851,
+        "unique": 6851
+      },
+      "test_pos": {
+        "rows": 99,
+        "unique": 98
+      },
+      "test_neg": {
+        "rows": 99,
+        "unique": 99
+      },
+      "pos_all_file": {
+        "rows": 428,
+        "unique": 426
+      },
+      "legacy_neg_file": {
+        "rows": 3362,
+        "unique": 3362
+      },
+      "demo_test_file": {
+        "rows": 1,
+        "unique": 1
+      }
+    },
+    "split_overlap_counts": {
+      "deep_trainpos_vs_testpos": 1,
+      "deep_trainneg_vs_testneg": 85,
+      "deep_trainpos_vs_trainneg": 0,
+      "deep_trainpos_vs_testneg": 0,
+      "deep_testpos_vs_trainneg": 0,
+      "deep_testpos_vs_testneg": 0
+    },
+    "pos_fasta_equals_trainpos_plus_testpos": true,
+    "pseudo_positive_csv": {
+      "file": "external_repos/deepB3P/data/df_all_final_1000.csv",
+      "rows": 6522,
+      "columns": [
+        "peptide"
+      ],
+      "sequence_candidate_columns": [
+        {
+          "column": "peptide",
+          "plausible_fraction": 1.0,
+          "rows_plausible": 6522,
+          "unique_sequences": 6522,
+          "duplicates_extra": 0,
+          "overlap_real_train_pos": 4,
+          "overlap_test_pos": 0
+        }
+      ]
+    }
+  },
+  "b3bpfn": {
+    "counts": {
+      "all_pos": {
+        "rows": 426,
+        "unique": 426
+      },
+      "all_neg": {
+        "rows": 6865,
+        "unique": 6865
+      },
+      "train_pos": {
+        "rows": 341,
+        "unique": 341
+      },
+      "train_neg": {
+        "rows": 6780,
+        "unique": 6780
+      },
+      "test_pos": {
+        "rows": 85,
+        "unique": 85
+      },
+      "test_neg": {
+        "rows": 85,
+        "unique": 85
+      },
+      "fit_pos": {
+        "rows": 341,
+        "unique": 341
+      },
+      "fit_neg": {
+        "rows": 1705,
+        "unique": 1705
+      },
+      "fit_mixed": {
+        "rows": 2046,
+        "unique": 2046
+      }
+    },
+    "split_integrity": {
+      "all_positive_equals_train_plus_test": true,
+      "all_negative_equals_train_plus_test": true,
+      "fit_pos_equals_train_pos": true,
+      "fit_neg_subset_train_neg": true,
+      "fit_mixed_equals_fitpos_plus_fitneg": true
+    },
+    "overlap_counts": {
+      "trainpos_vs_testpos": 0,
+      "trainneg_vs_testneg": 0,
+      "trainpos_vs_trainneg": 0,
+      "trainpos_vs_testneg": 0,
+      "testpos_vs_trainneg": 0,
+      "testpos_vs_testneg": 0
+    },
+    "released_split_summary": {
+      "purpose": "Exact raw sequence split used for the reported final BBB peptide TabPFN model.",
+      "source_files": {
+        "positive": "data/all_positive.fasta",
+        "negative": "data/all_negative.fasta"
+      },
+      "randomization": {
+        "seed": 42,
+        "test_ratio_argument": 0.2,
+        "n_test_positive": 85,
+        "n_test_negative": 85,
+        "split_function": "train_peptide_final.create_balanced_split"
+      },
+      "source_counts": {
+        "positive": 426,
+        "negative": 6865,
+        "total": 7291
+      },
+      "final_evaluation_split_counts": {
+        "train_pool_positive": 341,
+        "train_pool_negative": 6780,
+        "train_pool_total": 7121,
+        "test_positive": 85,
+        "test_negative": 85,
+        "test_total": 170
+      },
+      "final_tabpfn_fit_counts": {
+        "positive": 341,
+        "negative_undersampled": 1705,
+        "total": 2046,
+        "undersample_ratio_argument": 0.2,
+        "negative_to_positive_ratio": 5.0
+      },
+      "reported_final_model": {
+        "model": "ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN",
+        "threshold": 0.21499999999999997,
+        "test_metrics_from_training_log": {
+          "sensitivity": 0.9294,
+          "specificity": 0.8824,
+          "accuracy": 0.9059,
+          "mcc": 0.8127,
+          "auc_roc_from_importance_summary": 0.9460207612456748
+        }
+      },
+      "files": {
+        "train_pos_fasta": "train_pos.fasta",
+        "train_neg_pool_fasta": "train_neg_pool.fasta",
+        "test_pos_fasta": "test_pos.fasta",
+        "test_neg_fasta": "test_neg.fasta",
+        "fit_train_pos_fasta": "fit_train_pos.fasta",
+        "fit_train_neg_undersampled_fasta": "fit_train_neg_undersampled.fasta",
+        "fit_train_mixed_order_fasta": "fit_train_mixed_order.fasta",
+        "manifest_csv": "split_manifest.csv"
+      }
+    },
+    "released_manifest": {
+      "rows": 7291,
+      "columns": [
+        "source_file",
+        "source_index_0based",
+        "source_header",
+        "sequence",
+        "class",
+        "label",
+        "split",
+        "used_for_final_tabpfn_fit",
+        "fit_order_1based",
+        "length"
+      ]
+    }
+  },
+  "cross_dataset": {
+    "same_label_exact_overlap_counts": {
+      "deep_train_pos__b3_train_pos": 264,
+      "deep_train_pos__b3_test_pos": 65,
+      "deep_test_pos__b3_train_pos": 78,
+      "deep_test_pos__b3_test_pos": 20,
+      "deep_train_neg__b3_train_neg": 6766,
+      "deep_train_neg__b3_test_neg": 85,
+      "deep_test_neg__b3_train_neg": 99,
+      "deep_test_neg__b3_test_neg": 0
+    },
+    "opposite_label_exact_conflicts": {
+      "deep_pos__b3_neg": 0,
+      "deep_neg__b3_pos": 0
+    }
+  }
+}

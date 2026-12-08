@@ -1,0 +1,10 @@
+BioB3P-Trust — remaining CPU audit v1 (2026-12-08)
+
+Unzip this kit inside the original project scripts/ directory, using a new subdirectory. Run:
+  CUDA_VISIBLE_DEVICES="" python -u scripts/BioB3P_Gate05_CPU_Closure_v1/biob3p_gate05_remaining_cpu_v1.py --root "$BPP_ROOT"
+
+Requires already installed numpy, pandas, scipy, scikit-learn, parasail. No package installation, model fitting, model inference, downloads, or historical file modifications. This retrospective audit DOES read frozen protected sequences, labels and probabilities; no changes to them or to the frozen threshold are permitted. Outputs go in a new results/BioB3P_Gate05_remaining_* directory. A compact evidence ZIP is generated in ~/Downloads on successful completion. Upload only that ZIP. If any check fails, preserve the partial output directory and send the error.
+
+Alignment: one score-optimal NW traceback per pair, BLOSUM62, gap open 10/extend 1. Identity = exact matches / all alignment columns. Coverage = residue-residue columns / corresponding sequence length. Max identity across all development neighbors, not all alternative optimal alignments. Maximum-score selection is a separate diagnostic, not a guarantee of exact historical tie replication. Both class-specific nearest neighbors and bidirectional >=80% coverage variant retained. Protected-only groups use >=80% identity under this rule; not a reconstruction of Gate02 development grouping. Conditional group bootstrap with 10,000 replicates, seed 20261208. No new hyperparameters selected from protected data. Sparse-stratum intervals withheld where fewer than five contributing groups or <95% valid replicates. No public release created.
+
+Historical hashes are from the original lean evidence ZIP. Mismatched files are flagged, not replaced. Existing fold-level XAI summaries retained, not a direct explanation or local error quantile analysis. Earlier paired grouped-bootstrap CSVs included unchanged. Historical tables and audit reports copied only if hash verified. Evidence ZIP may contain research records; review permissions before public release.

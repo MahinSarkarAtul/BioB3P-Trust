@@ -1,0 +1,15 @@
+{
+  "D1_thresholds_exactly_rederived": 15,
+  "E2_native_thresholds_exactly_matched": 15,
+  "e2_inner_reconstructions_verified": 15,
+  "folds_verified": 15,
+  "fusion_results_created": false,
+  "lock_payload_sha256": "326f6b5104a986a72c48af513be84c99e88ab4136232dfcd78a4b21edf2d2715",
+  "new_model_training_performed": false,
+  "preflight_table_sha256": "124536a64e9f5a9f6afe7f05cfacd5f7ce253dc84ed05912477aa2ec7f26d52a",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_t4_anchored_asymmetric_fusion_v1",
+  "status": "PASS",
+  "t4_inner_states_verified": 15,
+  "version": "1.0.1"
+}

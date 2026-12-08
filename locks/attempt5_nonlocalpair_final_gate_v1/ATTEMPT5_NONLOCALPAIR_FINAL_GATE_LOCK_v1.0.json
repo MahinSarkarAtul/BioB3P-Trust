@@ -1,0 +1,395 @@
+{
+  "all_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "attempt_identity": "Internal attempt5_* stage inside the FOURTH overall BioB3P-Trust attempt; not a fifth overall restart.",
+  "base_input_sha256": {
+    "biocore_code": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+    "biocore_csv": "1be9d8bfc9250daa4e399996e0d4762830cfe9d14ba7c76e2d8d977c4b8800b8",
+    "fusion_matrix": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "manifest": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "rich_names": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "richrep": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9",
+    "t4_oof": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7",
+    "target_prior_audit": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "target_prior_lock": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "target_prior_paired": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36"
+  },
+  "branches": [
+    "G1_CKSAAP123",
+    "G2_CKSAAP123_ASDC"
+  ],
+  "code_sha256": {
+    "code/83_attempt5_build_nonlocalpair_cache_v1.py": "a72c09f7fad2f8a7084b111d8bbdb831ea8c2cb49cbc58a1e8a36d07323f614e",
+    "code/84_attempt5_lock_nonlocalpair_gate_v1.py": "7ac45a71a1a5352cfafbfb8909a5fd04bb0825879689ad1b9c9d40c25a446af3",
+    "code/85_attempt5_nonlocalpair_preflight_v1.py": "e4fb5c07980fb08ab95ab5834fc7c4fb3f2c268360f9d81b38d6913bb92fd84d",
+    "code/86_attempt5_nonlocalpair_screen_v1.py": "f0284951f31316233adbdda5b99e0e72fece87f22ecfa73a5a2ec060e8b3144a",
+    "code/87_attempt5_nonlocalpair_confirm_v1.py": "c6ce175065560a9d430703a5067e4f81eacbeb19e242898dfc1c25a97bf24586",
+    "code/88_attempt5_nonlocalpair_q1_v1.py": "9854a07076378dfbdcca81a1b4451dcdac3a17e75430c6bc338d8c1ebcb415c4",
+    "code/89_pack_attempt5_nonlocalpair_evidence_v1.sh": "bbd0c59ed85b651cefefc98387d295b0a5b16fd4abba17595bdbbf5763f8e0b8",
+    "code/attempt5_nonlocalpair_common_v1.py": "14c6c40496fb55b54ee5002433a387dfcca655351788e52e14f47085bd432a34"
+  },
+  "confirmation_seeds": [
+    404,
+    505
+  ],
+  "created_local": "2026-08-28T21:50:34+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "name": "B-PRIMARY development",
+    "negative": 6780,
+    "positive": 341,
+    "protected_benchmark_allowed": false,
+    "rows": 7121
+  },
+  "descriptor_cache_sha256": {
+    "cache/attempt5_nonlocalpair_final_gate_v1/ASDC_400_FEATURE_NAMES.json": "b622023b19ac13c4f1a6099ec58c383e8d26e30da7327862234caadd0b2e4bee",
+    "cache/attempt5_nonlocalpair_final_gate_v1/ASDC_400_FLOAT64.npy": "172087b854cee439c9e221593155b787d9788fd2d94473c9cf3136947b2f4dea",
+    "cache/attempt5_nonlocalpair_final_gate_v1/ATTEMPT5_NONLOCALPAIR_CACHE_AUDIT.json": "326fe6afb963bb910c910dbfc8b6044aa925dcdffdd0c34abba12eb17d5f9390",
+    "cache/attempt5_nonlocalpair_final_gate_v1/CKSAAP_K1_K3_1200_FLOAT64.npy": "54995e5f7af6a311e1b8663813d86d255d237764155a408a21f5d1f05cbf9269",
+    "cache/attempt5_nonlocalpair_final_gate_v1/CKSAAP_K1_K3_FEATURE_NAMES.json": "97a56e6f115992483e61cb11dca1e365ff881cf8d2064309a90a31fea90eb92d"
+  },
+  "environment": {
+    "checkpoint_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "runtime": {
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "python": "3.10.19",
+      "torch": "2.7.0+cu128",
+      "versions": {
+        "numpy": "1.26.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.15.2",
+        "tabpfn": "8.4.0"
+      }
+    },
+    "tabpfn_model_version": "V2_6",
+    "tabpfn_settings": {
+      "auto_scale_n_estimators": false,
+      "average_before_softmax": false,
+      "balance_probabilities": false,
+      "fit_mode": "low_memory",
+      "memory_saving_mode": "auto",
+      "n_estimators": 8,
+      "softmax_temperature": 0.9
+    }
+  },
+  "final_gate": {
+    "fail_action": "DO_NOT_PROMOTE_NONLOCALPAIR",
+    "mean_target_mcc_delta_strictly_positive": true,
+    "minimum_fold_wins_out_of_25": 15,
+    "minimum_mean_auroc_delta": -0.002,
+    "minimum_mean_sensitivity_delta": -0.02,
+    "minimum_mean_target_auprc_delta": -0.002,
+    "minimum_seed_wins_out_of_5": 4,
+    "must_pass_vs": [
+      "G0_MATCHED_T4",
+      "HIST_T4_D1"
+    ],
+    "pass_action": "PROMOTE_CONFIRMED_NONLOCALPAIR_ANCHOR",
+    "require_positive_mean_delta_in_auroc_or_target_auprc": true
+  },
+  "forbidden": [
+    "protected benchmark prediction or tuning",
+    "changing CKSAAP gaps after results",
+    "adding CKSAAP k=0 after results",
+    "changing ASDC definition after results",
+    "changing MI K=700 after results",
+    "changing target prior after results",
+    "changing TabPFN settings or checkpoint after results",
+    "trying extra descriptor families after a failed final gate",
+    "rerolling seeds",
+    "selecting a favorable row order",
+    "manual promotion override"
+  ],
+  "fusion_matrix_path": "/home/mahin/BioB3P_Trust/cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy",
+  "fusion_matrix_sha256": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+  "fusion_names_source": "authoritative:FUSED_2121_FEATURE_NAMES.json",
+  "lock_payload_sha256": "c3212cadf93d93ec1c953c8e2d4dba2bd2988a3946b24e70e2fcfaca8d5774d3",
+  "model_training_performed_by_lock": false,
+  "parent_biofusion": {
+    "amendment_file_sha256": "b50dd7a150e794868bd647f248168b483736f989e98fdedd4eb883b2efdd68c8",
+    "amendment_payload_sha256": "fac580fecb44144c7bc2eef3b64a89de75fddee9f2ccaa1233e43c372491ef97",
+    "audit_file_sha256": "6864bca7267ebb4f06180edb5e6af32880f5e1cf3378705a64977c058697a9eb",
+    "canary_file_sha256": "1c3553cb2bbcdbf93c95ba40f075cd7b7929f27b8f683bbbb2a9d1e868a76be6",
+    "decision": "DO_NOT_PROMOTE_BIOFUSION700",
+    "lock_file_sha256": "05e80fd061b4eb006d1b37491249dc67756c624b929342b78ca69eecd5e6827d",
+    "lock_payload_sha256": "f94a257cbeb5fa56c3bab3cd7b3dd33c2fe455bc4ba7c47ea7f9d0484c0dd94c"
+  },
+  "parent_code_sha256": {
+    "code/40_attempt5_lock_t4_target_prior_v1.py": "17c33420d54494f5412956ee1e7553e910549f55327bd626968573b18827bfa4",
+    "code/41_attempt5_t4_target_prior_decision_audit_v1.py": "afaa0d4a0a7075fef0e8ab19dc88e7013b6af16d15e6f19f45509beeda8a2fa5",
+    "code/63_attempt5_lock_biofusion700_v1_2.py": "870ab33416e346d96a3db1e2529c13d06f13d48454ceb3961a8be2962e4faef1",
+    "code/65_attempt5_biofusion700_matched_v1_2_1.py": "b58ceee917a9944ee930482e1c2f4618dc9a4a33e75c7900b36c72c2aa286d37",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566"
+  },
+  "parent_fold_sha256": {
+    "101:1": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_01/FOLD_FINAL.json",
+      "json_sha256": "398c15b9b9448183da99f6180bb05fcf05e03543f555df91662dd3f159a8e97d",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_01/FOLD_FINAL.npz",
+      "npz_sha256": "097bab7457eb3c3a7e6815179d8465c026c4516abc7f4c2efcc1b6bf4fec5564",
+      "outer_train_index_sha256": "6f23c10a429314af1b051a5fedf12e4e9bceffe6f6a727ca6d49063de1541d6a",
+      "outer_val_index_sha256": "67090c203f88ef74bad01234e1b0e9b8afba255f39bde5b9f53c2e409265a047"
+    },
+    "101:2": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_02/FOLD_FINAL.json",
+      "json_sha256": "626b6d002c3b04c1c00c3215c73122c8de3efe378ad998b100717e77bedef4c2",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_02/FOLD_FINAL.npz",
+      "npz_sha256": "1aba23af48389d10a69cd44c08541a94d32bb8ca6ce9e79c7e151d0d54b4c782",
+      "outer_train_index_sha256": "850cf8a1caa52f8fee1992049be4fc298d81852fc050516b650af7f1ef780d62",
+      "outer_val_index_sha256": "88d3ec292df0e97478876a59ba42f4a6212007cd0f68b2ecd3cc9c745c4dc242"
+    },
+    "101:3": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_03/FOLD_FINAL.json",
+      "json_sha256": "c44abef24e3938a97411370ac3c135ba0ca8ab7266af5c1c4f9a24743a6afb4e",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_03/FOLD_FINAL.npz",
+      "npz_sha256": "885a9eb988a29ba1e14696bbe50c41976449e9da9386437afaf11910a7ec2134",
+      "outer_train_index_sha256": "9670275070433a74d879a424f962d40f0796fdebbb30c3122bb2fc55f8edd29c",
+      "outer_val_index_sha256": "6fcd49e1511be0cfb374fed7dd69210b33500fea57f36b11dc6f727006cbca50"
+    },
+    "101:4": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_04/FOLD_FINAL.json",
+      "json_sha256": "f3a22f11a935277c9084d73bf10151af8845876a336f4bc24d2eb1e478501349",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_04/FOLD_FINAL.npz",
+      "npz_sha256": "cec3be3bb1620052cc35910a6f2405dbee7effc404e160163987e87074dd6d43",
+      "outer_train_index_sha256": "9582f9e4a25f8eff15357bb2bd85a66715abcfe8ddfc2c0116ddb0734da730b1",
+      "outer_val_index_sha256": "6c19eb794f8b3737ae5b25672e1f8fcef3875174d14026b8b63a29c5ada61c2b"
+    },
+    "101:5": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_05/FOLD_FINAL.json",
+      "json_sha256": "579675e60acecd747b7c45999a29e74335d84fedca979112a64a9c51be990a55",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_05/FOLD_FINAL.npz",
+      "npz_sha256": "1e224746bfcf79bf56de564135e6236d652916a42ba1a92cc7c1faa1dbc0d93f",
+      "outer_train_index_sha256": "78b331b937b169ba69e2abd6bef8a29ead0035b4e401aa9c2e7fc59178e651b9",
+      "outer_val_index_sha256": "44020c669f3210cc780fd3c267c20b2944ad6d9eacdbb3bb7adea207ae03e652"
+    },
+    "202:1": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_01/FOLD_FINAL.json",
+      "json_sha256": "e9c6b6c2fab4617b4fa90691e69d0b136d4e24247742cab2dc83752d3ae4cfb8",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_01/FOLD_FINAL.npz",
+      "npz_sha256": "8a7f2ded618ea4946ff74cf6d2ca53602fd546527e803c0170c113a1079072a2",
+      "outer_train_index_sha256": "6b20bc80b80f1e06a17d90fae9243f99a83c7c7e26046289f6e48115630e4dc6",
+      "outer_val_index_sha256": "a2b92626718b88a5783a3788dd502dcb923851854fcf74a77de75634a26914c8"
+    },
+    "202:2": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_02/FOLD_FINAL.json",
+      "json_sha256": "0d8bb1f9b0722b1ccbb83197ccf80bc40d6ff795d12456f0e24b12d63499625d",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_02/FOLD_FINAL.npz",
+      "npz_sha256": "ac9e56f398c88540da1e56a9a6921df85c8c0e08968349d42c65c172082994b5",
+      "outer_train_index_sha256": "6824eac9d2f961f5d98141a86acbcede9bdea81a1e93c870c52a7fdd2aa93122",
+      "outer_val_index_sha256": "0660c43606e76bc8c852000f11ec87c50a231d7ec1894c546afe98fc23ccdd3b"
+    },
+    "202:3": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_03/FOLD_FINAL.json",
+      "json_sha256": "5c7b48535159b063375f197e38e52b3c32d035488e5e0f3183810b31984b096b",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_03/FOLD_FINAL.npz",
+      "npz_sha256": "b7f7c716a84f5696a5a38495bfbca7e225d1c5aa6923c355a36f4741bb04b47f",
+      "outer_train_index_sha256": "f01fd73a04a8646a507b430595a5b7eede0a7816b5ceddf2dc62c4e861b73789",
+      "outer_val_index_sha256": "7cb6758a4e5106d5d14c87bd6d9ed0a694488eb955eb454d936598d5fc31b089"
+    },
+    "202:4": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_04/FOLD_FINAL.json",
+      "json_sha256": "266bb2aa073f9f16ccdb392cb0ffb825eeec34370bde035c950b4def96b5daee",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_04/FOLD_FINAL.npz",
+      "npz_sha256": "d5e371ca4b5fe2708492a7c001f7cc215a4acbc00f62269ebe015bbbf29101c5",
+      "outer_train_index_sha256": "670f8e635e4bcbca5aa2257a031b5f3ba0b029bf1c3763791bd7a0f8684cb091",
+      "outer_val_index_sha256": "1f14da4a200b0aaf76ff0f5129e31ff7bcb2e8e7c12c52d163c4f022962194f9"
+    },
+    "202:5": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_05/FOLD_FINAL.json",
+      "json_sha256": "9711e55da21b6ca4e417cb5f20735bb193662a21741498b0066831e477dc1d92",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_05/FOLD_FINAL.npz",
+      "npz_sha256": "25d86abeba913ee743c06d30ca7e39e8211cb631c615a5da7fb122cde8f1245d",
+      "outer_train_index_sha256": "2c355c57cc5cb77e8d44242c16e6b00add433b66bdb23b7e567a998d4134265c",
+      "outer_val_index_sha256": "1d24982e6da0d71d010df564833bb1519f82c6f68136dad86160438d562c1e38"
+    },
+    "303:1": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_01/FOLD_FINAL.json",
+      "json_sha256": "7a4928236dab68d48db711bc2274a899d4bab360a81d8febe9e9b1252376040d",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_01/FOLD_FINAL.npz",
+      "npz_sha256": "375a8544c6fb6bab60d2a184fc80d9397181f85a0b8928ff6b960e676a16b8d3",
+      "outer_train_index_sha256": "3f2fe642e207517b1e59312d83fdbc82e7f9c89168489cb19fcea06025522c8c",
+      "outer_val_index_sha256": "782ee9416300b5a9aa0600a824f3dedbb97ac391d51080b2a2bdb7f17cb75e89"
+    },
+    "303:2": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_02/FOLD_FINAL.json",
+      "json_sha256": "8d1a23520f13886d9607cf727147fb21fd083df421f265d2adecfce201f5d46b",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_02/FOLD_FINAL.npz",
+      "npz_sha256": "d297f4c3a58ab3f4ac2c6833f1aef98ec226c5fba2a19eb3bae8c63459942fa3",
+      "outer_train_index_sha256": "ce4af2722164905e475ecc68620638a7184bbb31ab165c319ed3d2c124cea3dc",
+      "outer_val_index_sha256": "357f26dbab87490af6b0911b56193af8ed327bcbe32a71c7b434b2bfec1fa579"
+    },
+    "303:3": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_03/FOLD_FINAL.json",
+      "json_sha256": "03df65dc0fbd349b80a2fab9725b96f597c77a22f7adf233346dc0091ce8002a",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_03/FOLD_FINAL.npz",
+      "npz_sha256": "d974470274086df867463df9ca7fd8feff6dcc64266b9d65b1e5d0d17ce8a23c",
+      "outer_train_index_sha256": "b76b60cfd1f3b09cb2e453e0a95a7c6a93495ebba67de01789c800cf8893fb27",
+      "outer_val_index_sha256": "7f63cfb959ee4694c3e2214ea29ddf8310e8a70d2235d732de31e3075ef55c10"
+    },
+    "303:4": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_04/FOLD_FINAL.json",
+      "json_sha256": "4dd4ae67ed0172abdc34c62e52dfbc310cc713b5e58f54cd526b8fd5121604ca",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_04/FOLD_FINAL.npz",
+      "npz_sha256": "bd22501aabb5cadadaea2d2e6d5a09ba1acdc763c08cae87f074037754cdc579",
+      "outer_train_index_sha256": "ff551ec4d9724068fe0fd52234f92ba1b670157b5b10b0b5e291b034d041fc1f",
+      "outer_val_index_sha256": "f7a370bfd8b3c4d6b1768fbe7454a5eb9a4df4f79da97c579670206a7e0a019c"
+    },
+    "303:5": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_05/FOLD_FINAL.json",
+      "json_sha256": "860702d45a7b58f65b959cb378ca139791a2122b7c2dfc858c46893b350a5047",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_05/FOLD_FINAL.npz",
+      "npz_sha256": "96d879688e91cfd3265de330a6571f89d86c4e3efc03cca73b8c084a0df405a4",
+      "outer_train_index_sha256": "63e8c20ef45b8abc51f58ec046b4fc5d1cb82e2c2216039f5eb4366b55349b5c",
+      "outer_val_index_sha256": "ab1be7f13a91e08cdac7daa5432cc32dfb66d281e7d791dd6f61c5eb09323769"
+    },
+    "404:1": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_01/FOLD_FINAL.json",
+      "json_sha256": "53bbb97fd830a6809a12e92874f0bf6bedaf542786aca8a5b1fea9dcab70590a",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_01/FOLD_FINAL.npz",
+      "npz_sha256": "4ebf1f9b82428996fca169a0150c67bfe5167f0f4be18fd7aa6acfb457ebf7e4",
+      "outer_train_index_sha256": "87d509e575c00a63898e83bd20cb4ae0fda0a751954724bcf788cf5ed82b4062",
+      "outer_val_index_sha256": "b9cc41fcdd464d395b4433945680ab899ad3737f6ee512c1d30060508e36a161"
+    },
+    "404:2": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_02/FOLD_FINAL.json",
+      "json_sha256": "a32150ed930284a8e7981e973fe1a9a8db75a175fc47ad951597e63d7bbef8be",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_02/FOLD_FINAL.npz",
+      "npz_sha256": "60c5c608265605c48675cbf11d1e1864e6e82ba8f1ce17ccceac0c01ae5f7c9c",
+      "outer_train_index_sha256": "fd17c2e5ec163af1f9a2a4cbfdf71f0d011cf117d0451ba7aee7732f25353f65",
+      "outer_val_index_sha256": "34bd7e65e56383f5421f37618b00a89a3e32a1f147ae433477ccdd3c5a33d021"
+    },
+    "404:3": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_03/FOLD_FINAL.json",
+      "json_sha256": "a5e10b74524b8ac1314d11595795bcc87089860b32e68cd1d4399114542578af",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_03/FOLD_FINAL.npz",
+      "npz_sha256": "bfc5cb76ae3403d4f6ca2f5e4f5610fc7e68578cd52364c15e4b60eae849d49d",
+      "outer_train_index_sha256": "0d05e7613166050b764e066ebdcf28707c042bfcd263f66ed60227630671d464",
+      "outer_val_index_sha256": "a470c8bbb1445fa9da7e7ca8214573cdc0b16011d6b51c2a1b730df828545a4f"
+    },
+    "404:4": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_04/FOLD_FINAL.json",
+      "json_sha256": "7964c36bee36dae66ca9a69a323bf86159fdf55d436116ad4f9268d7a586eac8",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_04/FOLD_FINAL.npz",
+      "npz_sha256": "f948b6540814dbd05d5786d18ea2e3c9e232126242bb3f48f825513edf744e0d",
+      "outer_train_index_sha256": "9516a6bbefea000647a59b362c42ccc44bc6548ff5a417ed85b146ae9a115ac3",
+      "outer_val_index_sha256": "88f43ba5ac377bc162d1ab2e9af2162683d7fafe574963b3c4cf7649444b6b34"
+    },
+    "404:5": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_05/FOLD_FINAL.json",
+      "json_sha256": "9a7ea82ea19b19dbb63a2c465af04a619244b461a2836f247d4511d554ad3ec1",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_05/FOLD_FINAL.npz",
+      "npz_sha256": "942d315b52226675ff5ab90f8196e5b2190a83938c714a410c65be59427bf3e2",
+      "outer_train_index_sha256": "ee0d6d4036273fdebc57f77f55e6a714e8b13942926f9c64898e1a4bdcc1bb33",
+      "outer_val_index_sha256": "4484045ef1d4dc9a2722f2f047bffdb574ec1b4b4698be5855f952bc0bad97de"
+    },
+    "505:1": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_01/FOLD_FINAL.json",
+      "json_sha256": "03bff7215148d6466dcdefabe8e6aff15a10a954f6c354f1bae1b74dbf92f148",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_01/FOLD_FINAL.npz",
+      "npz_sha256": "b227077abe8a5784e80de760c2457c0182ad2c5fd4dd3e02e39a72769d262b1a",
+      "outer_train_index_sha256": "1967ce0b9ce2dd7509df61cddd01351433236da2f4d77dca8b3195e26a9a9f46",
+      "outer_val_index_sha256": "4bc1b297ec9aeb161edfa8a8b50a31e567cedb584c0c05be6624954198e88f4a"
+    },
+    "505:2": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_02/FOLD_FINAL.json",
+      "json_sha256": "5fa671909159666acb13511e8ad54daaf81a7189cdf1f75b271a81d0c7870e37",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_02/FOLD_FINAL.npz",
+      "npz_sha256": "1c74e43afafe726181750c16c40ff6378cd58a57a0c60358ee1744453c5b7627",
+      "outer_train_index_sha256": "baace052eac31b5ac47f62e9bca9922fb26372ebf63e4ba77702dae948d99357",
+      "outer_val_index_sha256": "a2d4f300118e8adce16389dd1e35ede98f5f1f8f886fe1d8ca46c1682edcb188"
+    },
+    "505:3": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_03/FOLD_FINAL.json",
+      "json_sha256": "c20d0421643bb395611ac0cb5df7efe7cc38bb1828da0ff6b38286726ad277fc",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_03/FOLD_FINAL.npz",
+      "npz_sha256": "7d9cd7e02ccc46ea2613767bfa68558f02758b7fb705df09e3d714704b8e25da",
+      "outer_train_index_sha256": "ca087c19810a21abc24cf989abffbf9bbf4aedcbb857ae8cbe2292ee65e07ea9",
+      "outer_val_index_sha256": "f1a9574832793359878aedf213ef817537db15aba58196a08c6c8273448f0bae"
+    },
+    "505:4": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_04/FOLD_FINAL.json",
+      "json_sha256": "a151a307f113f4cdee020d5ff3b9d21830c027d9f81eb82d17328727f3a5a5c0",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_04/FOLD_FINAL.npz",
+      "npz_sha256": "3d867dd6caac5dbcf5fdcf1f9bd63108213e51fee29dafabc1aadf13094122b4",
+      "outer_train_index_sha256": "a2da67cd665cf26e253db38a3c6200fbb367a31d2eede33e9b42a27f5b6642c9",
+      "outer_val_index_sha256": "c3012cb0e92f613fde0ac01f4e058d3f8256be5f652d379956c43c365a36d9ba"
+    },
+    "505:5": {
+      "json_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_05/FOLD_FINAL.json",
+      "json_sha256": "5448923ac8536eaaf941fa2e54459f78c5252cdbc096b342a273ce8c817cd9b9",
+      "npz_path": "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_05/FOLD_FINAL.npz",
+      "npz_sha256": "0404d0cf1f52d0744d0eb6c4d7bd2bfbfb97665fd3a8af000361e4879de77bd0",
+      "outer_train_index_sha256": "64fb6b14bca1bdf3845491be1f2136ce9b2908cc4fc97c28f6815b5b1b1310fe",
+      "outer_val_index_sha256": "771790d08e4b6a88c7e9e3df9b5b2998a9a674fee71604dd99a4a6d8bb3f9afa"
+    }
+  },
+  "protected_benchmark_accessed": false,
+  "scientific_spec": {
+    "G0_MATCHED_T4": {
+      "dimension": 700,
+      "new_training_in_this_stage": false,
+      "pipeline": "zero-impute -> VarianceThreshold(0) -> StandardScaler -> train-only MI top700 -> TabPFN V2.6",
+      "representation": "Fusion2121",
+      "role": "matched current-environment reference reused from completed BioFusion M0"
+    },
+    "G1_CKSAAP123": {
+      "dimension": 700,
+      "pipeline": "zero-impute -> VarianceThreshold(0) -> StandardScaler -> train-only MI top700 -> TabPFN V2.6",
+      "raw_dimension": 3321,
+      "representation": "Fusion2121 + CKSAAP(k=1,2,3)"
+    },
+    "G2_CKSAAP123_ASDC": {
+      "dimension": 700,
+      "pipeline": "zero-impute -> VarianceThreshold(0) -> StandardScaler -> train-only MI top700 -> TabPFN V2.6",
+      "raw_dimension": 3721,
+      "representation": "Fusion2121 + CKSAAP(k=1,2,3) + ASDC400"
+    },
+    "HIST_T4_D1": {
+      "new_training_in_this_stage": false,
+      "role": "immutable historical T4+D1 reference"
+    },
+    "confirmation": "seeds 404,505 only; selected screen winner only",
+    "descriptor_definitions": {
+      "ASDC": "400 ordered residue-pair frequencies pooled over all sequence separations, equivalently count all i<j ordered-by-sequence residue pairs and normalize by L*(L-1)/2",
+      "CKSAAP": "ordered amino-acid pair frequencies for exactly k intervening residues; k in {1,2,3}; k=0 deliberately excluded because DPC400 already covers adjacent pairs"
+    },
+    "inner_split": "StratifiedKFold(3, shuffle=True, random_state=seed+outer_fold*10000+17)",
+    "outer_split": "StratifiedKFold(5, shuffle=True, random_state=seed)",
+    "row_policy": "same deterministic mixed training-row order and same seed lineage as BioFusion M0 for every matched TabPFN fit",
+    "screen": "seeds 101,202,303; 5 outer folds each; both G1 and G2",
+    "target_prior": 0.5,
+    "threshold": "branch-specific outer-training inner-OOF only; exact observed-score boundaries plus >max all-negative sentinel; maximize target-prior MCC"
+  },
+  "screen_gate": {
+    "fail_action": "DO_NOT_PROMOTE_NONLOCALPAIR",
+    "mean_target_mcc_delta_strictly_positive": true,
+    "minimum_fold_wins_out_of_15": 9,
+    "minimum_mean_auroc_delta": -0.002,
+    "minimum_mean_sensitivity_delta": -0.02,
+    "minimum_mean_target_auprc_delta": -0.002,
+    "minimum_seed_wins_out_of_3": 2,
+    "must_pass_vs": [
+      "G0_MATCHED_T4",
+      "HIST_T4_D1"
+    ],
+    "pass_action": "PROMOTE_ONE_NONLOCALPAIR_CANDIDATE_TO_404_505_CONFIRMATION",
+    "require_positive_mean_delta_in_auroc_or_target_auprc": true,
+    "winner_rule": "among candidates passing every gate versus both references, choose the larger mean target-MCC delta versus G0_MATCHED_T4; exact tie -> G1_CKSAAP123"
+  },
+  "screen_seeds": [
+    101,
+    202,
+    303
+  ],
+  "stage": "attempt5_nonlocalpair_final_gate_v1",
+  "status": "LOCKED_BEFORE_NONLOCALPAIR_RESULTS",
+  "version": "1.0.0"
+}

@@ -1,0 +1,67 @@
+{
+  "allocation": {
+    "tier_1_core": {
+      "components": [
+        "fixed-context baseline and historical-fidelity metadata",
+        "12-family centered held-out attribution",
+        "exact RichRep-versus-ESM2 two-player Shapley"
+      ],
+      "outer_folds": "ALL_25_FOLDS_5_SEEDS_X_5_FOLDS",
+      "purpose": "cross-fitted population-level attribution, class/error profiles, five-seed stability, MI-selection-versus-attribution, support-aware reliability"
+    },
+    "tier_2_five_seed_audit": {
+      "audit_fold_rule": "fold == 1; selected prospectively and never by result",
+      "components": [
+        "MoDSF faithfulness",
+        "four deterministic random controls",
+        "LRF",
+        "MOF diagnostic",
+        "empirical outer-training donor single-family perturbation",
+        "donor faithfulness with MoDSF/Random/LRF"
+      ],
+      "outer_folds": "OUTER_FOLD_1_FOR_EACH_OF_SEEDS_101_202_303_404_505",
+      "purpose": "five-seed replicated quantitative faithfulness and baseline-sensitivity audit"
+    },
+    "tier_3_five_seed_shapley_audit": {
+      "components": [
+        "32 antithetic shared-coalition permutation-Shapley paths",
+        "16-versus-32 path convergence",
+        "cross-method agreement with centered occlusion and empirical donors"
+      ],
+      "outer_folds": "SAME_OUTER_FOLD_1_FOR_EACH_OF_FIVE_SEEDS",
+      "purpose": "five-seed replicated approximation/convergence and cross-method validation"
+    }
+  },
+  "amendment_payload_sha256": "cebd0bc6e8cfac861a88a0eeee48eed25a981bc52fad546997da2fa1328ed29c",
+  "calibration_changed": false,
+  "feature_family_partition_changed": false,
+  "fixed_context_diagnostic_payload_sha256": "602bb7e2468377a96fb85f2c83933d73695e47c32882d005dd1e5f654e80d82d",
+  "operational_contract": {
+    "atomic_method_submethod_checkpoints": true,
+    "ctrl_c_finish_current_block_then_commit_exit": true,
+    "no_post_result_scope_expansion_or_contraction": true,
+    "power_loss_exact_command_resume_with_hash_verified_reuse": true,
+    "visible_progress": true
+  },
+  "parent_literature_protocol_lock_payload_sha256": "46c33c4801e9d67e6b39801404c340a6bf12e85a8c65e2d1a75ea7bc4620765f",
+  "perturbation_semantics_changed": false,
+  "predictor_changed": false,
+  "primary_cohort_changed": false,
+  "protected_benchmark_accessed": false,
+  "quality_preservation": [
+    "all 682 frozen primary-XAI peptides remain explained once per seed by the core 25-fold cross-fitted tier",
+    "all five frozen seeds contribute an independently held-out expensive-audit fold",
+    "all methods frozen by the v1.1.7.1 literature/protocol lock remain present",
+    "expensive audits are not selected by favorable results",
+    "Q1 analysis must label the evidence tier and effective audit sample size for every statistic/figure/table",
+    "protected XAI remains confirmatory only after primary conclusion freeze"
+  ],
+  "scientific_decision": "TIERED_REPLICATION_ALLOCATION_LOCKED_BEFORE_PRIMARY_XAI_RESULTS",
+  "scientific_xai_estimands_changed": false,
+  "scientific_xai_results_seen_before_amendment": false,
+  "stage": "ATTEMPT5_XAI_PRE_RESULT_EFFICIENCY_SCOPE_AMENDMENT",
+  "status": "PASS",
+  "threshold_changed": false,
+  "trigger": "COMPUTATIONAL_PROPORTIONALITY_REVIEW_BEFORE_PRIMARY_XAI_EXECUTION",
+  "version": "1.1.9"
+}

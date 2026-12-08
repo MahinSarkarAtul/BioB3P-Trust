@@ -1,0 +1,36 @@
+{
+  "candidate_id": "BioHybrid__K500__XGB_B_REGULARIZED__undersample_1_to_5",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "outer_fold": 2,
+  "outer_train_hash": "6824eac9d2f961f5d98141a86acbcede9bdea81a1e93c870c52a7fdd2aa93122",
+  "result": {
+    "candidate": {
+      "candidate_id": "BioHybrid__K500__XGB_B_REGULARIZED__undersample_1_to_5",
+      "imbalance": "undersample_1_to_5",
+      "k": 500,
+      "profile": "XGB_B_REGULARIZED",
+      "representation": "BioHybrid"
+    },
+    "elapsed_seconds": 6.584,
+    "feature_count": 513,
+    "inner_metrics": {
+      "auprc": 0.4547361063237768,
+      "auroc": 0.8825259057559944,
+      "balanced_accuracy": 0.7082816703945023,
+      "f1": 0.4957983193277311,
+      "fn": 155,
+      "fp": 85,
+      "mcc": 0.4799874310868142,
+      "precision": 0.5812807881773399,
+      "sensitivity": 0.43223443223443225,
+      "specificity": 0.9843289085545722,
+      "threshold": 0.5199999999999999,
+      "tn": 5339,
+      "tp": 118
+    },
+    "threshold": 0.5199999999999999
+  },
+  "seed": 202,
+  "stage": "4B2",
+  "status": "PASS"
+}

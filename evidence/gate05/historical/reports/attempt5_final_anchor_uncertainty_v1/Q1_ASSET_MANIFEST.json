@@ -1,0 +1,135 @@
+{
+  "asset_count": 25,
+  "assets": [
+    {
+      "bytes": 15014,
+      "file": "FIG_CONFORMAL_EMPIRICAL_COVERAGE.pdf",
+      "sha256": "d73760c845318c4540f4018d13d63f333e0df37e734b3f7dcca81adc9b07d9b9"
+    },
+    {
+      "bytes": 456074,
+      "file": "FIG_CONFORMAL_EMPIRICAL_COVERAGE.png",
+      "sha256": "a9e790aacebc615600f037283964a439fb26b53ecb01ba67a9917883c9b947d1"
+    },
+    {
+      "bytes": 37846,
+      "file": "FIG_CONFORMAL_EMPIRICAL_COVERAGE.svg",
+      "sha256": "f18e22d29a8956fd42546ec3ba1ebf882eb9e44c554acfd01763f7eea075fc3d"
+    },
+    {
+      "bytes": 16588,
+      "file": "FIG_CONFORMAL_SET_COMPOSITION.pdf",
+      "sha256": "00fc2d2eec20f114c5d60b0f37a7c026f4d32c5a2d503b7d76095350bb0036c7"
+    },
+    {
+      "bytes": 236540,
+      "file": "FIG_CONFORMAL_SET_COMPOSITION.png",
+      "sha256": "5797076fd96e6ba40ff42e37895339f490dcc87a7e00e9c15cc2043f510a9ad0"
+    },
+    {
+      "bytes": 36761,
+      "file": "FIG_CONFORMAL_SET_COMPOSITION.svg",
+      "sha256": "cf9c9d959879c5c8151a5087c4762b3bd13990d6c5d8d30613cb784627e13a11"
+    },
+    {
+      "bytes": 15206,
+      "file": "FIG_UNCERTAINTY_ERROR_DETECTION_AUROC.pdf",
+      "sha256": "780cf1f33c35ba72d9461189a37d4396eb2208f93c8bf9ecbb4674d331163d75"
+    },
+    {
+      "bytes": 280086,
+      "file": "FIG_UNCERTAINTY_ERROR_DETECTION_AUROC.png",
+      "sha256": "d8b75e9f034b359e069271197bcf1297d9557d999b1344393b49af9f1c3d28cb"
+    },
+    {
+      "bytes": 37188,
+      "file": "FIG_UNCERTAINTY_ERROR_DETECTION_AUROC.svg",
+      "sha256": "a39efb878eb5f0c7c6ea0c07918e18127f80aae1a43162c71a49b56236e29a50"
+    },
+    {
+      "bytes": 14135,
+      "file": "FIG_UNCERTAINTY_MARGIN_BY_CORRECTNESS.pdf",
+      "sha256": "baf82b621ea258134bc86f7126a426b8b9359749aa83ea155d4cf6be7e6879b5"
+    },
+    {
+      "bytes": 170534,
+      "file": "FIG_UNCERTAINTY_MARGIN_BY_CORRECTNESS.png",
+      "sha256": "a0f7b2cc3677557284abc405ea628a83a329706dd25ef8087abd464f154ff8ec"
+    },
+    {
+      "bytes": 28467,
+      "file": "FIG_UNCERTAINTY_MARGIN_BY_CORRECTNESS.svg",
+      "sha256": "44fe445e837578b3e443e71f8a55811643c8e198e7b36d4a9b9810cfbec6141a"
+    },
+    {
+      "bytes": 14815,
+      "file": "FIG_UNCERTAINTY_RISK_COVERAGE.pdf",
+      "sha256": "ed89bad505ea660722b505966411a56dde86d241d6e1ed2441bb2bf4284f88b1"
+    },
+    {
+      "bytes": 298842,
+      "file": "FIG_UNCERTAINTY_RISK_COVERAGE.png",
+      "sha256": "127786941edf0aeb647dea0443ade34f7f5f09b62d129ff1f91be865e380c76c"
+    },
+    {
+      "bytes": 33637,
+      "file": "FIG_UNCERTAINTY_RISK_COVERAGE.svg",
+      "sha256": "198fe645bb64f1181692c82b08e8a060d05ab4a1c26f2aaf57da5c2e23b879a9"
+    },
+    {
+      "bytes": 14108,
+      "file": "FIG_UNCERTAINTY_TARGET_MCC_COVERAGE.pdf",
+      "sha256": "2f0bebeec73b10dc01c4c73270470786c3229b37982d755eedbff82447460973"
+    },
+    {
+      "bytes": 308611,
+      "file": "FIG_UNCERTAINTY_TARGET_MCC_COVERAGE.png",
+      "sha256": "9852bf193bbdb6019d47e548de919e193d545d9b7c1c44fef34d4b0d5f631f7d"
+    },
+    {
+      "bytes": 33346,
+      "file": "FIG_UNCERTAINTY_TARGET_MCC_COVERAGE.svg",
+      "sha256": "d1d6ae8cc92f6e09eb78d473a4a5ee2c9a0b729d2fde39124f8772af89398b34"
+    },
+    {
+      "bytes": 11308,
+      "file": "TABLE_CONFORMAL_DIAGNOSTIC.csv",
+      "sha256": "4d7a93dcdb58ecfce52677a6d301d5b06adfc97a83913059b9076da849ae44bc"
+    },
+    {
+      "bytes": 49387,
+      "file": "TABLE_SELECTIVE_COVERAGE_METRICS.csv",
+      "sha256": "2caaa7928591f659e55562d6c91a235f5fd6fc17a34b3fdd5fab6b32e287b38e"
+    },
+    {
+      "bytes": 8565,
+      "file": "TABLE_UNCERTAINTY_FOLD_SUMMARY.csv",
+      "sha256": "e84591ad17b9051af3f035518286a4ad023905057f038fd1090d0a2d148061aa"
+    },
+    {
+      "bytes": 1208,
+      "file": "TABLE_UNCERTAINTY_PRIMARY_SUMMARY.csv",
+      "sha256": "5740ea9fb9d4ec71321334b261be1c5236280b00b03b51e6a5ec75abbb04ae81"
+    },
+    {
+      "bytes": 1256,
+      "file": "TABLE_UNCERTAINTY_SEED_SUMMARY.csv",
+      "sha256": "989cc064ed0e475a2f5c17ae1815394c1a53c37ab3fcd3afa36141b92c2ac96a"
+    },
+    {
+      "bytes": 1393,
+      "file": "UNCERTAINTY_CLUSTER_BOOTSTRAP.json",
+      "sha256": "2ed26bdbc910c3028060a6773c24992df6aaa00ef734432f8e816f73d0f69f5e"
+    },
+    {
+      "bytes": 2064,
+      "file": "UNCERTAINTY_Q1_CLOSURE.json",
+      "sha256": "142b95b8ddeea01d8af5be203ca48a8e1744c90442a4dc4b62b9f12bcd331b2a"
+    }
+  ],
+  "conformal_claim": "empirical cross-fitted development diagnostic only",
+  "figures": "PNG 600 DPI + vector PDF + SVG",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_final_anchor_uncertainty_v1",
+  "status": "PASS"
+}

@@ -1,0 +1,43 @@
+{
+  "completed_local": "2026-08-22T21:15:16+06:00",
+  "components": {
+    "ESM2_650M_masked_sum": {
+      "dimensions": 1280,
+      "dtype_source": "float32",
+      "path": "cache/stage4b3b_esm650_v1/ESM2_650M_MASKED_SUM_1280_FLOAT32.npy",
+      "raw_nan_values": 0
+    },
+    "RichRep": {
+      "dimensions": 841,
+      "dtype_source": "float64",
+      "path": "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy",
+      "raw_nan_values": 72
+    }
+  },
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "downstream_rule": "Stage 4B3C must apply NaN->0 and every learnable preprocessing/MI decision within the applicable training partition only.",
+  "fused": {
+    "dtype": "float32",
+    "feature_names": "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json",
+    "path": "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy",
+    "raw_inf_values": 0,
+    "raw_nan_values": 72,
+    "shape": [
+      7121,
+      2121
+    ]
+  },
+  "isolation": {
+    "imputation_applied": false,
+    "model_training_applied": false,
+    "mutual_information_applied": false,
+    "protected_test_loaded": false,
+    "resampling_applied": false,
+    "scaling_applied": false,
+    "variance_filter_applied": false
+  },
+  "rows": 7121,
+  "stage": "4B3B-Fusion2121",
+  "status": "PASS",
+  "version": "1.0"
+}

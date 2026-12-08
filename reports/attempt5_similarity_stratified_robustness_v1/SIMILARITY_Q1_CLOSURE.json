@@ -1,0 +1,33 @@
+{
+  "bootstrap": {
+    "metrics": {
+      "delta_error_S1_minus_S4": {
+        "ci95_high": 0.09924310788670633,
+        "ci95_low": 0.07179709562790394,
+        "mean": 0.08521138848706564
+      },
+      "delta_target_mcc_S1_minus_S4": {
+        "ci95_high": -0.4107307276571345,
+        "ci95_low": -0.6448554556631377,
+        "mean": -0.526767800930543
+      },
+      "risk_ratio_error_S1_over_S4": {
+        "ci95_high": 5.123322540114718,
+        "ci95_low": 3.0832624597090805,
+        "mean": 3.9689999157885207
+      }
+    },
+    "note": "Bootstrap is reserved for additive S1-vs-S4 risk/performance contrasts; AUROC evidence uses the predeclared 25-fold/5-seed consistency gates.",
+    "replicates": 5000,
+    "seed": 20260829,
+    "unit": "unique peptide row_index; all five repeated-seed records and fixed fold-specific similarity strata retained"
+  },
+  "completed_local": "2026-08-29T15:15:59+06:00",
+  "low_similarity_uncertainty_decision": "UNCERTAINTY_REMAINS_INFORMATIVE_IN_LOW_SIMILARITY",
+  "new_model_training_performed": false,
+  "protected_benchmark_accessed": false,
+  "scope": "five-seed frozen T4+D1 sequence-support stratified robustness",
+  "similarity_claim_guardrail": "k-mer neighborhood support similarity; not sequence identity and not an independent external-domain test",
+  "similarity_risk_decision": "SIMILARITY_RISK_SIGNAL_SUPPORTED",
+  "stage": "attempt5_similarity_stratified_robustness_v1"
+}

@@ -1,0 +1,87 @@
+{
+  "calibration_decision": "RAW T4 retained; source and target temperatures rejected",
+  "created_local": "2026-08-29T14:30:36+06:00",
+  "forbidden": [
+    "new representation search",
+    "new model-family search",
+    "new feature/K search",
+    "TabPFN retraining",
+    "temperature refitting",
+    "D1 threshold refitting on outer validation labels",
+    "selective coverage tuning on outer validation labels",
+    "protected benchmark prediction",
+    "protected benchmark conformal calibration",
+    "protected benchmark uncertainty threshold tuning"
+  ],
+  "input_and_code_sha256": {
+    "audits/attempt5_final_anchor_reliability_amendment_v1/ATTEMPT5_FINAL_ANCHOR_RELIABILITY_TECHNICAL_AMENDMENT_v1.0.1.json": "5a07acad18c1ab03cbcbad779826e6521066ed839fbadac80a2f2242023fe434",
+    "audits/attempt5_final_anchor_reliability_amendment_v1/TABLE_D1_FULL_PRECISION_THRESHOLD_RECONSTRUCTION.csv": "8c2b9b97f61643b72956117af4b427c1e631bfec17fef79778024fe27e34df5c",
+    "audits/attempt5_final_anchor_reliability_v1/ATTEMPT5_FINAL_ANCHOR_RELIABILITY_AUDIT.json": "adaaad83069fe139c2cb9d532b7fe6cf11602d0d24efc6520727b035cd67deeb",
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "code/100_pack_attempt5_selective_conformal_uncertainty_evidence_v1.sh": "34d0148dfaa67b0968b5f02b9022cb727fad6c88507b161210962bcb335d67b3",
+    "code/95_attempt5_reliability_threshold_precision_amendment_v1.py": "5429f67f2ca69e9818135a6d1907e6e0c4a08f00e4c26b6eea0f7a63f95c3bc5",
+    "code/96_attempt5_lock_final_anchor_uncertainty_v1.py": "8ab0a8f8a344bd2a81033ea795d23db32db4b87f705fb5ff264bbe62c4030cf0",
+    "code/97_attempt5_final_anchor_uncertainty_preflight_v1.py": "ae211f0c2bee7c32c35a53c01c8160d3771b4d492f8128fd2650310e9e004a1a",
+    "code/98_attempt5_selective_conformal_uncertainty_v1.py": "377af3456338ff5014af4360a884981f6eebb49198919d0d1dae7bf44cd7b6b7",
+    "code/99_attempt5_selective_conformal_uncertainty_q1_v1.py": "cf3a22daca3c3598aa3c6dd6ba0dc3d4068231c36df945c47a092ca3945b478c",
+    "code/attempt5_uncertainty_common_v1.py": "46cf41e8c357c17205c503d08d5d798be031444f33cd4ae97021166b11403269",
+    "locks/attempt5_final_anchor_reliability_v1/ATTEMPT5_FINAL_ANCHOR_RELIABILITY_LOCK_v1.0.json": "b98f39b8ab5c191ab567378c96f3cea51c430ff0751046f9f8637d4958ea8079",
+    "locks/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_DECISION_LOCK_v1.0.json": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "reports/attempt5_final_anchor_reliability_v1/Q1_ASSET_MANIFEST.json": "66557624a6b0afe00a66f4fecf380c9878b63f9851657d2b27b93bf02b3df505",
+    "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "lock_payload_sha256": "ed619ceb3d6418c574cd0e66829b833e5408c36f2c6c713a9ba2cccfc831ffc2",
+  "performance_anchor": "T4 + D1",
+  "performance_search": "CLOSED",
+  "protected_benchmark_accessed": false,
+  "reliability_amendment_sha256": "5a07acad18c1ab03cbcbad779826e6521066ed839fbadac80a2f2242023fe434",
+  "stage": "attempt5_final_anchor_uncertainty_v1",
+  "status": "LOCKED_BEFORE_UNCERTAINTY_ANALYSIS",
+  "uncertainty_spec": {
+    "anchor": "T4 + D1",
+    "bootstrap": {
+      "interval": "percentile 95%",
+      "replicates": 5000,
+      "seed": 20260829,
+      "unit": "unique development peptide row_index; retain all five repeated-seed predictions and precomputed uncertainty/conformal decisions"
+    },
+    "conformal_diagnostic": {
+      "alphas": [
+        0.1,
+        0.05
+      ],
+      "calibration": "outer-training inner-OOF probabilities only",
+      "claim_guardrail": "cross-fitted development diagnostic with empirical held-out coverage only; NOT claimed as an exact finite-sample conformal guarantee for the outer model or protected benchmark",
+      "method": "class-conditional (Mondrian) score s(x,y)=1-p_y",
+      "primary_alpha": 0.1,
+      "quantile": "finite-sample ceil((n_class+1)*(1-alpha)) order statistic, clipped to available class count"
+    },
+    "new_model_training": false,
+    "probability_source": "raw T4 probability; both temperature maps rejected in closed reliability stage",
+    "protected_benchmark_accessed": false,
+    "selective_prediction": {
+      "confidence": "absolute logit distance |logit(p)-logit(D1_threshold)|; larger is more confident",
+      "primary_retention": 0.8,
+      "ranking": "held-out fold only, descending confidence, row_index ascending tie-break; descriptive risk-coverage, no coverage tuning",
+      "retention_grid": [
+        1.0,
+        0.95,
+        0.9,
+        0.8,
+        0.7,
+        0.6,
+        0.5
+      ],
+      "signal_gate": {
+        "mean_fold_error_detection_auroc_gt_0_5": true,
+        "mean_fold_error_rate_delta_at_80pct_lt_0": true,
+        "minimum_80pct_risk_fold_wins": 15,
+        "minimum_80pct_risk_seed_wins": 4,
+        "minimum_error_detection_fold_wins": 15
+      }
+    },
+    "threshold_source": "full-precision D1 threshold reconstructed from hash-bound outer-training inner-OOF state; never serialized CSV threshold for decisions"
+  },
+  "version": "1.0.0"
+}

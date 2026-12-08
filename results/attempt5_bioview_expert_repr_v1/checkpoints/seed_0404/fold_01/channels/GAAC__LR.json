@@ -1,0 +1,53 @@
+{
+  "channel": "GAAC__LR",
+  "fingerprint": "60d71aa151fd34514074ddabd8703e839aff9ff8023693bf32b0d4e74125d4e8",
+  "inner_done": [
+    1,
+    1,
+    1
+  ],
+  "inner_meta": [
+    {
+      "dimension": 5,
+      "inner_fold": 1,
+      "model_seed": 972852079,
+      "train_index_sha256": "ace046c4a0e1928209a29e848893fb9b4d3e8012fd5aaa087df80629d9c722c7",
+      "train_rows": 3797,
+      "val_index_sha256": "eccae2c0d243a45a8cfc326c4ed64279a0e759a98d83e0e818e918c95b4cbc28",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 5,
+      "inner_fold": 2,
+      "model_seed": 1825444549,
+      "train_index_sha256": "b8fa48235f87f654e402cdf92904546580639ebba267db706c008a9448a1f01b",
+      "train_rows": 3797,
+      "val_index_sha256": "bc60b6968d0de4f5141959736beb0aff75ce29523cb975edd68b2448c8133d49",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 5,
+      "inner_fold": 3,
+      "model_seed": 913480462,
+      "train_index_sha256": "012cf58dacee8b8fc696c7629819b9d74dc5e763751553cbdbd4dab73ccbb09a",
+      "train_rows": 3798,
+      "val_index_sha256": "0007b0976bb01aba0cef4d247bfaaed327f4b258af81c8ed8602cd8d49387d4b",
+      "val_rows": 1898
+    }
+  ],
+  "outer_done": 1,
+  "outer_fold": 1,
+  "outer_meta": {
+    "dimension": 5,
+    "model_seed": 968906539,
+    "train_index_sha256": "aca2a2f3054954ed009898feedbfb9764680d52bed314bd82a275281f934013f",
+    "train_rows": 5696,
+    "val_index_sha256": "aa669e805a29b156b067c259ba915788173e3e7013f0eefb23cb88944e6458cb",
+    "val_rows": 1425
+  },
+  "seed": 404,
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "state_npz_sha256": "5941ee6125c9c90210468a4d38bc3c018982c6c8e932dca0ffd882c5279f9986",
+  "status": "COMPLETE",
+  "version": "1.0.0"
+}

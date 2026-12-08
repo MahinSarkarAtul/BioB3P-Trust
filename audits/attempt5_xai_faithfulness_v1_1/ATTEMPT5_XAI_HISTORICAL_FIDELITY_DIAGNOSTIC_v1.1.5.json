@@ -1,0 +1,599 @@
+{
+  "across_fresh_refits": {
+    "max_pairwise_abs_delta": 0.0,
+    "mean_of_pairwise_mean_abs_delta": 0.0,
+    "pairwise": [
+      {
+        "abs_delta_stats": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "exact_array_equal": true,
+        "fit_i": 1,
+        "fit_j": 2
+      },
+      {
+        "abs_delta_stats": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "exact_array_equal": true,
+        "fit_i": 1,
+        "fit_j": 3
+      },
+      {
+        "abs_delta_stats": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0,
+          "p99": 0.0
+        },
+        "exact_array_equal": true,
+        "fit_i": 2,
+        "fit_j": 3
+      }
+    ]
+  },
+  "amendment_payload_sha256": "ee849cc832552e0ac2b00261c8e912859a78be101169e197897eeab3d22617f0",
+  "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "created_local": "2026-09-01T21:02:13+06:00",
+  "cuda_state": {
+    "cuda_available": true,
+    "cuda_matmul_allow_tf32": false,
+    "cuda_runtime": "12.8",
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms_enabled": false,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "torch": "2.7.0+cu128"
+  },
+  "d1_threshold": {
+    "candidate_count": 4653,
+    "full_precision": 0.04417866840958595,
+    "hex": "0x1.69e9620000000p-5"
+  },
+  "diagnostic_classification": "STABLE_SYSTEMATIC_HISTORICAL_OFFSET",
+  "diagnostic_interpretation": "Fresh refits agree with each other to the strict scale but systematically differ from the saved historical OOF. Audit original Stage4B3C/D runner semantics/runtime before changing the gate.",
+  "diagnostic_version": "191D.1",
+  "environment_variables": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONPATH": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1:/home/mahin/BioB3P_Trust/code",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+  },
+  "fits": [
+    {
+      "first_full_predict_seconds": 44.88102340698242,
+      "fit_seconds": 0.2846231460571289,
+      "repeat_id": 1,
+      "same_fitted_model_repeat_prediction": {
+        "exact_array_equal": true,
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0
+      },
+      "vs_authoritative_historical_oof": {
+        "abs_delta_stats": {
+          "max": 0.004334885627031312,
+          "mean": 0.00014234304070158584,
+          "median": 7.539987564031403e-06,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0009764194488525391,
+          "p99": 0.00227058053016656
+        },
+        "d1_hard_agreement_count": 1425,
+        "d1_hard_mismatch_count": 0,
+        "d1_hard_total": 1425,
+        "top_delta_rows": [
+          {
+            "abs_delta": 0.004334885627031312,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.017144247889518738,
+            "rebuilt_probability": 0.06132291629910469,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.02147913351655005,
+            "reference_probability": 0.065657801926136,
+            "row_index": 1292,
+            "validation_position": 250
+          },
+          {
+            "abs_delta": 0.004189923405647278,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.11772609874606133,
+            "rebuilt_probability": 0.16190476715564728,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.11353617534041405,
+            "reference_probability": 0.15771484375,
+            "row_index": 1216,
+            "validation_position": 231
+          },
+          {
+            "abs_delta": 0.004125647246837616,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.05716443434357643,
+            "rebuilt_probability": 0.10134310275316238,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06129008159041405,
+            "reference_probability": 0.10546875,
+            "row_index": 4975,
+            "validation_position": 1008
+          },
+          {
+            "abs_delta": 0.003959454596042633,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.07224798575043678,
+            "rebuilt_probability": 0.11642665416002274,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06828853115439415,
+            "reference_probability": 0.1124671995639801,
+            "row_index": 2304,
+            "validation_position": 467
+          },
+          {
+            "abs_delta": 0.003521427512168801,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.10474711284041405,
+            "rebuilt_probability": 0.14892578125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.10826854035258285,
+            "reference_probability": 0.1524472087621688,
+            "row_index": 2976,
+            "validation_position": 623
+          },
+          {
+            "abs_delta": 0.0033067688345908564,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.049847815185785294,
+            "rebuilt_probability": 0.09402648359537125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.05315458402037615,
+            "reference_probability": 0.0973332524299621,
+            "row_index": 729,
+            "validation_position": 141
+          },
+          {
+            "abs_delta": 0.0027713999152182978,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.052879076451063156,
+            "rebuilt_probability": 0.09705774486064911,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.055650476366281454,
+            "reference_probability": 0.0998291447758674,
+            "row_index": 3416,
+            "validation_position": 702
+          },
+          {
+            "abs_delta": 0.0026367455720900934,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.15308695659041405,
+            "rebuilt_probability": 0.197265625,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.15572370216250414,
+            "reference_probability": 0.1999023705720901,
+            "row_index": 4752,
+            "validation_position": 965
+          },
+          {
+            "abs_delta": 0.0026237666606903076,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.20630961284041405,
+            "rebuilt_probability": 0.25048828125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.20893337950110435,
+            "reference_probability": 0.2531120479106903,
+            "row_index": 168,
+            "validation_position": 28
+          },
+          {
+            "abs_delta": 0.0023870766162872037,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.06324320659041405,
+            "rebuilt_probability": 0.107421875,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06563028320670125,
+            "reference_probability": 0.1098089516162872,
+            "row_index": 182,
+            "validation_position": 34
+          },
+          {
+            "abs_delta": 0.0023863762617111206,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.04940536245703697,
+            "rebuilt_probability": 0.09358403086662292,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.04701898619532585,
+            "reference_probability": 0.0911976546049118,
+            "row_index": 3150,
+            "validation_position": 661
+          },
+          {
+            "abs_delta": 0.0023458227515220503,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.0356748141348362,
+            "rebuilt_probability": 0.07985348254442215,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.03802063688635825,
+            "reference_probability": 0.0821993052959442,
+            "row_index": 3677,
+            "validation_position": 748
+          }
+        ],
+        "within_new_0_0001": false,
+        "within_parent_0_005": true
+      }
+    },
+    {
+      "first_full_predict_seconds": 44.43406414985657,
+      "fit_seconds": 0.16424322128295898,
+      "repeat_id": 2,
+      "same_fitted_model_repeat_prediction": {
+        "exact_array_equal": true,
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0
+      },
+      "vs_authoritative_historical_oof": {
+        "abs_delta_stats": {
+          "max": 0.004334885627031312,
+          "mean": 0.00014234304070158584,
+          "median": 7.539987564031403e-06,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0009764194488525391,
+          "p99": 0.00227058053016656
+        },
+        "d1_hard_agreement_count": 1425,
+        "d1_hard_mismatch_count": 0,
+        "d1_hard_total": 1425,
+        "top_delta_rows": [
+          {
+            "abs_delta": 0.004334885627031312,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.017144247889518738,
+            "rebuilt_probability": 0.06132291629910469,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.02147913351655005,
+            "reference_probability": 0.065657801926136,
+            "row_index": 1292,
+            "validation_position": 250
+          },
+          {
+            "abs_delta": 0.004189923405647278,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.11772609874606133,
+            "rebuilt_probability": 0.16190476715564728,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.11353617534041405,
+            "reference_probability": 0.15771484375,
+            "row_index": 1216,
+            "validation_position": 231
+          },
+          {
+            "abs_delta": 0.004125647246837616,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.05716443434357643,
+            "rebuilt_probability": 0.10134310275316238,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06129008159041405,
+            "reference_probability": 0.10546875,
+            "row_index": 4975,
+            "validation_position": 1008
+          },
+          {
+            "abs_delta": 0.003959454596042633,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.07224798575043678,
+            "rebuilt_probability": 0.11642665416002274,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06828853115439415,
+            "reference_probability": 0.1124671995639801,
+            "row_index": 2304,
+            "validation_position": 467
+          },
+          {
+            "abs_delta": 0.003521427512168801,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.10474711284041405,
+            "rebuilt_probability": 0.14892578125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.10826854035258285,
+            "reference_probability": 0.1524472087621688,
+            "row_index": 2976,
+            "validation_position": 623
+          },
+          {
+            "abs_delta": 0.0033067688345908564,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.049847815185785294,
+            "rebuilt_probability": 0.09402648359537125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.05315458402037615,
+            "reference_probability": 0.0973332524299621,
+            "row_index": 729,
+            "validation_position": 141
+          },
+          {
+            "abs_delta": 0.0027713999152182978,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.052879076451063156,
+            "rebuilt_probability": 0.09705774486064911,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.055650476366281454,
+            "reference_probability": 0.0998291447758674,
+            "row_index": 3416,
+            "validation_position": 702
+          },
+          {
+            "abs_delta": 0.0026367455720900934,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.15308695659041405,
+            "rebuilt_probability": 0.197265625,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.15572370216250414,
+            "reference_probability": 0.1999023705720901,
+            "row_index": 4752,
+            "validation_position": 965
+          },
+          {
+            "abs_delta": 0.0026237666606903076,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.20630961284041405,
+            "rebuilt_probability": 0.25048828125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.20893337950110435,
+            "reference_probability": 0.2531120479106903,
+            "row_index": 168,
+            "validation_position": 28
+          },
+          {
+            "abs_delta": 0.0023870766162872037,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.06324320659041405,
+            "rebuilt_probability": 0.107421875,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06563028320670125,
+            "reference_probability": 0.1098089516162872,
+            "row_index": 182,
+            "validation_position": 34
+          },
+          {
+            "abs_delta": 0.0023863762617111206,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.04940536245703697,
+            "rebuilt_probability": 0.09358403086662292,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.04701898619532585,
+            "reference_probability": 0.0911976546049118,
+            "row_index": 3150,
+            "validation_position": 661
+          },
+          {
+            "abs_delta": 0.0023458227515220503,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.0356748141348362,
+            "rebuilt_probability": 0.07985348254442215,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.03802063688635825,
+            "reference_probability": 0.0821993052959442,
+            "row_index": 3677,
+            "validation_position": 748
+          }
+        ],
+        "within_new_0_0001": false,
+        "within_parent_0_005": true
+      }
+    },
+    {
+      "first_full_predict_seconds": 44.79637575149536,
+      "fit_seconds": 0.16714239120483398,
+      "repeat_id": 3,
+      "same_fitted_model_repeat_prediction": {
+        "exact_array_equal": true,
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0
+      },
+      "vs_authoritative_historical_oof": {
+        "abs_delta_stats": {
+          "max": 0.004334885627031312,
+          "mean": 0.00014234304070158584,
+          "median": 7.539987564031403e-06,
+          "min": 0.0,
+          "n": 1425,
+          "p95": 0.0009764194488525391,
+          "p99": 0.00227058053016656
+        },
+        "d1_hard_agreement_count": 1425,
+        "d1_hard_mismatch_count": 0,
+        "d1_hard_total": 1425,
+        "top_delta_rows": [
+          {
+            "abs_delta": 0.004334885627031312,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.017144247889518738,
+            "rebuilt_probability": 0.06132291629910469,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.02147913351655005,
+            "reference_probability": 0.065657801926136,
+            "row_index": 1292,
+            "validation_position": 250
+          },
+          {
+            "abs_delta": 0.004189923405647278,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.11772609874606133,
+            "rebuilt_probability": 0.16190476715564728,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.11353617534041405,
+            "reference_probability": 0.15771484375,
+            "row_index": 1216,
+            "validation_position": 231
+          },
+          {
+            "abs_delta": 0.004125647246837616,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.05716443434357643,
+            "rebuilt_probability": 0.10134310275316238,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06129008159041405,
+            "reference_probability": 0.10546875,
+            "row_index": 4975,
+            "validation_position": 1008
+          },
+          {
+            "abs_delta": 0.003959454596042633,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.07224798575043678,
+            "rebuilt_probability": 0.11642665416002274,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06828853115439415,
+            "reference_probability": 0.1124671995639801,
+            "row_index": 2304,
+            "validation_position": 467
+          },
+          {
+            "abs_delta": 0.003521427512168801,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.10474711284041405,
+            "rebuilt_probability": 0.14892578125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.10826854035258285,
+            "reference_probability": 0.1524472087621688,
+            "row_index": 2976,
+            "validation_position": 623
+          },
+          {
+            "abs_delta": 0.0033067688345908564,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.049847815185785294,
+            "rebuilt_probability": 0.09402648359537125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.05315458402037615,
+            "reference_probability": 0.0973332524299621,
+            "row_index": 729,
+            "validation_position": 141
+          },
+          {
+            "abs_delta": 0.0027713999152182978,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.052879076451063156,
+            "rebuilt_probability": 0.09705774486064911,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.055650476366281454,
+            "reference_probability": 0.0998291447758674,
+            "row_index": 3416,
+            "validation_position": 702
+          },
+          {
+            "abs_delta": 0.0026367455720900934,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.15308695659041405,
+            "rebuilt_probability": 0.197265625,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.15572370216250414,
+            "reference_probability": 0.1999023705720901,
+            "row_index": 4752,
+            "validation_position": 965
+          },
+          {
+            "abs_delta": 0.0026237666606903076,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.20630961284041405,
+            "rebuilt_probability": 0.25048828125,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.20893337950110435,
+            "reference_probability": 0.2531120479106903,
+            "row_index": 168,
+            "validation_position": 28
+          },
+          {
+            "abs_delta": 0.0023870766162872037,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.06324320659041405,
+            "rebuilt_probability": 0.107421875,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.06563028320670125,
+            "reference_probability": 0.1098089516162872,
+            "row_index": 182,
+            "validation_position": 34
+          },
+          {
+            "abs_delta": 0.0023863762617111206,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.04940536245703697,
+            "rebuilt_probability": 0.09358403086662292,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.04701898619532585,
+            "reference_probability": 0.0911976546049118,
+            "row_index": 3150,
+            "validation_position": 661
+          },
+          {
+            "abs_delta": 0.0023458227515220503,
+            "rebuilt_hard": 1,
+            "rebuilt_margin_to_d1": 0.0356748141348362,
+            "rebuilt_probability": 0.07985348254442215,
+            "reference_hard": 1,
+            "reference_margin_to_d1": 0.03802063688635825,
+            "reference_probability": 0.0821993052959442,
+            "row_index": 3677,
+            "validation_position": 748
+          }
+        ],
+        "within_new_0_0001": false,
+        "within_parent_0_005": true
+      }
+    }
+  ],
+  "historical_execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+  "historical_runtime": {
+    "cuda_available": true,
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.2",
+    "tabpfn_distribution": "7.1.1",
+    "tabpfn_import_path": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1/tabpfn/__init__.py",
+    "torch": "2.7.0+cu128"
+  },
+  "mi_seed": 1626889661,
+  "model_seed": 1677832841,
+  "outer_fold": 1,
+  "payload_sha256": "dad08898cf08ac8ab99d370be30dc1435742b79d52a66f9c2ab278398d221703",
+  "predictor_threshold_calibration_changed": false,
+  "preflight_payload_sha256": "e5e1a1c2c1b0271d31c6f483be34e49820c509c9ab328e84c24dec5523091fd5",
+  "protected_benchmark_accessed": false,
+  "repeats": 3,
+  "saved_final_vs_authoritative_oof": {
+    "abs_delta_stats": {
+      "max": 1.1102230246251565e-16,
+      "mean": 3.9229069021593784e-17,
+      "median": 3.581932927348985e-17,
+      "min": 0.0,
+      "n": 1425,
+      "p95": 9.237402509576498e-17,
+      "p99": 9.966853731224745e-17
+    },
+    "exact_array_equal": false
+  },
+  "scientific_xai_outputs_written": false,
+  "seed": 101,
+  "selected_source_indices_sha256": "a949ec5333f08141dff83f9eb0570fce93d150b10df9814e54028dd0d04bfaf3",
+  "status": "DIAGNOSTIC_COMPLETE",
+  "train_rows": 5696,
+  "validation_rows": 1425
+}

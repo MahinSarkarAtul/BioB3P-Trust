@@ -1,0 +1,79 @@
+{
+  "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+  "dev_manifest_sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+  "model_weights": {
+    "E2_150": {
+      "path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t30_150M_UR50D/snapshots/a695f6045e2e32885fa60af20c13cb35398ce30c/model.safetensors",
+      "sha256": "c3f1da8aea53bddd32c246c86168c23b9fd72341fb9db9a94436f855f5053566"
+    },
+    "E2_650": {
+      "path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c/model.safetensors",
+      "sha256": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0"
+    }
+  },
+  "name": "pre-lock exact live no-LoRA Stage5A2-v1.1 protocol control",
+  "protected_test_loaded": false,
+  "runner_sha256": "736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957",
+  "runtime_sha256": "459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94",
+  "scientific_spec": {
+    "backbone_mode_during_head_training": "train (matches Stage5A2 v1.1, including any encoder dropout behavior)",
+    "backbone_mode_during_prediction": "eval (matches Stage5A2 v1.1)",
+    "backbones": [
+      "E2_150",
+      "E2_650"
+    ],
+    "closed_choices": [
+      "no LoRA/PEFT",
+      "no backbone search",
+      "no hyperparameter search",
+      "no balanced sampler",
+      "no focal/Stable-MCC",
+      "no augmentation",
+      "no protected test"
+    ],
+    "comparison_primary": "paired against Stage5A1 frozen outer metrics on identical backbone/seed/fold",
+    "comparison_secondary": "partial early-terminated Stage5A2 PEFT minus exact no-LoRA control on matched backbone/seed/fold only",
+    "diagnostic_only": true,
+    "early_stopping": {
+      "calibration_fraction": 0.15,
+      "metric": "train-only calibration AUPRC",
+      "patience": 2
+    },
+    "effective_batch_size": 32,
+    "epochs": 8,
+    "eval_batch_size": 16,
+    "grad_accum": 4,
+    "head": {
+      "dropout": 0.2,
+      "feature_selection": "Sparsemax hidden-channel gate trained only in the current model-training partition",
+      "hidden_head": 256,
+      "pooling": "masked_mean + gated_attention"
+    },
+    "inner_folds_for_threshold": 3,
+    "loss": "weighted BCE only",
+    "lr": 0.0001,
+    "max_grad_norm": 1.0,
+    "micro_batch": 8,
+    "optimizer": "AdamW on head parameters only",
+    "outer_folds": 5,
+    "protected_test_loaded": false,
+    "purpose": "exact live no-LoRA control for Stage5A2-v1.1 protocol attribution",
+    "representation": "live pretrained ESM2 last_hidden_state; no LoRA; backbone parameters frozen",
+    "scheduler": "10% linear warmup then cosine decay with floor 0.05",
+    "seed": 101,
+    "stage": "5A-3",
+    "threshold_protocol": "3-fold inner OOF MCC on the current outer-training partition; outer validation untouched",
+    "weight_decay": 0.0001
+  },
+  "scientific_spec_sha256": "ae116249d7ea770adf15b31ce056be70311ffc732fca185aa6b58e0ecb58bb1a",
+  "stage": "5A-3",
+  "stage5a1_evidence": {
+    "stage5a1_lock_sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b",
+    "stage5a1_oof_sha256": "5619066b5c0e1e549d215cbd138b654788a8919b0815c3b84702332387f341a5",
+    "stage5a1_outer_rows": 30,
+    "stage5a1_outer_sha256": "a3fcf62851725a9b1f7103be1383369a0bacd17e0005a49a74c31818d705fd51",
+    "stage5a1_summary_sha256": "ef162a69edf00fc2e76e51a3a4d5c10aed70dbeda2bcc4e466f06ec2da5aa37f"
+  },
+  "stage5a2_early_snapshot_sha256": "7c4246ae35fc82da6b22d1be7ca97485c1084aa6df6e1985c72324171f690a4b",
+  "stage5a2_execution_lock_sha256": "ba8ef88dce2138c1e20a8e93c74a974272d4d50fe64a17532b0cae77b499cd60"
+}

@@ -1,0 +1,245 @@
+{
+  "artifact_sha256": {
+    "audits/stage4b3d_t4_5seed_v1/STAGE4B3D_INTEGRITY_REPORT.json": "fc36929420873edec39b80abc228739d20dae37e391ae7c7715947fd37d5c67e",
+    "audits/stage4c_tabpfn3_modern_v1/STAGE4C_TABPFN3_ENV_GATE.json": "5df79bd46fd0f452d46750db64ca8ac58482dc412e02e8f53f563af982f77e32",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/34_stage4c_tabpfn3_env_gate_v1.py": "71d75c1d96f4d46e2be1380d5a7c88c992b8cebb1c7e4ba3e44a21cc2f63ac4c",
+    "code/35_stage4c_lock_tabpfn3_modern_v1.py": "a5f1d9129b2945f7bb74a69916739293adee27c9da89ec33bbeab3f087faa8e6",
+    "code/36_stage4c_nested_tabpfn3_modern_v1.py": "45ad09682033040fd04432103462052130cd02848296a88fffe6f30be777bbfb",
+    "code/37_stage4c_q1_tables_figures_v1.py": "dd859479dcb250425bd0adc93f2bcd369d6b2d5dcd277bbdb2844c56d17ad6ec",
+    "code/38_pack_stage4c_evidence.sh": "340b881ac2216c08085e9b05765af8e90a5fe4a8cd4927765e6e1b82bb540e07",
+    "external_checkpoint::v3_binary": "1f9949fd52e20b6ed8ece20b3b37242d2abbbf337d14b461a4244f9318031a88",
+    "external_checkpoint::v3_default": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+    "locks/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_EXECUTION_LOCK_v1.0.json": "fdd9926c9de89fb0f81ecb079598d5f68ed2d580298dcd93ec54a5418d494ba7",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OUTER_METRICS.csv": "2ba4ff9519f5ddc61a9a30f5ee07b8e6b1c7d0d8280783748a714bccb01af4cf",
+    "results/stage4b3d_t4_5seed_v1/TABLE_STAGE4B3D_T4_5SEED_FEATURE_FREQUENCY.csv": "a8aaa95ff7dfe98e160e7b4f03d8e4afe87f8fd2bdd130e7766cb8ba86c52b13",
+    "results/stage4b3d_t4_5seed_v1/TABLE_STAGE4B3D_T4_5SEED_SUMMARY.csv": "9c19b58748a4cac0c189923c284958b4143851df21bdb91897fbfdae774f8a9f"
+  },
+  "branches": [
+    {
+      "checkpoint": "v3_default",
+      "description": "TabPFN-3 default; exact T4 external preprocessing including StandardScaler",
+      "id": "M0",
+      "model_input": "scaled",
+      "selector": "MI700"
+    },
+    {
+      "checkpoint": "v3_default",
+      "description": "TabPFN-3 default; no external scaling fed to model",
+      "id": "M1",
+      "model_input": "unscaled",
+      "selector": "MI700"
+    },
+    {
+      "checkpoint": "v3_binary",
+      "description": "TabPFN-3 binary-specialized checkpoint; MI700; unscaled model input",
+      "id": "M2",
+      "model_input": "unscaled",
+      "selector": "MI700"
+    },
+    {
+      "checkpoint": "v3_binary",
+      "description": "TabPFN-3 binary-specialized; 5x stability-MI700; unscaled model input",
+      "id": "M3",
+      "model_input": "unscaled",
+      "selector": "STABMI700"
+    }
+  ],
+  "closed": [
+    "protected test",
+    "new K search",
+    "new Stage4C branch creation after lock",
+    "test-driven threshold/calibration",
+    "reopening TabPFN-2.6 tuning"
+  ],
+  "created_local": "2026-08-24T22:55:36+06:00",
+  "cv": {
+    "inner_folds": 3,
+    "inner_split": "StratifiedKFold(shuffle=True, random_state=seed + outer_fold*10000 + 17)",
+    "outer_folds": 5,
+    "outer_split": "StratifiedKFold(shuffle=True, random_state=seed)",
+    "screening_seeds": [
+      101,
+      202,
+      303
+    ],
+    "threshold_grid": "0.05..0.95 inclusive step 0.005; maximize inner-OOF MCC; tie closest to 0.5 then lower"
+  },
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "protected_test_status": "SEALED_AND_FORBIDDEN",
+    "role": "development only",
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "execution_lock_sha256": "55641bee253a0c12312688580e1bac23fdf46f0e0499d6a35ca87b28966c5ac9",
+  "feature_selection": {
+    "MI700": "NaN->0 constant; train-only variance filter; train-only StandardScaler used for MI ranking; mutual_info_classif; exact top700; source-index tie break.",
+    "STABMI700": "Five deterministic 80% stratified subsamples of the current training partition; per-repeat NaN->0, variance filter, StandardScaler, mutual_info_classif; rank by top700 selection frequency then median MI percentile then mean MI percentile then mean raw MI then source index; exact top700. No validation/test labels used.",
+    "k": 700,
+    "stability_fraction": 0.8,
+    "stability_repeats": 5
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "oom_policy": "Fail loudly; never alter scientific settings automatically; completed atomic checkpoints remain reusable.",
+    "total_vram_bytes": 16611409920
+  },
+  "parent_anchor": {
+    "five_seed_summary": {
+      "accuracy_ci95_high": 0.9716829787414512,
+      "accuracy_ci95_low": 0.9695610977418916,
+      "accuracy_mean": 0.9706220382416714,
+      "accuracy_sd": 0.0025702341178602,
+      "auprc_ci95_high": 0.6948571073030978,
+      "auprc_ci95_low": 0.6660972230397828,
+      "auprc_mean": 0.6804771651714403,
+      "auprc_sd": 0.0348368432417398,
+      "auroc_ci95_high": 0.941921929877884,
+      "auroc_ci95_low": 0.9327097597865672,
+      "auroc_mean": 0.9373158448322256,
+      "auroc_sd": 0.0111587001689292,
+      "balanced_accuracy_ci95_high": 0.750704765366425,
+      "balanced_accuracy_ci95_low": 0.7283285732479742,
+      "balanced_accuracy_mean": 0.7395166693071996,
+      "balanced_accuracy_sd": 0.0271042779602504,
+      "branch": "T4",
+      "brier_ci95_high": 0.0251594566129467,
+      "brier_ci95_low": 0.0238001781117643,
+      "brier_mean": 0.0244798173623555,
+      "brier_sd": 0.0016464938326598,
+      "f1_ci95_high": 0.6272764228496324,
+      "f1_ci95_low": 0.594052608315913,
+      "f1_mean": 0.6106645155827727,
+      "f1_sd": 0.0402440012695103,
+      "k": 700,
+      "mcc_ci95_high": 0.6382714630204719,
+      "mcc_ci95_low": 0.6086670516884322,
+      "mcc_mean": 0.623469257354452,
+      "mcc_sd": 0.0358598187459944,
+      "npv_ci95_high": 0.9756932981458752,
+      "npv_ci95_low": 0.9734840765557627,
+      "npv_mean": 0.974588687350819,
+      "npv_sd": 0.002676029761329,
+      "outer_fold_evaluations": 25,
+      "precision_ci95_high": 0.8703494738267362,
+      "precision_ci95_low": 0.8139006034293618,
+      "precision_mean": 0.842125038628049,
+      "precision_sd": 0.0683765077495465,
+      "representation": "Fusion2121",
+      "sampling": "full",
+      "seeds": "101,202,303,404,505",
+      "sensitivity_ci95_high": 0.5070718679559407,
+      "sensitivity_ci95_low": 0.4607883195973415,
+      "sensitivity_mean": 0.4839300937766411,
+      "sensitivity_sd": 0.0560632547779993,
+      "specificity_ci95_high": 0.9964239531798564,
+      "specificity_ci95_low": 0.9937825364956596,
+      "specificity_mean": 0.995103244837758,
+      "specificity_sd": 0.0031995476101707,
+      "threshold_ci95_high": 0.4737942325594817,
+      "threshold_ci95_low": 0.4058057674405182,
+      "threshold_mean": 0.4397999999999999,
+      "threshold_sd": 0.0823544170035827
+    },
+    "model": "T4 Fusion2121 -> MI700 -> FULL -> TabPFN-2.6",
+    "user_reported_peak_vram_gb": 6.5
+  },
+  "protected_test_loaded": false,
+  "q1_reporting": {
+    "development_uncertainty": "mean, SD, descriptive t-based 95% CI; paired fold deltas vs T4 reported descriptively without independence-based p-value claims",
+    "figures": "PDF vector + PNG 600 dpi, bold readable labels/numbers",
+    "primary_metrics": [
+      "MCC",
+      "AUPRC",
+      "AUROC"
+    ],
+    "probability_metrics": [
+      "Brier"
+    ],
+    "secondary_metrics": [
+      "balanced_accuracy",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "NPV",
+      "F1",
+      "accuracy"
+    ]
+  },
+  "selection_rule": {
+    "note": "No protected-test result participates.",
+    "primary": "highest mean outer-fold MCC across 15 screening evaluations",
+    "tie_breaks": [
+      "higher mean AUPRC",
+      "higher mean AUROC",
+      "lower MCC SD",
+      "branch id lexical"
+    ]
+  },
+  "software": {
+    "cuda_runtime": "12.8",
+    "environment_gate_snapshot": {
+      "cuda_runtime": "12.8",
+      "lightgbm": "4.7.0",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+      "python": "3.10.19",
+      "scikit_learn": "1.7.2",
+      "scipy": "1.15.3",
+      "tabpfn": "8.4.0",
+      "torch": "2.7.0+cu128",
+      "transformers": "4.55.4"
+    },
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "tabpfn": "8.4.0",
+    "torch": "2.7.0+cu128",
+    "transformers": "4.55.4"
+  },
+  "stage": "4C",
+  "status": "LOCKED_BEFORE_TABPFN3_RESULTS",
+  "tabpfn3": {
+    "auto_scale_n_estimators": true,
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "base_n_estimators": 8,
+    "checkpoint": {
+      "v3_binary": {
+        "feature_subsampling_method": "random",
+        "filename": "tabpfn-v3-classifier-v3_20260417_binary.ckpt",
+        "max_features": 2000,
+        "max_samples": 1000000,
+        "path": "/home/mahin/.cache/tabpfn/tabpfn-v3-classifier-v3_20260417_binary.ckpt",
+        "sha256": "1f9949fd52e20b6ed8ece20b3b37242d2abbbf337d14b461a4244f9318031a88"
+      },
+      "v3_default": {
+        "feature_subsampling_method": "auto",
+        "filename": "tabpfn-v3-classifier-v3_default.ckpt",
+        "max_features": 2000,
+        "max_samples": 1000000,
+        "path": "/home/mahin/.cache/tabpfn/tabpfn-v3-classifier-v3_default.ckpt",
+        "sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988"
+      }
+    },
+    "device": "cuda",
+    "fit_mode": "low_memory",
+    "inference_precision": "auto",
+    "memory_saving_mode": true,
+    "n_preprocessing_jobs": 1,
+    "package_version": "8.4.0",
+    "show_progress_bar": false,
+    "validation_prediction_batching": "FORBIDDEN"
+  },
+  "version": "1.1"
+}

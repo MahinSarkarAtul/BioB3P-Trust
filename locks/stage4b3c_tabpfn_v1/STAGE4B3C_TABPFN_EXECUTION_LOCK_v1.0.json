@@ -1,0 +1,148 @@
+{
+  "artifact_sha256": {
+    "audits/stage4b1_richrep_v1_1/STAGE4B1_INTEGRITY_REPORT.json": "a44aca8ed3b626b862989cbe3da8adaa1349001f1a8b681ebfc3899d68b1adb3",
+    "audits/stage4b3b_esm650_v1/STAGE4B3B_INTEGRITY_REPORT.json": "0ab4a901f2ae2b2696229261102bbfede147011b47220acf0b79d4172f3430ec",
+    "audits/stage4b3b_fusion2121_v1/STAGE4B3B_FUSION2121_INTEGRITY_REPORT.json": "5d9341e02508ec4effc7e64e309f044415814877c175db583b7a2774047134ff",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/05_stage0_1_physchem_baselines.py": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+    "code/28_stage4b3c_tabpfn26_lock_smoke_v1.py": "559eb1aeb26ca1595e6fd7aa50c9767d16e64362c4153e6aa4e8ad160024127e",
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/30_pack_stage4b3c_evidence.sh": "790649e14444ea7afe045e286fe6660252461bb823e8cca1951f360689a86462",
+    "locks/stage4b3a_survivors_v1/STAGE4B3A_SURVIVOR_EXPERIMENT_LOCK_v1.0.json": "1c4e4841547ca33a0efec0f2f08e3631cc8f111deb113e6e0ecb8708311eac0d"
+  },
+  "branches": [
+    {
+      "id": "T1",
+      "k": 500,
+      "representation": "RichRep",
+      "sampling": "full"
+    },
+    {
+      "id": "T2",
+      "k": 500,
+      "representation": "BioHybrid",
+      "sampling": "full"
+    },
+    {
+      "id": "T3",
+      "k": 700,
+      "representation": "Fusion2121",
+      "sampling": "undersample_1_to_5"
+    },
+    {
+      "id": "T4",
+      "k": 700,
+      "representation": "Fusion2121",
+      "sampling": "full"
+    },
+    {
+      "id": "T5",
+      "k": 500,
+      "representation": "Fusion2121",
+      "sampling": "undersample_1_to_5"
+    },
+    {
+      "id": "T6",
+      "k": 500,
+      "representation": "Fusion2121",
+      "sampling": "full"
+    }
+  ],
+  "closed": [
+    "protected test",
+    "new XGBoost search",
+    "GNN/structure",
+    "Mamba",
+    "GAN/diffusion augmentation",
+    "TabPFN hyperparameter search beyond the locked model/default ensemble"
+  ],
+  "created_local": "2026-08-22T21:43:16+06:00",
+  "cv": {
+    "inner_folds": 3,
+    "inner_split": "StratifiedKFold(shuffle=True, random_state=seed + outer_fold*10000 + 17)",
+    "outer_folds": 5,
+    "outer_split": "StratifiedKFold(shuffle=True, random_state=seed)",
+    "screening_seeds": [
+      101,
+      202,
+      303
+    ],
+    "threshold_grid": "0.05..0.95 inclusive step 0.005; maximize inner-OOF MCC; tie closest to 0.5 then lower threshold"
+  },
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "protected_test_status": "SEALED_AND_FORBIDDEN",
+    "role": "development only",
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "total_vram_bytes": 16611409920
+  },
+  "preprocessing": {
+    "biohybrid": "13 BioCore always retained; BioCore StandardScaler train-only + RichRep MI top-500 train-only",
+    "fusion": "raw 2121 -> train-only impute/variance/scale/MI -> top-500 or top-700",
+    "missing": "constant zero; no missingness indicators; no row deletion",
+    "mutual_information": "mutual_info_classif fit on current training partition only",
+    "richrep": "MI top-500 after train-only impute/variance/scale",
+    "sampling": "classifier-only; feature selection is fit before optional 1:5 undersampling",
+    "scaling": "StandardScaler fit on current training partition only",
+    "variance_filter": "fit on current training partition only"
+  },
+  "promotion": "3-seed screen first; only genuine survivor(s) may expand to 5 seeds after result audit",
+  "sampling": {
+    "full": "all rows in applicable training partition; no class weights",
+    "undersample_1_to_5": "all positives + exactly min(5*N_pos, N_neg) negatives, one deterministic draw per split"
+  },
+  "software": {
+    "cuda_runtime": "12.8",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "tabpfn_distribution": "7.1.1",
+    "torch": "2.7.0+cu128",
+    "transformers": "4.55.4"
+  },
+  "stage": "4B3C",
+  "status": "LOCKED_BEFORE_B_PRIMARY_TABPFN_RESULTS",
+  "synthetic_smoke": {
+    "b_primary_performance_generated": false,
+    "features": 32,
+    "n_estimators": 2,
+    "prob_max": 0.42529296875,
+    "prob_min": 0.3232421875,
+    "protected_test_loaded": false,
+    "rows_train": 160,
+    "rows_validation": 32,
+    "status": "PASS"
+  },
+  "tabpfn": {
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "checkpoint_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "historical_b3bpfn_version_status": "UNRESOLVED",
+    "ignore_pretraining_limits": false,
+    "interpretation": "chronology-aligned controlled reconstruction; NOT exact historical software reproduction",
+    "model_version": "v2.6",
+    "package_version": "7.1.1",
+    "scientific_device": "cuda",
+    "scientific_fit_mode": "low_memory",
+    "scientific_inference_precision": "auto",
+    "scientific_memory_saving_mode": true,
+    "scientific_n_estimators": 8,
+    "selection": "TabPFNClassifier.create_default_for_version(ModelVersion.V2_6)",
+    "test_prediction_batching": "FORBIDDEN: do not chunk validation rows because that can change the TabPFN context"
+  },
+  "version": "1.0"
+}

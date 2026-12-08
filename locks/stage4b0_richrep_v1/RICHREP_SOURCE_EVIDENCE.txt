@@ -1,0 +1,133 @@
+--- hit line 3 ---
+1: """
+2: BBB Peptide Prediction - 数据增强实验
+3: 测试数据增强是否能在最佳配置 (k=700, 1:5) 基础上进一步提升
+4: 对比：有增强 vs 无增强
+5: """
+
+--- hit line 18 ---
+16: from sklearn.feature_selection import (
+17:     VarianceThreshold,
+18:     SelectKBest,
+19:     mutual_info_classif,
+20: )
+
+--- hit line 19 ---
+17:     VarianceThreshold,
+18:     SelectKBest,
+19:     mutual_info_classif,
+20: )
+21: from sklearn.metrics import (
+
+--- hit line 32 ---
+30: from tabpfn import TabPFNClassifier
+31: from transformers import AutoModel, AutoTokenizer
+32: import iFeatureOmegaCLI
+33: 
+34: warnings.filterwarnings("ignore")
+
+--- hit line 134 ---
+132:         print(f"Using device: {self.device}")
+133: 
+134:         model_name = "facebook/esm2_t33_650M_UR50D"
+135:         print(f"Loading ESM2: {model_name}")
+136:         self.tokenizer = AutoTokenizer.from_pretrained(model_name)
+
+--- hit line 184 ---
+182: 
+183:         try:
+184:             protein = iFeatureOmegaCLI.iProtein(tmp_path)
+185: 
+186:             feature_types = [
+
+--- hit line 188 ---
+186:             feature_types = [
+187:                 "AAC",
+188:                 "DPC type 1",
+189:                 "CTDC",
+190:                 "CTDT",
+
+--- hit line 189 ---
+187:                 "AAC",
+188:                 "DPC type 1",
+189:                 "CTDC",
+190:                 "CTDT",
+191:                 "CTDD",
+
+--- hit line 190 ---
+188:                 "DPC type 1",
+189:                 "CTDC",
+190:                 "CTDT",
+191:                 "CTDD",
+192:                 "PAAC",
+
+--- hit line 191 ---
+189:                 "CTDC",
+190:                 "CTDT",
+191:                 "CTDD",
+192:                 "PAAC",
+193:                 "QSOrder",
+
+--- hit line 192 ---
+190:                 "CTDT",
+191:                 "CTDD",
+192:                 "PAAC",
+193:                 "QSOrder",
+194:                 "APAAC",
+
+--- hit line 193 ---
+191:                 "CTDD",
+192:                 "PAAC",
+193:                 "QSOrder",
+194:                 "APAAC",
+195:                 "GAAC",
+
+--- hit line 194 ---
+192:                 "PAAC",
+193:                 "QSOrder",
+194:                 "APAAC",
+195:                 "GAAC",
+196:                 "Moran",
+
+--- hit line 195 ---
+193:                 "QSOrder",
+194:                 "APAAC",
+195:                 "GAAC",
+196:                 "Moran",
+197:                 "Geary",
+
+--- hit line 196 ---
+194:                 "APAAC",
+195:                 "GAAC",
+196:                 "Moran",
+197:                 "Geary",
+198:             ]
+
+--- hit line 197 ---
+195:                 "GAAC",
+196:                 "Moran",
+197:                 "Geary",
+198:             ]
+199: 
+
+--- hit line 203 ---
+201:             for ft in feature_types:
+202:                 try:
+203:                     protein.get_descriptor(ft)
+204:                     if hasattr(protein, "encodings"):
+205:                         df = protein.encodings.copy()
+
+--- hit line 364 ---
+362:     # ========== 最终模型训练 ==========
+363:     print("\n" + "=" * 60)
+364:     print("特征选择与模型训练 - k=700, 1:5")
+365:     print("=" * 60)
+366: 
+
+--- hit line 368 ---
+366: 
+367:     # 特征选择 (不需要再标准化了，已经标准化过)
+368:     kbest1 = SelectKBest(mutual_info_classif, k=700)
+369:     X_train_sel1 = kbest1.fit_transform(X_train_orig, y_train_orig)
+370:     X_test_sel1 = kbest1.transform(X_test)
+

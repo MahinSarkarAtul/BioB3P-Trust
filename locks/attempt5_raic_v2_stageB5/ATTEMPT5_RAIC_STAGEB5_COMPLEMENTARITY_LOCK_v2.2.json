@@ -1,0 +1,128 @@
+{
+  "activation": {
+    "predictive_tuning_closure_payload_sha256": "5792980afdd24498baf77088254a4b8d64d0c3775d058f97bd1dd3fdd0baceb3",
+    "predictive_tuning_closure_status": "PREDICTIVE_TUNING_CLOSED_PERMANENTLY_FOR_CURRENT_PAPER",
+    "reason": "Stage A established retrieval relevance; Stage B rejected forced class balancing and left natural k=32 as the strongest local TabPFN arm on AUPRC. Stage B.5 is allowed only as post-protected error/complementarity analysis of already-saved development OOF evidence.",
+    "stageB_balanced_R1_AUPRC_wins_vs_natural": 0,
+    "stageB_decision": "CLASS_BALANCE_NOT_EARNED_STOP_BEFORE_STAGE_C",
+    "stageB_lock_payload_sha256": "b2a0f046e8ce31265a763ece3b55b20c917be830cf1b1f1d14c772c8c391fbb6",
+    "stageB_report_payload_sha256": "164fa13a11fbfcb18324d08767166f9c0a0c863882279638260b8337df05ca5c"
+  },
+  "analysis": {
+    "fold_consistency": "Natural residual AUROC >0.5 in at least 4 of 5 Seed-101 outer folds.",
+    "hard_error_overlap_descriptive": [
+      "both correct",
+      "T4-only correct",
+      "natural-only correct",
+      "both wrong",
+      "FN rescue",
+      "FP rescue"
+    ],
+    "oracle_headroom": "Label-using best-of-two hard-decision oracle; diagnostic upper-bound only, never a model.",
+    "primary_residual_test": "Natural-score AUROC among rows misclassified by frozen T4+D1; AUROC tests whether the local score still separates true positives from true negatives inside the official anchor's error set.",
+    "raw_T4_at_0p5": "secondary mechanistic description only; never the primary complementarity gate",
+    "score_dependence_descriptive": [
+      "outer-fold Spearman",
+      "outer-fold Pearson"
+    ],
+    "support_strata": [
+      "S1_LOW",
+      "S2_MIDLOW",
+      "S3_MIDHIGH",
+      "S4_HIGH"
+    ],
+    "uncertainty": {
+      "hard_error_oracle_bootstrap": "multinomial unique-development-row bootstrap of exact (label,T4_RAW,T4_D1,NATURAL@0.5) categories",
+      "interval": "percentile 95%",
+      "replicates": 10000,
+      "residual_AUROC_bootstrap": "nonparametric unique-row bootstrap within the frozen T4+D1 error subset",
+      "seed": 20260901
+    }
+  },
+  "code_sha256": {
+    "code/165_attempt5_lock_raic_stageB5_complementarity_v2.py": "a36d102609d876266802a24c8faabf0855bedac115dfee184c4b958ba8053a77",
+    "code/166_attempt5_raic_stageB5_complementarity_audit_v2.py": "5cd51a37be4e54ea22e16a6ea3b2f7b5fe3474251d04d9ab75d81cffacb69b12",
+    "code/167_pack_attempt5_raic_stageB5_evidence_v2.sh": "d918cbbc952fb37989158d461d880a7c9bd9585f23b525f9d8b20a80e2e87add",
+    "code/attempt5_raic_stageB5_common_v2_2.py": "f43ea29d778a43f663fd6310445d8acaf25d756b4d325e21c452f0cd6639a391"
+  },
+  "created_local": "2026-09-01T14:21:10+06:00",
+  "current_paper_boundary": {
+    "future_work_note": "If complementarity is supported, a separately preregistered future study with a new untouched endpoint may test nested T4+natural fusion; this stage does not authorize that for the current paper.",
+    "next_stage": "XAI/faithfulness",
+    "official_predictor": "T4+D1 remains unchanged regardless of Stage-B.5 outcome",
+    "post_protected_fusion_training": "FORBIDDEN by predictive-tuning closure",
+    "protected_85x85_reuse": "FORBIDDEN"
+  },
+  "current_paper_predictor_may_change": false,
+  "dataset": {
+    "negative": 6780,
+    "outer_folds": 5,
+    "positive": 341,
+    "rows": 7121,
+    "seed": 101
+  },
+  "gate": {
+    "always_next_for_current_paper": "PROCEED_TO_XAI_FAITHFULNESS_WITH_OFFICIAL_T4_D1_UNCHANGED",
+    "interpretation": "This is a statistical/descriptive complementarity test, not a resource gate for post-protected model fusion. The permanent tuning closure forbids post-protected probability-fusion optimization for the current paper. A positive result can motivate a separately preregistered future-study/new-endpoint fusion experiment only.",
+    "not_supported_action": "RAG_COMPLEMENTARITY_SIGNAL_NOT_SUPPORTED_CLOSE_RAG_PERFORMANCE_BRANCH",
+    "primary_reference": "Frozen T4+D1 OOF hard decisions; natural k=32 probability remains an untouched saved OOF score.",
+    "proceed_conditions_all_required": {
+      "bootstrap_95pct_lower_bound_D1_oracle_target_MCC_gain_gt": 0.0,
+      "bootstrap_95pct_lower_bound_natural_AUROC_within_T4_D1_errors_gt": 0.5,
+      "outer_folds_natural_AUROC_within_T4_D1_errors_gt_0p5_gte": 4,
+      "pooled_natural_AUROC_within_T4_D1_errors_gt": 0.5
+    },
+    "scientific_question": "Does the already-computed natural k=32 retrieval score carry residual label information specifically among errors made by the frozen T4+D1 operating-policy anchor?",
+    "supported_action": "RAG_COMPLEMENTARITY_SIGNAL_SUPPORTED_DESCRIPTIVE_ONLY",
+    "why_D1_is_primary": "T4+D1 is the frozen operational development anchor. Hard-error complementarity must therefore be judged against D1 rather than against the deliberately conservative raw T4@0.5 boundary. Raw T4@0.5 remains a secondary mechanistic description only."
+  },
+  "hyperparameter_search": false,
+  "inputs": {
+    "NATURAL_K32": "reports/attempt5_raic_v2_stageB/RAIC_STAGEB_SEED101_OOF_PREDICTIONS.csv",
+    "SUPPORT_OOF": "results/attempt5_similarity_stratified_robustness_v1/SIMILARITY_SUPPORT_OOF.csv",
+    "T4_D1": "results/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_OOF_DECISIONS.csv",
+    "T4_RAW": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv",
+    "support_similarity_column": "support_similarity",
+    "support_stratum_column": "similarity_stratum"
+  },
+  "lock_payload_sha256": "fa5da47ae46009f01fbf22c4c88c7f30e65d8ed64fcc784e10ca8a6e4d3cec57",
+  "new_model_inference": false,
+  "new_training": false,
+  "parent_input_sha256": {
+    "audits/attempt5_predictive_tuning_closure_v1/ATTEMPT5_PREDICTIVE_TUNING_CLOSURE_AUDIT_v1.0.json": "4fe5a16389cee74511d208c0e93f9ac39399f506568fb91ea5a4e22ebf4e86ec",
+    "audits/attempt5_raic_v2_stageB5_prelock_hotfix/ATTEMPT5_RAIC_STAGEB5_D1_THRESHOLD_PRECISION_HOTFIX_v2.2.1.json": "d263dd1e305b5160dae7d61d5c68c8cb357bf69d8107de333dcd4c577b37bc77",
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "code/162_attempt5_raic_stageB_controls_v2.py": "49117332c09fff62acd5bfee3d63b40d518cb988c99b0d2d5ac8339fa2999dd6",
+    "code/164_attempt5_raic_stageB_aggregation_hotfix_v2_1_1.py": "1fb0c8e94d7144cb53988ed074cf77e658a20dbdca2f116e6c8ff6447c085b60",
+    "locks/attempt5_predictive_tuning_closure_v1/ATTEMPT5_PREDICTIVE_TUNING_CLOSURE_LOCK_v1.0.json": "350e9bccc0fa27c30f190590d7a1068ef4d8e53499041511d99a7e8d208fa860",
+    "locks/attempt5_raic_v2_stageB/ATTEMPT5_RAIC_STAGEB_PROTOCOL_LOCK_v2.1.json": "fcd691b00d6ca29ab33196949ab60d64d06da076f0c0389c72080b397a2768d6",
+    "locks/attempt5_raic_v2_stageB/ATTEMPT5_RAIC_STAGEB_TECHNICAL_AMENDMENT_v2.1.1.json": "ebb42b3df08065b9f58678ff8f60f08c98e38e0cad12b5b2a2a334e164738553",
+    "reports/attempt5_raic_v2_stageB/ATTEMPT5_RAIC_STAGEB_SEED101_REPORT.json": "51e7f75f6cd46b87309d819bc463823c8e09d9af47cafd2d4df90c02058ce906",
+    "reports/attempt5_raic_v2_stageB/RAIC_STAGEB_SEED101_OOF_PREDICTIONS.csv": "4ea9972e44f88515c28fc4a391f8bb8efe927d6412fb7d6e204453c90fbeba07",
+    "reports/attempt5_raic_v2_stageB/TABLE_RAIC_STAGEB_SEED101_FOLD_METRICS.csv": "8db0bf04ae9e0ecd1708a38786b9e385de3c7fd0affbd8b4e3a48fb9e29ac64a",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_01/RAIC_STAGEB_FOLD_FINAL.json": "6aa14ec182ad32246811f6c65d093d17d6832bcb549764ccb4e835b443b50c43",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_01/RAIC_STAGEB_FOLD_PREDICTIONS.csv": "9b6b0ead1a327c7b729226997d54815db600095e4d6637b817e05688055dc613",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_01/RAIC_STAGEB_FOLD_RETRIEVAL.csv": "48cca72b0ff1d35bf91247e276f49c2937dac47942ba2678545627da251f4343",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_02/RAIC_STAGEB_FOLD_FINAL.json": "57423e3bc29f39be8313ee12415aab2d5f8bd4e40b557a4d343de21e91cd11b1",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_02/RAIC_STAGEB_FOLD_PREDICTIONS.csv": "efbd38b542f130601c3bbc8cadca9568ec49b7f5b9643ef6407ae293bb8a7bed",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_02/RAIC_STAGEB_FOLD_RETRIEVAL.csv": "7b2857b2fcc28a71cca546ae197dbe81f11b9cbdb086b596c84179dfd2e4b420",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_03/RAIC_STAGEB_FOLD_FINAL.json": "5a14d8f1691315938582a563019f5617a1ffd4d0b24871ddd5a0fa16c69f9756",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_03/RAIC_STAGEB_FOLD_PREDICTIONS.csv": "f956be59c4bf10c6537bd207ea22ecc1712c2a4278b66a38effcbf0d41962031",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_03/RAIC_STAGEB_FOLD_RETRIEVAL.csv": "ca87e477e8e040d12b18ec636fb5ba54f7f1f7c59f4ef1a79b4a6eeecaeed35b",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_04/RAIC_STAGEB_FOLD_FINAL.json": "cf443defa17a605a1ef5b302464235da5bbf31ec8a1e505f52b8fed3965cac51",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_04/RAIC_STAGEB_FOLD_PREDICTIONS.csv": "52e4a2507aa645e9e83ac8bea1ae74334a86e20db0112db5d5c34f534b169aca",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_04/RAIC_STAGEB_FOLD_RETRIEVAL.csv": "1c05815e33ee600ff12f699d312f9b944b8cd4d4b3be85fa145e107dd1709126",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_05/RAIC_STAGEB_FOLD_FINAL.json": "d08cc806087fe2bfc979c665bdaee1d5cac54a39857b872216502c7191fa8229",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_05/RAIC_STAGEB_FOLD_PREDICTIONS.csv": "b89e1b2c4c3a93d0d17639a7e04dac7ee629a561cc69176ab05c2b2cc366e414",
+    "results/attempt5_raic_v2_stageB/seed_0101/fold_05/RAIC_STAGEB_FOLD_RETRIEVAL.csv": "47049e5f506977f86e19f5c6eb3015c368e3dd391872c9c316e2062061a113ba",
+    "results/attempt5_similarity_stratified_robustness_v1/SIMILARITY_SUPPORT_OOF.csv": "2314c0de69a33b7fe030d34aab1358b28f2dc51b8ee97cb29f93fe1b9d65bc4f",
+    "results/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_OOF_DECISIONS.csv": "254e090637f2993f8b9cff5926654790599baea614c230c2d49b569e4716a510",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "predictive_candidate_selection": false,
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_raic_v2_stageB5_complementarity",
+  "status": "RAIC_V2_STAGEB5_COMPLEMENTARITY_LOCKED_ANALYSIS_ONLY",
+  "threshold_fitting": false,
+  "version": "2.2.1"
+}

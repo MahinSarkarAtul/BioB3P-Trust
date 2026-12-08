@@ -1,0 +1,36 @@
+{
+  "candidate_id": "RichRep__K500__XGB_A_BASELINE__weighted_full",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "outer_fold": 1,
+  "outer_train_hash": "6f23c10a429314af1b051a5fedf12e4e9bceffe6f6a727ca6d49063de1541d6a",
+  "result": {
+    "candidate": {
+      "candidate_id": "RichRep__K500__XGB_A_BASELINE__weighted_full",
+      "imbalance": "weighted_full",
+      "k": 500,
+      "profile": "XGB_A_BASELINE",
+      "representation": "RichRep"
+    },
+    "elapsed_seconds": 2.251,
+    "feature_count": 500,
+    "inner_metrics": {
+      "auprc": 0.510723070724077,
+      "auroc": 0.8950226661461044,
+      "balanced_accuracy": 0.7065981259760541,
+      "f1": 0.5043478260869565,
+      "fn": 156,
+      "fp": 72,
+      "mcc": 0.49320193914249766,
+      "precision": 0.6170212765957447,
+      "sensitivity": 0.4264705882352941,
+      "specificity": 0.9867256637168141,
+      "threshold": 0.58,
+      "tn": 5352,
+      "tp": 116
+    },
+    "threshold": 0.58
+  },
+  "seed": 101,
+  "stage": "4B2",
+  "status": "PASS"
+}

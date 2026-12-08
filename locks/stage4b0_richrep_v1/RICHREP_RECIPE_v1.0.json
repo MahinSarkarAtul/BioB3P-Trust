@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "timestamp_local": "2026-08-22T18:57:40+0600",
+  "source_train_script": "external_repos/B3BPFN/train_peptide_final.py",
+  "source_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+  "source_readme": "external_repos/B3BPFN/README.md",
+  "source_readme_sha256": "99b1345e56d17f5174888ca6fc49c4301b564c01ca79cdcac15096a0cde4a91e",
+  "descriptor_names_to_test": [
+    "AAC",
+    "DPC type 1",
+    "CTDC",
+    "CTDT",
+    "CTDD",
+    "PAAC",
+    "QSOrder",
+    "APAAC",
+    "GAAC",
+    "Moran",
+    "Geary"
+  ],
+  "paper_reported_ifeature_dimension_after_duplicate_column_removal": 841,
+  "paper_reported_esm2_model": "facebook/esm2_t33_650M_UR50D",
+  "paper_reported_esm2_dimension": 1280,
+  "paper_reported_fused_dimension": 2121,
+  "historical_top_k": 700,
+  "historical_threshold": 0.215,
+  "status": "PAPER/REPOSITORY-SUPPORTED; iFeatureOmegaCLI historical package version remains unpinned",
+  "rule": "Do not call this an exact software reproduction unless the historical package/checkpoint is independently recovered."
+}

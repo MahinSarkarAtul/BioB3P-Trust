@@ -1,0 +1,37 @@
+{
+  "branch": {
+    "id": "T4",
+    "k": 700,
+    "representation": "Fusion2121",
+    "sampling": "full"
+  },
+  "execution_lock_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e",
+  "inner_meta": [
+    {
+      "features_model": 700,
+      "inner_fold": 1,
+      "model_seed": 96298485,
+      "peak_cuda_allocated_mib": 4163.5859375,
+      "train_rows_model": 3798,
+      "validation_rows": 1899
+    },
+    {
+      "features_model": 700,
+      "inner_fold": 2,
+      "model_seed": 1450318155,
+      "peak_cuda_allocated_mib": 4163.5859375,
+      "train_rows_model": 3798,
+      "validation_rows": 1899
+    },
+    {
+      "features_model": 700,
+      "inner_fold": 3,
+      "model_seed": 879190095,
+      "peak_cuda_allocated_mib": 4163.5859375,
+      "train_rows_model": 3798,
+      "validation_rows": 1899
+    }
+  ],
+  "outer_train_hash": "8bf25531033dfbf187e44cd02ba16e26d33adc2a4503603140068c4f67f3c9fc",
+  "status": "IN_PROGRESS"
+}

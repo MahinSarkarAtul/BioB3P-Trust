@@ -1,0 +1,23 @@
+{
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "environment": {
+    "cuda_available": true,
+    "cuda_runtime_reported_by_torch": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "transformers": "4.55.4"
+  },
+  "mode": "preflight",
+  "model": "facebook/esm2_t33_650M_UR50D",
+  "negative": 6780,
+  "positive": 341,
+  "protected_test_loaded": false,
+  "released_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+  "rows": 7121,
+  "stage": "4B3B",
+  "status": "PASS"
+}

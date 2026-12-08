@@ -1,0 +1,88 @@
+{
+  "calibration_spec": {
+    "anchor": "T4 + D1",
+    "bootstrap": {
+      "interval": "percentile 95%",
+      "replicates": 5000,
+      "seed": 20260829,
+      "unit": "unique development peptide row_index; retain all five seed-level predictions"
+    },
+    "calibration_line": "descriptive held-out intercept/slope only; never used to recalibrate the same fold",
+    "decision_invariance": "D1 threshold is transformed through the same monotone probability map; hard labels must be bit-identical to the frozen raw T4+D1 decisions for every outer prediction",
+    "ece": "adaptive/quantile ECE with 15 deterministic bins; descriptive, not a promotion gate",
+    "performance_search_status": "CLOSED",
+    "source_retention_gate": {
+      "mean_brier_delta_temp_minus_raw_nonpositive": true,
+      "mean_logloss_delta_temp_minus_raw_strictly_negative": true,
+      "minimum_fold_wins_out_of_25": 15,
+      "minimum_seed_wins_out_of_5": 4
+    },
+    "source_view": {
+      "calibrated": "temperature scaling sigmoid(logit(p)/T_source)",
+      "fit_data": "outer-training inner-OOF probabilities only",
+      "objective": "natural-prevalence binary log loss",
+      "raw": "historical T4 probability",
+      "temperature_bounds": [
+        0.05,
+        20.0
+      ]
+    },
+    "target_prior_view": {
+      "calibrated": "prior-shifted logit followed by temperature scaling",
+      "fit_data": "outer-training inner-OOF probabilities only",
+      "objective": "class-balanced/target-prior binary log loss",
+      "raw": "fixed prior-logit shift from outer-training source prior to target prior 0.50",
+      "target_prior": 0.5,
+      "temperature_bounds": [
+        0.05,
+        20.0
+      ]
+    },
+    "target_retention_gate": {
+      "mean_weighted_brier_delta_temp_minus_shift_nonpositive": true,
+      "mean_weighted_logloss_delta_temp_minus_shift_strictly_negative": true,
+      "minimum_fold_wins_out_of_25": 15,
+      "minimum_seed_wins_out_of_5": 4
+    }
+  },
+  "created_local": "2026-08-29T13:54:43+06:00",
+  "final_performance_freeze": {
+    "anchor": "T4 + D1",
+    "anchor_source": "five-seed Stage4B3D T4 probabilities + promoted nested D1 target-prior threshold policy",
+    "official_five_seed_target_mcc": 0.707366763669491,
+    "official_five_seed_target_mcc_sd": 0.03932593287365097,
+    "performance_search_closed_by": "DO_NOT_PROMOTE_NONLOCALPAIR",
+    "performance_search_reopen_allowed": false
+  },
+  "forbidden": [
+    "new representation search",
+    "new model-family search",
+    "new feature/K search",
+    "TabPFN retraining",
+    "D1 threshold refitting on outer validation labels",
+    "calibration fitting on outer validation labels",
+    "protected benchmark prediction",
+    "protected benchmark calibration",
+    "protected benchmark threshold optimization"
+  ],
+  "input_and_code_sha256": {
+    "audits/attempt5_nonlocalpair_final_gate_v1/ATTEMPT5_NONLOCALPAIR_SCREEN_AUDIT.json": "63c19ce63dc4bff487a07cc8ec402c8361d7451df2ebe1c7317648515b73a9f6",
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "code/90_attempt5_lock_final_anchor_reliability_v1.py": "476cbb01b62f72ad3d0ef5b72e745758e9dd6fe68e6a9905d447ef8a3101a75d",
+    "code/91_attempt5_final_anchor_reliability_preflight_v1.py": "967b898c94222637fb76ab06ce0edb2fa129dbf4118e54d101019e66412e7437",
+    "code/92_attempt5_calibration_reliability_v1.py": "9eb9a53ed655de7447415638ea5d6b5958497dc80511c21155242e93b9c4356e",
+    "code/93_attempt5_calibration_reliability_q1_v1.py": "71163e915c585639517a7f72130fcbf2a0e1840dddfc8b59efb7373e0e9e5d06",
+    "code/94_pack_attempt5_calibration_reliability_evidence_v1.sh": "a139e827a6ffaefab97b4cd57bd3766347cca48134f151fffb9c27e7e7d19e75",
+    "code/attempt5_reliability_common_v1.py": "dee9121521192df8b3f051e1d6b9b42e575bcc8e9af613ba4fa8d9078e9d16f7",
+    "locks/attempt5_nonlocalpair_final_gate_v1/ATTEMPT5_NONLOCALPAIR_FINAL_GATE_LOCK_v1.0.json": "1ce879cf4b8f94231c813df867067dbbd1570c1bf3831e5b2ab52947dd590636",
+    "locks/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_DECISION_LOCK_v1.0.json": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "reports/attempt5_nonlocalpair_final_gate_v1/Q1_ASSET_MANIFEST.json": "0ef6ca3aced40386f5001567166413ff168b87dae04b3490b02fc6feed571533",
+    "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "lock_payload_sha256": "5c86a3ecd4648112762c6b9e9d954f8135430ea8f01fc55ff005b3bf2dec0a02",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_final_anchor_reliability_v1",
+  "status": "LOCKED_BEFORE_CALIBRATION_RELIABILITY",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "confirmation_seeds": [
+    404,
+    505
+  ],
+  "created_local": "2026-08-23T01:09:42+06:00",
+  "execution_lock_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e",
+  "parent_artifacts_verified": 8,
+  "protected_test_loaded": false,
+  "stage": "4B3D-lock",
+  "status": "PASS",
+  "t4_winner_rederived": {
+    "auprc": "T4",
+    "auroc": "T4",
+    "mcc": "T4"
+  }
+}

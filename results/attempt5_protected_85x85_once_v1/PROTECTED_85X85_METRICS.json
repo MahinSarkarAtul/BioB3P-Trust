@@ -1,0 +1,96 @@
+{
+  "bootstrap": {
+    "ci_percentile": [
+      2.5,
+      97.5
+    ],
+    "confidence_intervals": {
+      "auprc": {
+        "high_95": 0.9815246856865798,
+        "low_95": 0.9337531860319961
+      },
+      "auroc": {
+        "high_95": 0.9791038062283738,
+        "low_95": 0.9173667820069203
+      },
+      "balanced_accuracy": {
+        "high_95": 0.9352941176470588,
+        "low_95": 0.8411764705882352
+      },
+      "brier": {
+        "high_95": 0.24276867740489017,
+        "low_95": 0.16303885014566846
+      },
+      "ece_10bin": {
+        "high_95": 0.28789983571923483,
+        "low_95": 0.20824855451326205
+      },
+      "f1": {
+        "high_95": 0.9341317365269461,
+        "low_95": 0.8313253012048193
+      },
+      "log_loss": {
+        "high_95": 0.8420774755267733,
+        "low_95": 0.5310983390523326
+      },
+      "mcc": {
+        "high_95": 0.8711309772938206,
+        "low_95": 0.6827783335546161
+      },
+      "precision": {
+        "high_95": 0.9722222222222222,
+        "low_95": 0.8554216867469879
+      },
+      "sensitivity": {
+        "high_95": 0.9294117647058824,
+        "low_95": 0.7764705882352941
+      },
+      "specificity": {
+        "high_95": 0.9764705882352941,
+        "low_95": 0.8588235294117647
+      }
+    },
+    "n_replicates": 10000,
+    "resampling": "paired class-stratified peptide-level bootstrap",
+    "seed": 20260830
+  },
+  "completed_local": "2026-08-30T18:22:06+06:00",
+  "decision_rules": {
+    "no_post_result_model_change": true,
+    "no_protected_tuning": true,
+    "performance_search_remains_closed": true
+  },
+  "final_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+  "frozen_threshold": 0.050780270248651505,
+  "frozen_threshold_hex": "0x1.9ffdf20000000p-5",
+  "n": 170,
+  "negative": 85,
+  "point_metrics": {
+    "auprc": 0.9598458637081576,
+    "auroc": 0.9516955017301038,
+    "balanced_accuracy": 0.888235294117647,
+    "brier": 0.2021220995311273,
+    "ece_10bin": 0.24738675567442825,
+    "f1": 0.8848484848484849,
+    "fn": 12,
+    "fp": 7,
+    "log_loss": 0.6798827631968652,
+    "mcc": 0.7778174593052023,
+    "precision": 0.9125,
+    "sensitivity": 0.8588235294117647,
+    "specificity": 0.9176470588235294,
+    "tn": 78,
+    "tp": 73
+  },
+  "positive": 85,
+  "prediction_csv_sha256": "d9f0db67c890988e60ad908be9552eb45f3990ce8602319d5c6b7fd3a459aae2",
+  "published_direct_comparator_context": {
+    "B3BPFN_reported_auroc": 0.946,
+    "B3BPFN_reported_mcc": 0.8127,
+    "B3BPFN_reported_sensitivity": 0.9294,
+    "B3BPFN_reported_specificity": 0.8824
+  },
+  "scientific_decision": "PROTECTED_85X85_ONE_TIME_EVALUATION_COMPLETE",
+  "stage": "attempt5_protected_85x85_once_v1",
+  "status": "PASS"
+}

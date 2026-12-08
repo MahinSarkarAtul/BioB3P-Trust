@@ -1,0 +1,29 @@
+{
+  "chunk_size": 128,
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "environment": {
+    "iFeatureOmegaCLI": "1.0.2",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "linux",
+    "python": "3.10.19",
+    "rdkit": "2022.03.5",
+    "scipy": "1.15.2"
+  },
+  "expected_dim": 841,
+  "input_hashes": {
+    "recipe_lock_sha256": "654a6f886a0f9e2f7923fcf8fe723340617abc4ba6bd1a428e28d979c049deb9",
+    "released_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+    "smoke_report_sha256": "00655bb2c0f2b5b7c1898bbab4ac59df305b13ab14eade98de8393b914c83f8e",
+    "train_neg_pool_fasta_sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d",
+    "train_pos_fasta_sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+  },
+  "negative": 6780,
+  "positive": 341,
+  "rows": 7121,
+  "run_signature_sha256": "9f18e255b4344a69e5ae0b608c9b4928bd1e5b51af5abf0d019b5ed4b12ea784",
+  "stage": "4B1",
+  "status": "PASS",
+  "timestamp_local": "2026-08-22T19:15:34+0600",
+  "version": "1.0"
+}

@@ -1,0 +1,31 @@
+{
+  "completed_local": "2026-08-29T13:58:47+06:00",
+  "folds": 25,
+  "hard_decision_invariance_records": 35605,
+  "hard_decision_policy": "T4 + D1 UNCHANGED",
+  "lock_payload_sha256": "5c86a3ecd4648112762c6b9e9d954f8135430ea8f01fc55ff005b3bf2dec0a02",
+  "new_model_training_performed": false,
+  "oof_records": 35605,
+  "performance_anchor": "T4 + D1",
+  "performance_search": "CLOSED",
+  "protected_benchmark_accessed": false,
+  "source_calibration_decision": "DO_NOT_RETAIN_SOURCE_TEMPERATURE",
+  "source_calibration_gate": {
+    "fold_wins": 10,
+    "mean_brier_delta": 2.4631130890782617e-05,
+    "mean_logloss_delta": 8.076162968272127e-05,
+    "pass": false,
+    "seed_wins": 1
+  },
+  "stage": "attempt5_final_anchor_reliability_v1",
+  "status": "PASS",
+  "target_calibration_decision": "DO_NOT_RETAIN_TARGET_PRIOR_TEMPERATURE",
+  "target_calibration_gate": {
+    "fold_wins": 14,
+    "mean_brier_delta": 0.000172116848461607,
+    "mean_logloss_delta": 0.0005969303980394413,
+    "pass": false,
+    "seed_wins": 1
+  },
+  "version": "1.0.0"
+}

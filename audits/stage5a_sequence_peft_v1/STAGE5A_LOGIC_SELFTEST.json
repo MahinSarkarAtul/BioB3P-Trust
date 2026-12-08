@@ -1,0 +1,13 @@
+{
+  "protected_test_loaded": false,
+  "status": "PASS",
+  "tests": [
+    "threshold optimizer",
+    "outer split integrity",
+    "Sparsemax feature selection",
+    "masked pooling",
+    "ESM2 QKV discovery",
+    "ESMC QKV discovery",
+    "protected-test lexical guard"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "block": "family",
+  "block_key": "Moran",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/family__Moran.csv",
+  "data_sha256": "ac29c3ea99f217b80b38fb5d22671e89f6f0292221684a880a77197e6bfcafb0",
+  "elapsed_seconds": 0.0,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "ac88e1c15affd7350bda2a10d79537628096b75267c8ac7478209302c0a05fff",
+  "migrated_from_v1_1_9": true,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "source_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/family__Moran.json",
+  "source_audit_sha256": "46892cbe1e59e4afb9f769bda7834b694015585d61c57eb4aec8e91b860f4cda",
+  "source_data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__Moran.csv",
+  "source_data_sha256": "87aeeaa22ca7e1be0a9cec689bc15de802384c175661e0ee495e7d3a31b869ce",
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "38be2bb8e981a05453e16731360555c1ee4763afe9539ff6b7cdf44722c89528",
+  "version": "1.1.10"
+}

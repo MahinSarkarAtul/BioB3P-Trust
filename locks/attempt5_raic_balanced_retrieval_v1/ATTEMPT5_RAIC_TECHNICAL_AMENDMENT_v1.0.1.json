@@ -1,0 +1,70 @@
+{
+  "amendment_payload_sha256": "971614f4737a2e752749e91d1cdb81ae2999f9efa397a5183e96e76d270741ea",
+  "code_replacements": {
+    "code/149_attempt5_raic_common_v1.py": {
+      "locked_sha256": "80666046c250d77402c92519d2a7f9187793a1a96d40abfdbeb1a063aa2d9792",
+      "new_sha256": "e8e03ce7bdc0ece2662b191f1a46edb34edabeb667002f96b0bc9f204e6a6bf5"
+    },
+    "code/152_attempt5_raic_runtime_canary_v1.py": {
+      "locked_sha256": "4b3697389cc7cad3f581a92c386811eb680d5f00fc69cb88e8424f5e9d1cab51",
+      "new_sha256": "0fba04e257f861c064bf5b51f3a90ae194661d8d3952344c58b12518bbc78e5e"
+    },
+    "code/153_attempt5_raic_seed101_gate_v1.py": {
+      "locked_sha256": "834615a8f0355ad4d9183812ca5ee3185f2ff7a5030d54dca87352fa80f62030",
+      "new_sha256": "6d95c76b05fbb0875ee6dc889fc0c2af61eec467c06d668d3a8cdeb9ba2cf715"
+    },
+    "code/154_attempt5_raic_full_crossfitted_v1.py": {
+      "locked_sha256": "b430f3a7a96d0280ebdcfc59057e3b3399d3991c90f09670e137c18653fd62a3",
+      "new_sha256": "456ad9f8b7eb8f9c7922eb551765e52c3c625f8fffe0fb43e45a68f1c3456793"
+    },
+    "code/155_attempt5_raic_final_analyze_q1_v1.py": {
+      "locked_sha256": "caa5484fd360cf02084695025d07c5b88743c51b4ff234d97a3bde99674738ea",
+      "new_sha256": "16657ead6e192b44a70730d10be0097ef6c63625a632d9dfafe91e467579a00e"
+    },
+    "code/156_pack_attempt5_raic_evidence_v1.sh": {
+      "locked_sha256": "bbdf53d20e0a301a28051c153ee47008d26240f1199f97ba3152cec4ac27f6b9",
+      "new_sha256": "020c1e796e0a12af7a6649be20dd84f7e2b397efdb3165f695a856c8a39a333e"
+    },
+    "code/attempt5_raic_common_v1.py": {
+      "locked_sha256": "80666046c250d77402c92519d2a7f9187793a1a96d40abfdbeb1a063aa2d9792",
+      "new_sha256": "e8e03ce7bdc0ece2662b191f1a46edb34edabeb667002f96b0bc9f204e6a6bf5"
+    }
+  },
+  "created_local": "2026-08-31T18:36:57+06:00",
+  "execution_clarifications": {
+    "individual_reference_is_diagnostic_not_bit_identity": true,
+    "individual_reference_max_abs_guardrail": 0.005,
+    "known_futurewarning_suppression_scope": "exact TabPFN auto_scale_n_estimators FutureWarning only",
+    "production_repeat_max_abs_guardrail": 0.0025,
+    "scientific_batch_size": 64,
+    "unexpected_warnings_still_visible": true
+  },
+  "parent_protocol_lock_payload_sha256": "3814dcee7cbb1d4931ba71b110e27cf234963d97832130924caefb868d4c97ef",
+  "pre_amendment_canary": {
+    "archived_relative_path": "audits/attempt5_raic_balanced_retrieval_v1/ATTEMPT5_RAIC_RUNTIME_CANARY_v1.0_FAILED_PRE_HOTFIX.json",
+    "artifact_present": true,
+    "max_abs_difference_batched_vs_individual": 0.0019841045141220093,
+    "scientific_performance_evaluated": false,
+    "sha256": "72f11b8a54c1137600d79afbceedaf85c9077ca19e6b8fbbfaa115f9554619d5",
+    "status": "FAIL"
+  },
+  "predictive_performance_seen_before_amendment": false,
+  "protected_benchmark_accessed": false,
+  "reason": "Runtime-canary technical correction before any RAIC predictive fold: suppress only the known TabPFN 8.4 auto_scale_n_estimators FutureWarning; freeze production batched context execution at batch_size=64; replace an unrealistically strict 5e-6 cross-route bit-identity gate under CUDA autocast with a fixed-route repeatability gate and a bounded individual fit+predict reference diagnostic.",
+  "scientific_change": false,
+  "scientific_settings_unchanged": {
+    "D1_policy": true,
+    "ESM2_and_MI700_rank_fusion": true,
+    "R2_meta_model": true,
+    "TabPFN_V2_6_checkpoint_and_n_estimators": true,
+    "dataset": true,
+    "outer_and_inner_splits": true,
+    "promotion_rule": true,
+    "random_balanced_control": true,
+    "retrieval_k_16_plus_16": true,
+    "seed101_gate": true
+  },
+  "stage": "attempt5_raic_balanced_retrieval_v1",
+  "status": "RAIC_TECHNICAL_AMENDMENT_LOCKED",
+  "technical_version": "1.0.1"
+}

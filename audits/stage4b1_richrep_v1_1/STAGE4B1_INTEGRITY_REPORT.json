@@ -1,0 +1,162 @@
+{
+  "artifacts": {
+    "checkpoint_root": "cache/stage4b1_richrep_v1_1/checkpoints",
+    "family_dimensions": "audits/stage4b1_richrep_v1_1/FAMILY_DIMENSIONS.csv",
+    "feature_matrix": "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy",
+    "feature_names": "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json",
+    "manifest": "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv",
+    "raw_nan_counts_by_family": "audits/stage4b1_richrep_v1_1/RAW_NAN_COUNTS_BY_FAMILY.csv",
+    "raw_nan_locations": "audits/stage4b1_richrep_v1_1/RAW_NAN_LOCATIONS.csv"
+  },
+  "completed_local": "2026-08-22T19:19:21+0600",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative_rows": 6780,
+    "positive_rows": 341,
+    "role": "development only",
+    "total_rows": 7121,
+    "track": "B-PRIMARY",
+    "unique_canonical_sequences": 7121
+  },
+  "elapsed_hms": "00:00:21",
+  "elapsed_seconds": 20.509,
+  "environment": {
+    "iFeatureOmegaCLI": "1.0.2",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "linux",
+    "python": "3.10.19",
+    "rdkit": "2022.03.5",
+    "scipy": "1.15.2"
+  },
+  "features": {
+    "all_values_finite": false,
+    "dtype": "float64",
+    "duplicate_name_columns_removed_per_chunk_unique_values": [
+      0
+    ],
+    "duplicate_rule": "released B3BPFN: duplicated column names removed, keep first",
+    "families": [
+      "AAC",
+      "DPC type 1",
+      "CTDC",
+      "CTDT",
+      "CTDD",
+      "PAAC",
+      "QSOrder",
+      "APAAC",
+      "GAAC",
+      "Moran",
+      "Geary"
+    ],
+    "family_dimensions": {
+      "AAC": 20,
+      "APAAC": 26,
+      "CTDC": 39,
+      "CTDD": 195,
+      "CTDT": 39,
+      "DPC type 1": 400,
+      "GAAC": 5,
+      "Geary": 24,
+      "Moran": 24,
+      "PAAC": 23,
+      "QSOrder": 46
+    },
+    "feature_names_sha256": "a9e797db9bf7770fc8b936633b9c605c177be5c020e34d399debba6697ba0843",
+    "features_with_any_raw_nan": 30,
+    "final_dimension": 841,
+    "global_max_ignoring_nan": 100.0,
+    "global_mean_ignoring_nan": 10.67697088743231,
+    "global_min_ignoring_nan": -1.2470059880239523,
+    "global_std_ignoring_nan": 24.559526945547393,
+    "raw_dimension": 841,
+    "raw_inf_values": 0,
+    "raw_nan_counts_by_family": {
+      "AAC": 0,
+      "APAAC": 0,
+      "CTDC": 0,
+      "CTDD": 0,
+      "CTDT": 0,
+      "DPC type 1": 0,
+      "GAAC": 0,
+      "Geary": 36,
+      "Moran": 36,
+      "PAAC": 0,
+      "QSOrder": 0
+    },
+    "raw_nan_policy": "preserved and audited; no imputation in Stage 4B1",
+    "raw_nan_values": 72,
+    "rows_with_any_raw_nan": 7,
+    "value_based_duplicate_removal_applied": false
+  },
+  "input_hashes": {
+    "recipe_lock_sha256": "654a6f886a0f9e2f7923fcf8fe723340617abc4ba6bd1a428e28d979c049deb9",
+    "released_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+    "smoke_report_sha256": "00655bb2c0f2b5b7c1898bbab4ac59df305b13ab14eade98de8393b914c83f8e",
+    "train_neg_pool_fasta_sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d",
+    "train_pos_fasta_sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+  },
+  "isolation": {
+    "model_training_applied": false,
+    "mutual_information_selection_applied": false,
+    "protected_test_loaded_by_this_script": false,
+    "resampling_applied": false,
+    "scaling_applied": false,
+    "variance_filter_applied": false
+  },
+  "run_signature": {
+    "builder_script_sha256": "cec721b16834854326e9336fa8fa68625e94d97762330f06e036e1d3643cd9e3",
+    "chunk_size": 128,
+    "dataset_signature": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "expected_dim": 841,
+    "expected_rows": 7121,
+    "families": [
+      "AAC",
+      "DPC type 1",
+      "CTDC",
+      "CTDT",
+      "CTDD",
+      "PAAC",
+      "QSOrder",
+      "APAAC",
+      "GAAC",
+      "Moran",
+      "Geary"
+    ],
+    "family_dims": {
+      "AAC": 20,
+      "APAAC": 26,
+      "CTDC": 39,
+      "CTDD": 195,
+      "CTDT": 39,
+      "DPC type 1": 400,
+      "GAAC": 5,
+      "Geary": 24,
+      "Moran": 24,
+      "PAAC": 23,
+      "QSOrder": 46
+    },
+    "input_hashes": {
+      "recipe_lock_sha256": "654a6f886a0f9e2f7923fcf8fe723340617abc4ba6bd1a428e28d979c049deb9",
+      "released_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+      "smoke_report_sha256": "00655bb2c0f2b5b7c1898bbab4ac59df305b13ab14eade98de8393b914c83f8e",
+      "train_neg_pool_fasta_sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d",
+      "train_pos_fasta_sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+    },
+    "raw_nan_policy": "preserve NaN; reject +/-Inf; downstream transform must be explicit",
+    "released_duplicate_rule": "drop duplicated column names, keep first",
+    "signature_sha256": "d3563814e0c9f6618af44f5edc58840973bb5688d94087885e8507dc56f168d5",
+    "stage": "4B1",
+    "value_dedup_applied": false,
+    "version": "1.1"
+  },
+  "source_evidence": {
+    "paper_faithful_historical_software_note": "PAPER/REPOSITORY-SUPPORTED; iFeatureOmegaCLI historical package version remains unpinned",
+    "recipe_lock": "locks/stage4b0_richrep_v1/RICHREP_RECIPE_v1.0.json",
+    "released_train_script": "external_repos/B3BPFN/train_peptide_final.py",
+    "smoke_report": "audits/stage4b0_richrep_smoke_v1/RICHREP_SMOKE_REPORT.json"
+  },
+  "stage": "4B1",
+  "status": "PASS",
+  "version": "1.1"
+}

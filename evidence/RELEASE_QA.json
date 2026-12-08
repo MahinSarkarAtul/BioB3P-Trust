@@ -1,0 +1,14 @@
+{
+  "historical_original_files_included": 3224,
+  "historical_original_files_withheld": 402,
+  "historical_python_scripts": 272,
+  "historical_shell_scripts": 71,
+  "available_known_replay_inputs_matching": 66,
+  "known_replay_inputs_not_bundled": 115,
+  "gate04_gate05_saved_result_verification": "PASS; independently reproduced 25 thresholds, grouped fold/pooled metrics and protected point metrics",
+  "independent_bootstrap_replay": "PASS; 10000 valid draws, historical intervals retained; endpoint differences up to 0.00255",
+  "credential_pattern_scan": "No matches for tested common token patterns; author privacy/licensing review still required",
+  "full_training_reproduction": "Not executed; exact local inputs and binary artifacts required",
+  "model_weights_included": false,
+  "public_repository_created": false
+}

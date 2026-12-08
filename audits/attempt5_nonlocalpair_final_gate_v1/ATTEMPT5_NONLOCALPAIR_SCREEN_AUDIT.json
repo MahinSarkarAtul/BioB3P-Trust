@@ -1,0 +1,68 @@
+{
+  "candidates": [
+    "G1_CKSAAP123",
+    "G2_CKSAAP123_ASDC"
+  ],
+  "decision": "DO_NOT_PROMOTE_NONLOCALPAIR",
+  "eligible_candidates": [],
+  "fold_evaluations_per_candidate": 15,
+  "gates": {
+    "G1_CKSAAP123": {
+      "G0_MATCHED_T4": {
+        "candidate": "G1_CKSAAP123",
+        "fold_wins": 7,
+        "mean_auroc_delta": -5.926529476313706e-05,
+        "mean_sensitivity_delta": 0.004958795112247801,
+        "mean_target_auprc_delta": 0.00019190096450632705,
+        "mean_target_mcc_delta": 0.0032279097310640085,
+        "pass": false,
+        "reference": "G0_MATCHED_T4",
+        "seed_wins": 1
+      },
+      "HIST_T4_D1": {
+        "candidate": "G1_CKSAAP123",
+        "fold_wins": 9,
+        "mean_auroc_delta": -0.0007103714684967584,
+        "mean_sensitivity_delta": 0.02350099460073886,
+        "mean_target_auprc_delta": -0.0006032600800669992,
+        "mean_target_mcc_delta": -0.002945447468291788,
+        "pass": false,
+        "reference": "HIST_T4_D1",
+        "seed_wins": 1
+      }
+    },
+    "G2_CKSAAP123_ASDC": {
+      "G0_MATCHED_T4": {
+        "candidate": "G2_CKSAAP123_ASDC",
+        "fold_wins": 7,
+        "mean_auroc_delta": -0.0006054469583994877,
+        "mean_sensitivity_delta": -0.009732878658709872,
+        "mean_target_auprc_delta": 8.203392167625742e-05,
+        "mean_target_mcc_delta": 0.0010194734053885343,
+        "pass": false,
+        "reference": "G0_MATCHED_T4",
+        "seed_wins": 1
+      },
+      "HIST_T4_D1": {
+        "candidate": "G2_CKSAAP123_ASDC",
+        "fold_wins": 8,
+        "mean_auroc_delta": -0.0012565531321331092,
+        "mean_sensitivity_delta": 0.008809320829781187,
+        "mean_target_auprc_delta": -0.0007131271228970689,
+        "mean_target_mcc_delta": -0.005153883793967262,
+        "pass": false,
+        "reference": "HIST_T4_D1",
+        "seed_wins": 1
+      }
+    }
+  },
+  "lock_payload_sha256": "c3212cadf93d93ec1c953c8e2d4dba2bd2988a3946b24e70e2fcfaca8d5774d3",
+  "manual_override": false,
+  "phase": "screen",
+  "protected_benchmark_accessed": false,
+  "seed_evaluations": 3,
+  "selected_confirmation_candidate": null,
+  "stage": "attempt5_nonlocalpair_final_gate_v1",
+  "status": "PASS",
+  "version": "1.0.0"
+}

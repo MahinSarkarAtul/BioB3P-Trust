@@ -1,0 +1,16 @@
+{
+  "raw": {
+    "brier": 0.2021220995311273,
+    "log_loss": 0.6798827631968649,
+    "ece_10bin": 0.24738675567442817
+  },
+  "fixed_prior_shift": {
+    "brier": 0.08535288341014399,
+    "log_loss": 0.28032738320409567,
+    "ece_10bin": 0.05106083856686687
+  },
+  "source_prior": 0.047886532790338436,
+  "target_prior": 0.5,
+  "clip": 1e-07,
+  "no_calibration_fit": true
+}

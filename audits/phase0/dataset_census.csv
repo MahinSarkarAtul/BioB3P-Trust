@@ -1,0 +1,17 @@
+file,records,unique_exact_sequences,duplicate_sequence_groups,duplicate_extra_rows,min_length,max_length,mean_length,invalid_standard_aa_records
+external_repos/B3BPFN/data/all_negative.fasta,6865,6865,0,0,5,50,26.170138383102696,0
+external_repos/B3BPFN/data/all_positive.fasta,426,426,0,0,5,50,15.631455399061032,0
+external_repos/B3BPFN/data/final_model_split/fit_train_mixed_order.fasta,2046,2046,0,0,5,50,24.854349951124146,0
+external_repos/B3BPFN/data/final_model_split/fit_train_neg_undersampled.fasta,1705,1705,0,0,5,50,26.627565982404693,0
+external_repos/B3BPFN/data/final_model_split/fit_train_pos.fasta,341,341,0,0,5,50,15.988269794721408,0
+external_repos/B3BPFN/data/final_model_split/test_neg.fasta,85,85,0,0,5,50,25.541176470588237,0
+external_repos/B3BPFN/data/final_model_split/test_pos.fasta,85,85,0,0,5,49,14.2,0
+external_repos/B3BPFN/data/final_model_split/train_neg_pool.fasta,6780,6780,0,0,5,50,26.178023598820058,0
+external_repos/B3BPFN/data/final_model_split/train_pos.fasta,341,341,0,0,5,50,15.988269794721408,0
+external_repos/deepB3P/data/neg_test.fasta,99,99,0,0,5,49,22.848484848484848,0
+external_repos/deepB3P/data/neg_train.fasta,6851,6851,0,0,5,50,26.19106699751861,0
+external_repos/deepB3P/data/pos.fasta,428,426,2,2,5,50,15.658878504672897,0
+external_repos/deepB3P/data/pos_test.fasta,99,98,1,1,5,49,18.252525252525253,0
+external_repos/deepB3P/data/test.fasta,1,1,0,0,5,5,5.0,0
+external_repos/deepB3P/data/train_neg_org.fasta,3362,3362,0,0,5,46,16.896490184414038,0
+external_repos/deepB3P/data/train_pos_org.fasta,329,329,0,0,5,50,14.878419452887538,0

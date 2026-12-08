@@ -1,0 +1,12 @@
+{
+  "context": {
+    "chunk_index": 0,
+    "row_end": 128,
+    "row_start": 0,
+    "stage": "extract"
+  },
+  "exception": "Moran: non-finite values detected (NaN=6, Inf=0); Stage 4B1 will not silently impute them.",
+  "exception_type": "RuntimeError",
+  "timestamp_local": "2026-08-22T19:15:34+0600",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/mahin/BioB3P_Trust/code/20_stage4b1_build_richrep_cache_v1.py\", line 1098, in main\n    names, fhash, reused = process_chunk(\n  File \"/home/mahin/BioB3P_Trust/code/20_stage4b1_build_richrep_cache_v1.py\", line 725, in process_chunk\n    Xf, names = extract_family_for_chunk(\n  File \"/home/mahin/BioB3P_Trust/code/20_stage4b1_build_richrep_cache_v1.py\", line 655, in extract_family_for_chunk\n    raise RuntimeError(\nRuntimeError: Moran: non-finite values detected (NaN=6, Inf=0); Stage 4B1 will not silently impute them.\n"
+}

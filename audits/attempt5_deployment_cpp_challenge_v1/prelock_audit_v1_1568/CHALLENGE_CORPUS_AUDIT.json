@@ -1,0 +1,16 @@
+{
+  "analysis_rows": 1001,
+  "cpp_challenge_only": 998,
+  "created_local": "2026-08-29T17:50:59+06:00",
+  "exact_development_overlap_rows": 283,
+  "excluded_rows": 567,
+  "forbidden_benchmark_lineage_rows": 0,
+  "hard_negative_confirmed": 3,
+  "model_predictions_accessed": false,
+  "protected_benchmark_accessed": false,
+  "raw_input_path": "/home/mahin/BioB3P_Trust/inputs/attempt5_deployment_cpp_challenge_v1/challenge_raw.csv",
+  "raw_input_sha256": "25e69f83add1f2994e503e1d135a8f919bf95c78de0dc8b73d552d076f73a856",
+  "rows_raw": 1568,
+  "stage": "attempt5_deployment_cpp_challenge_v1",
+  "status": "PASS"
+}

@@ -1,0 +1,22 @@
+{
+  "branches": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "duplicate_branch_seed_row": 0,
+  "oof_records": 85452,
+  "oof_records_expected_full": 85452,
+  "outer_records": 60,
+  "outer_records_expected_full": 60,
+  "protected_test_loaded": false,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "stage": "4C",
+  "status": "PASS",
+  "winner_if_full": "M0"
+}

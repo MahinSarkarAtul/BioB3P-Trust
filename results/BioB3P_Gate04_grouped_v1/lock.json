@@ -1,0 +1,54 @@
+{
+  "K": 700,
+  "branches": [
+    "fusion_tabpfn",
+    "esm_tabpfn",
+    "rich_tabpfn",
+    "fusion_logistic",
+    "length_logistic"
+  ],
+  "checkpoint": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "8.4.0"
+    }
+  },
+  "inputs": {
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/136_attempt5_predict_protected_85x85_once_v1.py": "0d98787100117bfd41529a62b02be376b18eba050b4ee2dc9ab0434d54189dd5",
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_deployment_challenge_common_v1.py": "9ef1f7e2c87b006d98265977292d0651c311790e96b57a24cf719200799af363",
+    "code/attempt5_final_protected_common_v1.py": "58191cc22afb1b40479e87b98a10b2acbbe4b9eba1763b8c2caf281b51000757"
+  },
+  "logistic": "L2 C=1 lbfgs max_iter=3000; no class weights; scaled length only for length branch",
+  "model": "archived 8.4.0 constructor; 8 estimators; not historical 7.1.1 replication",
+  "pilot_lock_sha256": "aa8784961a8c545c07afbbad3016e059565bc4427b1bca92e719e4685291b2bd",
+  "pilot_prediction_sha256": "24e4abb1627ecb4f0952a35aac61f80a4bd6d3ebabf42dc78cea30eb2d6879e5",
+  "pilot_report_sha256": "63b07a13dd8ddca183d6816f05afa45026b827518fcd0a144fd7f991affbcf82",
+  "pilot_script_sha256": "a9f3d04b4c6d8b2323355b640f8c1bb8fbb1640bcd6ac0092a2317c6355b1c40",
+  "protected_data_read": false,
+  "query": "intact validation matrix; ascending manifest row order; no chunks",
+  "script_sha256": "d7c3f1a8166c8c5cb1c6efc83a6be99168232f728d7196f14a3b6cadfc466ddb",
+  "seed": 101,
+  "seed_rule": "outer: stable_seed(101,f,5201/9101); inner: stable_seed(101,f,k,5201/9101)",
+  "splits": {
+    "groups.csv": "eb643161152a87b8c7a5026bee59fbc8ecf4c6c98695f3eae883eafa3f276530",
+    "inner_folds.csv": "b2bab816b31019d32bababfbb35cb1c419d219b8b92f97d83a1a7bc1edf526c4",
+    "outer_folds.csv": "91be8f1b81bf2339a50ca43567230b9dab1e78baf9c75f6699a98d8d1fd23c6a",
+    "report.json": "dd9abd0d8ef43365c67d690049d1ba82cdce8695a9d9305686522a4c7451be5a"
+  },
+  "status": "LOCKED_FIXED_GROUPED_EVALUATION",
+  "threshold": "original target_threshold; pi=0.50; pooled inner OOF only",
+  "training": "all training rows; ascending manifest row order"
+}

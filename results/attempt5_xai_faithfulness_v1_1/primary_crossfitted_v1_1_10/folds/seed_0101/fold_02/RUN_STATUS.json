@@ -1,0 +1,15 @@
+{
+  "completed_subblocks": 0,
+  "current_block": "historical reconstruction",
+  "elapsed_minutes_this_process": 26.95551737944285,
+  "evidence_tier": "CORE_25_FOLD",
+  "execution_model": null,
+  "new_subblocks_this_process": 0,
+  "outer_fold": 2,
+  "reused_subblocks_this_process": 0,
+  "safe_stop_requested": false,
+  "seed": 101,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "total_subblocks": 14,
+  "version": "1.1.10"
+}

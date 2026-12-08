@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "GAAC",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__GAAC.csv",
+  "data_sha256": "441a843d52ca1cd535e544bbc3e2a687173c153d23251a66386a17eb8938280b",
+  "elapsed_seconds": 38.06089901924133,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "131ee7624223bca5a9002d20e8f895605f14108a2ecc3bcdc9fab59f2d28e510",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "c8a207ba6044f9b1cfea1d2fd66ef6e507be364603702929311b9ab54e665014",
+  "version": "1.1.9"
+}

@@ -1,0 +1,17 @@
+{
+  "config_commit_hash": "08e4846e537177426273712802403f7ba8261b6c",
+  "config_name_or_path": "facebook/esm2_t33_650M_UR50D",
+  "fine_tuned": false,
+  "hidden_size": 1280,
+  "max_length": 512,
+  "model_name": "facebook/esm2_t33_650M_UR50D",
+  "model_type": "esm",
+  "num_hidden_layers": 33,
+  "padding": true,
+  "pooling": "masked sum over last_hidden_state using tokenizer attention_mask",
+  "precision_policy": "FP32 model inference; no autocast",
+  "provenance_key": "d525f72a71e1136a084edbcfdeb44e585bcadcd55e896c8e4fe38b0f7b62ac0d",
+  "tokenizer_commit_hash": null,
+  "tokenizer_name_or_path": "facebook/esm2_t33_650M_UR50D",
+  "truncation": true
+}

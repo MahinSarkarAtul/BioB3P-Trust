@@ -1,0 +1,65 @@
+{
+  "calibration_changed": false,
+  "classification": "ORIGINAL_RUNNER_SAME_FOLD2_OFFSET_TODAY",
+  "constructor_equal": true,
+  "fold": 2,
+  "input_equivalence": {
+    "original_train_sha256": "3d3c1dd2e3fc6768a6b9ddfd60298d13d003421d0def6c8e358af2ea73800556",
+    "original_val_sha256": "0f03bae779718a23811977a7419476607ad122d617f9344fb100c4676ab6f440",
+    "selected_indices_exact": true,
+    "train_array_exact": true,
+    "val_array_exact": true,
+    "xai_train_sha256": "3d3c1dd2e3fc6768a6b9ddfd60298d13d003421d0def6c8e358af2ea73800556",
+    "xai_val_sha256": "0f03bae779718a23811977a7419476607ad122d617f9344fb100c4676ab6f440"
+  },
+  "mi_seed": 190994475,
+  "model_seed": 678065297,
+  "next_rule": "The exact original runner and XAI reconstruction agree today, but both exceed the frozen 0.005 probability ceiling. Do not resume primary XAI and do not raise the ceiling ad hoc. Next step is an all-25-fold technical fidelity census using runtime metadata only.",
+  "original_runner_vs_authoritative": {
+    "d1_hard_mismatch_count": 0,
+    "max_abs_delta": 0.0081978440284729,
+    "mean_abs_delta": 0.00017264220036818117,
+    "parent_ceiling_pass": false,
+    "peak_cuda_mb": 5201.21240234375
+  },
+  "original_vs_xai_today": {
+    "d1_hard_mismatch_count": 0,
+    "max_abs_delta": 0.0,
+    "mean_abs_delta": 0.0
+  },
+  "parent_probability_ceiling": 0.005,
+  "payload_sha256": "507ad6b5c6b3ba8ce577b1a91ee5b1ed5590fbe5778c3c72dbee1be40a837c79",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "runner32_sha256": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+  "runtime": {
+    "historical_environment": {
+      "cuda_available": true,
+      "cuda_runtime": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "python": "3.10.19",
+      "scikit_learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn_distribution": "7.1.1",
+      "tabpfn_import_path": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1/tabpfn/__init__.py",
+      "torch": "2.7.0+cu128"
+    },
+    "python": "3.10.19",
+    "pythonpath": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1:/home/mahin/BioB3P_Trust/code"
+  },
+  "scientific_xai_outputs_written": false,
+  "scientific_xai_values_read": false,
+  "seed": 101,
+  "status": "DIAGNOSTIC_COMPLETE",
+  "threshold_changed": false,
+  "threshold_hex": "0x1.11c4480000000p-4",
+  "version": "218.1",
+  "xai_reconstruction_vs_authoritative": {
+    "d1_hard_mismatch_count": 0,
+    "max_abs_delta": 0.0081978440284729,
+    "mean_abs_delta": 0.00017264220036818117,
+    "parent_ceiling_pass": false
+  }
+}

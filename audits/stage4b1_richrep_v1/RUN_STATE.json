@@ -1,0 +1,11 @@
+{
+  "elapsed_hms": "00:00:01",
+  "elapsed_seconds": 0.758,
+  "exception": "Moran: non-finite values detected (NaN=6, Inf=0); Stage 4B1 will not silently impute them.",
+  "exception_type": "RuntimeError",
+  "failure_log": "/home/mahin/BioB3P_Trust/audits/stage4b1_richrep_v1/failures/failure_20260822_191534_26417.json",
+  "stage": "4B1",
+  "status": "FAIL",
+  "timestamp_local": "2026-08-22T19:15:34+0600",
+  "version": "1.0"
+}

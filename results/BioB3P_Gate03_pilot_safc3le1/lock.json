@@ -1,0 +1,46 @@
+{
+  "status": "PILOT_LOCKED_BEFORE_FIT",
+  "seed": 101,
+  "outer_fold": 3,
+  "train_n": 5914,
+  "query_n": 1207,
+  "representation": "Fusion2121",
+  "K": 700,
+  "MI_seed": 692065682,
+  "model_seed": 1591619314,
+  "query_policy": "intact outer validation matrix, original manifest row order; no query chunking",
+  "model_constructor": "archived 8.4.0 biofusion builder, not 7.1.1 reproduction",
+  "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "environment": {
+    "python": "3.10.19",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scipy": "1.15.2",
+      "scikit-learn": "1.7.2",
+      "tabpfn": "8.4.0"
+    },
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti"
+  },
+  "input_hashes": {
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_deployment_challenge_common_v1.py": "9ef1f7e2c87b006d98265977292d0651c311790e96b57a24cf719200799af363",
+    "code/attempt5_final_protected_common_v1.py": "58191cc22afb1b40479e87b98a10b2acbbe4b9eba1763b8c2caf281b51000757",
+    "code/136_attempt5_predict_protected_85x85_once_v1.py": "0d98787100117bfd41529a62b02be376b18eba050b4ee2dc9ab0434d54189dd5"
+  },
+  "split_hashes": {
+    "groups.csv": "eb643161152a87b8c7a5026bee59fbc8ecf4c6c98695f3eae883eafa3f276530",
+    "outer_folds.csv": "91be8f1b81bf2339a50ca43567230b9dab1e78baf9c75f6699a98d8d1fd23c6a",
+    "inner_folds.csv": "b2bab816b31019d32bababfbb35cb1c419d219b8b92f97d83a1a7bc1edf526c4",
+    "report.json": "dd9abd0d8ef43365c67d690049d1ba82cdce8695a9d9305686522a4c7451be5a"
+  },
+  "script_sha256": "a9f3d04b4c6d8b2323355b640f8c1bb8fbb1640bcd6ac0092a2317c6355b1c40",
+  "created": "2026-12-08T18:38:02.224327+06:00",
+  "protected_data_read": false
+}

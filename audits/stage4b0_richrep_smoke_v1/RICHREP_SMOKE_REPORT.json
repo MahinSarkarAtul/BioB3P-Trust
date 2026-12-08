@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "timestamp_local": "2026-08-22T18:57:55+0600",
+  "environment": {
+    "iFeatureOmegaCLI": "1.0.2",
+    "numpy": null,
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2"
+  },
+  "families": [
+    {
+      "family": "AAC",
+      "columns": 20,
+      "nan_values": 0,
+      "elapsed_seconds": 0.007
+    },
+    {
+      "family": "DPC type 1",
+      "columns": 400,
+      "nan_values": 0,
+      "elapsed_seconds": 0.024
+    },
+    {
+      "family": "CTDC",
+      "columns": 39,
+      "nan_values": 0,
+      "elapsed_seconds": 0.002
+    },
+    {
+      "family": "CTDT",
+      "columns": 39,
+      "nan_values": 0,
+      "elapsed_seconds": 0.002
+    },
+    {
+      "family": "CTDD",
+      "columns": 195,
+      "nan_values": 0,
+      "elapsed_seconds": 0.01
+    },
+    {
+      "family": "PAAC",
+      "columns": 23,
+      "nan_values": 0,
+      "elapsed_seconds": 0.002
+    },
+    {
+      "family": "QSOrder",
+      "columns": 46,
+      "nan_values": 0,
+      "elapsed_seconds": 0.003
+    },
+    {
+      "family": "APAAC",
+      "columns": 26,
+      "nan_values": 0,
+      "elapsed_seconds": 0.002
+    },
+    {
+      "family": "GAAC",
+      "columns": 5,
+      "nan_values": 0,
+      "elapsed_seconds": 0.001
+    },
+    {
+      "family": "Moran",
+      "columns": 24,
+      "nan_values": 0,
+      "elapsed_seconds": 0.004
+    },
+    {
+      "family": "Geary",
+      "columns": 24,
+      "nan_values": 0,
+      "elapsed_seconds": 0.004
+    }
+  ],
+  "raw_dimension": 841,
+  "duplicate_name_columns": 0,
+  "dimension_after_name_dedup": 841,
+  "exact_duplicate_value_columns_on_smoke_sample": 405,
+  "dimension_after_value_dedup_on_smoke_sample": 436,
+  "paper_expected_final_ifeature_dimension": 841,
+  "protected_test_accessed": false,
+  "note": "Duplicate-value detection on 8 smoke samples is diagnostic only; final cache must reproduce the released B3BPFN duplicate-removal implementation exactly."
+}

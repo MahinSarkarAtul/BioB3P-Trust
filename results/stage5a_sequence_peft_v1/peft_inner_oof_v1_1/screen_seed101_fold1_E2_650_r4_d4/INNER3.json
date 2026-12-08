@@ -1,0 +1,11 @@
+{
+  "best_cal_auprc": 0.4423666457920918,
+  "best_epoch": 8,
+  "execution_lock_sha256": "ba8ef88dce2138c1e20a8e93c74a974272d4d50fe64a17532b0cae77b499cd60",
+  "inner_fold": 3,
+  "inner_signature": "f9b576b44579f77ff738e5809288ea5b4c79b7d5b3a7e09b607f2b588d6c9235",
+  "n_cal": 570,
+  "n_fit": 3228,
+  "n_val": 1898,
+  "protected_test_loaded": false
+}

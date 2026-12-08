@@ -1,0 +1,23 @@
+{
+  "block": "faithfulness",
+  "block_key": "MoDSF",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/faithfulness__MoDSF.csv",
+  "data_sha256": "1ca81218adcfa9d165d76fe5e923f41e36b63b4e4c475682bb33474cc71f5d8d",
+  "elapsed_seconds": 0.0,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "1260afeb638a67393211e1769b0415bf1df04813341dc527b1ee1f3b98d6eff7",
+  "migrated_from_v1_1_9": true,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 1872,
+  "source_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/faithfulness__MoDSF.json",
+  "source_audit_sha256": "af106d26b936361c8612bde9391541b81d276d5b53190f479e8178e572860145",
+  "source_data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/faithfulness__MoDSF.csv",
+  "source_data_sha256": "b663208f3164cd77289b83805ed9112e9e591868032d34af18423eff90c1a35f",
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "strategy": "MoDSF",
+  "subblock_audit_payload_sha256": "77dfbcc58f5af3640709e2d02d3b277def86a3119651afe2b8c540afd9cd49c9",
+  "version": "1.1.10"
+}

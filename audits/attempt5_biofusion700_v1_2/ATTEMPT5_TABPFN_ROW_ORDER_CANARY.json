@@ -1,0 +1,13 @@
+{
+  "created_local": "2026-08-26T21:35:09+06:00",
+  "main_experiment_policy_changed_by_canary": false,
+  "main_experiment_row_policy": "deterministically mixed for both branches regardless of canary",
+  "protected_benchmark_accessed": false,
+  "reproducibility_gate_pass": true,
+  "row_order_effect_observed": true,
+  "runtime_seconds": 379.71885108947754,
+  "same_order_repeat_auroc_abs_delta": 0.0,
+  "same_order_repeat_max_abs_delta": 0.0,
+  "same_order_repeat_mean_abs_delta": 0.0,
+  "status": "PASS"
+}

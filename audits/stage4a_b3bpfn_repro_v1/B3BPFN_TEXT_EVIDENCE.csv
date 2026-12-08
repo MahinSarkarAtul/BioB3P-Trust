@@ -1,0 +1,152 @@
+relative_path,line,term,text
+predict_peptide.py,3,TabPFN,Uses the trained ESM2 650M + TabPFN model to predict BBB permeability for new peptides.
+predict_peptide.py,3,tabpfn,Uses the trained ESM2 650M + TabPFN model to predict BBB permeability for new peptides.
+predict_peptide.py,17,iFeatureOmega,import iFeatureOmegaCLI
+predict_peptide.py,17,iFeatureOmegaCLI,import iFeatureOmegaCLI
+predict_peptide.py,57,esm2_t33_650M_UR50D,"        model_name = ""facebook/esm2_t33_650M_UR50D"""
+predict_peptide.py,108,iFeatureOmega,            protein = iFeatureOmegaCLI.iProtein(tmp_path)
+predict_peptide.py,108,iFeatureOmegaCLI,            protein = iFeatureOmegaCLI.iProtein(tmp_path)
+predict_peptide.py,185,TabPFN,"        clf = joblib.load(model_path / ""tabpfn_classifier.pkl"")"
+predict_peptide.py,185,tabpfn,"        clf = joblib.load(model_path / ""tabpfn_classifier.pkl"")"
+predict_peptide.py,204,SelectKBest,    # SelectKBest
+predict_peptide.py,209,TabPFN,"    print(f""\nRunning TabPFN Predictions (Threshold: {threshold:.3f})..."")"
+predict_peptide.py,209,tabpfn,"    print(f""\nRunning TabPFN Predictions (Threshold: {threshold:.3f})..."")"
+predict_peptide.py,210,TabPFN,"    # clf.to(device) # TabPFN might already be on right device, or handles it internally"
+predict_peptide.py,210,tabpfn,"    # clf.to(device) # TabPFN might already be on right device, or handles it internally"
+train_peptide_final.py,3,700,"测试数据增强是否能在最佳配置 (k=700, 1:5) 基础上进一步提升"
+train_peptide_final.py,18,SelectKBest,"    SelectKBest,"
+train_peptide_final.py,19,mutual_info_classif,"    mutual_info_classif,"
+train_peptide_final.py,30,TabPFN,from tabpfn import TabPFNClassifier
+train_peptide_final.py,30,tabpfn,from tabpfn import TabPFNClassifier
+train_peptide_final.py,32,iFeatureOmega,import iFeatureOmegaCLI
+train_peptide_final.py,32,iFeatureOmegaCLI,import iFeatureOmegaCLI
+train_peptide_final.py,37,seed,SEED = 42
+train_peptide_final.py,41,seed,def set_seed(seed=SEED):
+train_peptide_final.py,43,seed,    np.random.seed(seed)
+train_peptide_final.py,44,seed,    torch.manual_seed(seed)
+train_peptide_final.py,46,seed,        torch.cuda.manual_seed_all(seed)
+train_peptide_final.py,72,seed,"    def __init__(self, seed=SEED):"
+train_peptide_final.py,73,seed,        self.seed = seed
+train_peptide_final.py,99,seed,        np.random.seed(self.seed)  # 固定随机种子
+train_peptide_final.py,134,esm2_t33_650M_UR50D,"        model_name = ""facebook/esm2_t33_650M_UR50D"""
+train_peptide_final.py,184,iFeatureOmega,            protein = iFeatureOmegaCLI.iProtein(tmp_path)
+train_peptide_final.py,184,iFeatureOmegaCLI,            protein = iFeatureOmegaCLI.iProtein(tmp_path)
+train_peptide_final.py,225,random_state,"    pos_sequences, neg_sequences, test_ratio=0.2, random_state=SEED"
+train_peptide_final.py,225,seed,"    pos_sequences, neg_sequences, test_ratio=0.2, random_state=SEED"
+train_peptide_final.py,227,random_state,    np.random.seed(random_state)
+train_peptide_final.py,227,seed,    np.random.seed(random_state)
+train_peptide_final.py,242,random_state,"def undersample_majority(X, y, ratio=1.0, random_state=SEED):"
+train_peptide_final.py,242,seed,"def undersample_majority(X, y, ratio=1.0, random_state=SEED):"
+train_peptide_final.py,242,undersampl,"def undersample_majority(X, y, ratio=1.0, random_state=SEED):"
+train_peptide_final.py,243,random_state,    np.random.seed(random_state)
+train_peptide_final.py,243,seed,    np.random.seed(random_state)
+train_peptide_final.py,299,TabPFN,"    print(""BBB Peptide Prediction - FINAL MODEL TRAINING (ESM2 650M + TabPFN)"")"
+train_peptide_final.py,299,tabpfn,"    print(""BBB Peptide Prediction - FINAL MODEL TRAINING (ESM2 650M + TabPFN)"")"
+train_peptide_final.py,300,700,"    print(""配置: 最佳提取器 + Top 700 特征 + 1:5 欠采样分配"")"
+train_peptide_final.py,303,seed,    set_seed(SEED)
+train_peptide_final.py,348,random_state,"        pos_seqs, neg_seqs, test_ratio=0.2, random_state=SEED"
+train_peptide_final.py,348,seed,"        pos_seqs, neg_seqs, test_ratio=0.2, random_state=SEED"
+train_peptide_final.py,364,700,"    print(""特征选择与模型训练 - k=700, 1:5"")"
+train_peptide_final.py,368,SelectKBest,"    kbest1 = SelectKBest(mutual_info_classif, k=700)"
+train_peptide_final.py,368,mutual_info_classif,"    kbest1 = SelectKBest(mutual_info_classif, k=700)"
+train_peptide_final.py,368,700,"    kbest1 = SelectKBest(mutual_info_classif, k=700)"
+train_peptide_final.py,373,undersampl,"    X_tr_res1, y_tr_res1 = undersample_majority(X_train_sel1, y_train_orig, ratio=0.2)"
+train_peptide_final.py,377,TabPFN,    clf1 = TabPFNClassifier(device=device)
+train_peptide_final.py,377,tabpfn,    clf1 = TabPFNClassifier(device=device)
+train_peptide_final.py,399,TabPFN,    # TabPFN is a scikit-learn compatible estimator
+train_peptide_final.py,399,tabpfn,    # TabPFN is a scikit-learn compatible estimator
+train_peptide_final.py,400,TabPFN,"    joblib.dump(clf1, model_dir / ""tabpfn_classifier.pkl"")"
+train_peptide_final.py,400,tabpfn,"    joblib.dump(clf1, model_dir / ""tabpfn_classifier.pkl"")"
+README.md,3,TabPFN,"B3BPFN is a reproducible repository for blood-brain barrier-penetrating peptide (BBBP) prediction. The current pipeline combines ESM2 sequence embeddings, iFeatureOmega physicochemical descriptors, mutual-information-based feature selection, and a TabPFN classifier."
+README.md,3,tabpfn,"B3BPFN is a reproducible repository for blood-brain barrier-penetrating peptide (BBBP) prediction. The current pipeline combines ESM2 sequence embeddings, iFeatureOmega physicochemical descriptors, mutual-information-based feature selection, and a TabPFN classifier."
+README.md,3,iFeatureOmega,"B3BPFN is a reproducible repository for blood-brain barrier-penetrating peptide (BBBP) prediction. The current pipeline combines ESM2 sequence embeddings, iFeatureOmega physicochemical descriptors, mutual-information-based feature selection, and a TabPFN classifier."
+README.md,17,esm2_t33_650M_UR50D,1. Encode peptide sequences with `facebook/esm2_t33_650M_UR50D`.
+README.md,18,iFeatureOmega,2. Extract handcrafted descriptors with `iFeatureOmegaCLI`.
+README.md,18,iFeatureOmegaCLI,2. Extract handcrafted descriptors with `iFeatureOmegaCLI`.
+README.md,19,700,"3. Fuse features, remove constant dimensions, standardize them, and keep the top 700 features with mutual information."
+README.md,20,TabPFN,4. Train a `TabPFNClassifier` on an undersampled training set and apply the saved threshold for final prediction.
+README.md,20,tabpfn,4. Train a `TabPFNClassifier` on an undersampled training set and apply the saved threshold for final prediction.
+README.md,20,undersampl,4. Train a `TabPFNClassifier` on an undersampled training set and apply the saved threshold for final prediction.
+README.md,27,700,- Retained features: `700`
+README.md,47,undersampl,│       ├── fit_train_neg_undersampled.fasta
+README.md,59,TabPFN,│   ├── tabpfn_classifier.pkl
+README.md,59,tabpfn,│   ├── tabpfn_classifier.pkl
+README.md,79,TabPFN,- `tabpfn`
+README.md,79,tabpfn,- `tabpfn`
+README.md,80,iFeatureOmega,- `iFeatureOmegaCLI`
+README.md,80,iFeatureOmegaCLI,- `iFeatureOmegaCLI`
+README.md,86,iFeatureOmega,- `iFeatureOmegaCLI` installation can vary by environment; follow your server setup conventions if you already maintain a shared bioinformatics stack.
+README.md,86,iFeatureOmegaCLI,- `iFeatureOmegaCLI` installation can vary by environment; follow your server setup conventions if you already maintain a shared bioinformatics stack.
+README.md,95,seed,The exact fixed split used for the reported final model is provided under `data/final_model_split/`. This split was generated by the final training script with random seed `42`.
+README.md,99,85,- `data/final_model_split/test_pos.fasta`: `85` positive test sequences
+README.md,100,85,- `data/final_model_split/test_neg.fasta`: `85` negative test sequences
+README.md,104,341,- `data/final_model_split/train_pos.fasta`: `341` positive training-pool sequences
+README.md,105,6780,- `data/final_model_split/train_neg_pool.fasta`: `6780` negative training-pool sequences
+README.md,107,TabPFN,The final TabPFN fitting set used after majority-class undersampling is:
+README.md,107,tabpfn,The final TabPFN fitting set used after majority-class undersampling is:
+README.md,107,undersampl,The final TabPFN fitting set used after majority-class undersampling is:
+README.md,109,341,- `data/final_model_split/fit_train_pos.fasta`: `341` positive sequences
+README.md,110,undersampl,- `data/final_model_split/fit_train_neg_undersampled.fasta`: `1705` undersampled negative sequences
+README.md,110,1705,- `data/final_model_split/fit_train_neg_undersampled.fasta`: `1705` undersampled negative sequences
+README.md,111,TabPFN,- `data/final_model_split/fit_train_mixed_order.fasta`: the shuffled `341:1705` sample order passed to `TabPFNClassifier.fit()`
+README.md,111,tabpfn,- `data/final_model_split/fit_train_mixed_order.fasta`: the shuffled `341:1705` sample order passed to `TabPFNClassifier.fit()`
+README.md,111,341,- `data/final_model_split/fit_train_mixed_order.fasta`: the shuffled `341:1705` sample order passed to `TabPFNClassifier.fit()`
+README.md,111,1705,- `data/final_model_split/fit_train_mixed_order.fasta`: the shuffled `341:1705` sample order passed to `TabPFNClassifier.fit()`
+README.md,118,TabPFN,"The literature-derived external candidate peptides described in the supplement were used only for post hoc screening with the frozen model. They were not included in the training pool, final TabPFN fit set, or independent balanced test set."
+README.md,118,tabpfn,"The literature-derived external candidate peptides described in the supplement were used only for post hoc screening with the frozen model. They were not included in the training pool, final TabPFN fit set, or independent balanced test set."
+README.md,131,iFeatureOmega,- extract ESM2 and iFeatureOmega features
+README.md,132,700,"- perform variance filtering, scaling, and top-700 feature selection"
+README.md,133,seed,- build the deterministic held-out test split with random seed `42`
+README.md,134,undersampl,- undersample the negative class in the training pool to a 1:5 positive-to-negative ratio
+README.md,135,TabPFN,- train the TabPFN classifier
+README.md,135,tabpfn,- train the TabPFN classifier
+README.md,169,seed,- The training script uses a fixed random seed of `42`.
+README.md,170,TabPFN,"- The final reported model uses ESM2 650M embeddings, iFeatureOmega descriptors, top-700 mutual-information feature selection, and TabPFN classification."
+README.md,170,tabpfn,"- The final reported model uses ESM2 650M embeddings, iFeatureOmega descriptors, top-700 mutual-information feature selection, and TabPFN classification."
+README.md,170,iFeatureOmega,"- The final reported model uses ESM2 650M embeddings, iFeatureOmega descriptors, top-700 mutual-information feature selection, and TabPFN classification."
+README.md,170,700,"- The final reported model uses ESM2 650M embeddings, iFeatureOmega descriptors, top-700 mutual-information feature selection, and TabPFN classification."
+README.md,171,341,- The training pool contains `341` positive and `6780` negative peptides before rebalancing.
+README.md,171,6780,- The training pool contains `341` positive and `6780` negative peptides before rebalancing.
+README.md,172,85,- The independent balanced test set contains `85` positive and `85` negative peptides.
+README.md,173,TabPFN,- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides.
+README.md,173,tabpfn,- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides.
+README.md,173,undersampl,- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides.
+README.md,173,341,- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides.
+README.md,173,1705,- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides.
+README.md,174,0.215,- The saved final decision threshold is `0.215`.
+README.md,176,TabPFN,- `tabpfn_classifier.pkl` is tracked with Git LFS because of its size.
+README.md,176,tabpfn,- `tabpfn_classifier.pkl` is tracked with Git LFS because of its size.
+data/final_model_split/split_summary.json,2,TabPFN,"  ""purpose"": ""Exact raw sequence split used for the reported final BBB peptide TabPFN model."","
+data/final_model_split/split_summary.json,2,tabpfn,"  ""purpose"": ""Exact raw sequence split used for the reported final BBB peptide TabPFN model."","
+data/final_model_split/split_summary.json,8,seed,"    ""seed"": 42,"
+data/final_model_split/split_summary.json,10,85,"    ""n_test_positive"": 85,"
+data/final_model_split/split_summary.json,11,85,"    ""n_test_negative"": 85,"
+data/final_model_split/split_summary.json,20,341,"    ""train_pool_positive"": 341,"
+data/final_model_split/split_summary.json,21,6780,"    ""train_pool_negative"": 6780,"
+data/final_model_split/split_summary.json,23,85,"    ""test_positive"": 85,"
+data/final_model_split/split_summary.json,24,85,"    ""test_negative"": 85,"
+data/final_model_split/split_summary.json,27,TabPFN,"  ""final_tabpfn_fit_counts"": {"
+data/final_model_split/split_summary.json,27,tabpfn,"  ""final_tabpfn_fit_counts"": {"
+data/final_model_split/split_summary.json,28,341,"    ""positive"": 341,"
+data/final_model_split/split_summary.json,29,undersampl,"    ""negative_undersampled"": 1705,"
+data/final_model_split/split_summary.json,29,1705,"    ""negative_undersampled"": 1705,"
+data/final_model_split/split_summary.json,31,undersampl,"    ""undersample_ratio_argument"": 0.2,"
+data/final_model_split/split_summary.json,35,TabPFN,"    ""model"": ""ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN"","
+data/final_model_split/split_summary.json,35,tabpfn,"    ""model"": ""ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN"","
+data/final_model_split/split_summary.json,35,SelectKBest,"    ""model"": ""ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN"","
+data/final_model_split/split_summary.json,35,700,"    ""model"": ""ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN"","
+data/final_model_split/split_summary.json,51,undersampl,"    ""fit_train_neg_undersampled_fasta"": ""fit_train_neg_undersampled.fasta"","
+data/final_model_split/README.md,10,seed,"Final evaluation split, reproduced with `SEED = 42` and `test_ratio = 0.2`:"
+data/final_model_split/README.md,12,341,- Training pool: 341 positive and 6780 negative sequences
+data/final_model_split/README.md,12,6780,- Training pool: 341 positive and 6780 negative sequences
+data/final_model_split/README.md,13,85,- Balanced test set: 85 positive and 85 negative sequences
+data/final_model_split/README.md,15,TabPFN,The TabPFN classifier was fit after negative-class undersampling of the training pool:
+data/final_model_split/README.md,15,tabpfn,The TabPFN classifier was fit after negative-class undersampling of the training pool:
+data/final_model_split/README.md,15,undersampl,The TabPFN classifier was fit after negative-class undersampling of the training pool:
+data/final_model_split/README.md,17,341,- Fit set: 341 positive and 1705 negative sequences
+data/final_model_split/README.md,17,1705,- Fit set: 341 positive and 1705 negative sequences
+data/final_model_split/README.md,18,TabPFN,- `fit_train_mixed_order.fasta` preserves the shuffled sample order passed to `TabPFNClassifier.fit()` after undersampling.
+data/final_model_split/README.md,18,tabpfn,- `fit_train_mixed_order.fasta` preserves the shuffled sample order passed to `TabPFNClassifier.fit()` after undersampling.
+data/final_model_split/README.md,18,undersampl,- `fit_train_mixed_order.fasta` preserves the shuffled sample order passed to `TabPFNClassifier.fit()` after undersampling.
+data/final_model_split/README.md,20,TabPFN,"`split_manifest.csv` lists every source sequence, its split, whether it was used in the final TabPFN fit set, and its 1-based fit order when applicable."
+data/final_model_split/README.md,20,tabpfn,"`split_manifest.csv` lists every source sequence, its split, whether it was used in the final TabPFN fit set, and its 1-based fit order when applicable."

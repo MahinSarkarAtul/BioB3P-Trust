@@ -1,0 +1,159 @@
+{
+  "artifact_sha256": {
+    "audits/stage4b3c_tabpfn26_v1/STAGE4B3C_INTEGRITY_REPORT.json": "35ef8e50b77854856765dfbc05a08f877014bd47386343e884cde20fe7599baf",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/31_stage4b3d_lock_t4_5seed_v1.py": "fe4725d82eabaa32132c459333e3c09342802b6cf2a95d000d193644d23e0a6d",
+    "code/32_stage4b3d_t4_5seed_confirm_v1.py": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+    "code/33_pack_stage4b3d_evidence.sh": "2829a5e18d7c297ad9c1ebcb09cef56ff17beb3a072acf897f03ded2a84541e7",
+    "locks/stage4b3c_tabpfn_v1/STAGE4B3C_TABPFN_EXECUTION_LOCK_v1.0.json": "9c496d5047e61563c3ce7f613443549643bb6f08274a17328cf53d9644e70495",
+    "results/stage4b3c_tabpfn26_v1/STAGE4B3C_OOF_PREDICTIONS.csv": "1bb1430d8acfe17ba9c430f95b31682a2c6bb0434294da15f7eff5f821f0a2c0",
+    "results/stage4b3c_tabpfn26_v1/STAGE4B3C_OUTER_METRICS.csv": "95081bd94c98b74efb5b5dfbc5701ac32b15d6d94b68e00c5c648d2f78f9a351",
+    "results/stage4b3c_tabpfn26_v1/STAGE4B3C_POOLED_OOF_METRICS_BY_SEED.csv": "0600f58a325c286abfd565428d6ac452ed406e77a6d6bcf18573713982201671",
+    "results/stage4b3c_tabpfn26_v1/TABLE_STAGE4B3C_NESTED_SUMMARY.csv": "263abd16914afe7c60c21b4e464845010324b7d0fa81bb30fc14010368363406",
+    "results/stage4b3c_tabpfn26_v1/TABLE_STAGE4B3C_OUTER_FEATURE_FREQUENCY.csv": "c1cf3d35c995cd00b4a6ae087da87295e9d476e7ac32cac25bb8be51b0cc7fcb"
+  },
+  "closed": [
+    "protected test",
+    "new K search",
+    "new TabPFN-2.6 hyperparameter search",
+    "re-expansion of T1/T2/T3/T5/T6",
+    "test-driven calibration or thresholding"
+  ],
+  "created_local": "2026-08-23T01:09:42+06:00",
+  "cv": {
+    "combined_final_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "confirmation_seeds": [
+      404,
+      505
+    ],
+    "historical_screening_seeds": [
+      101,
+      202,
+      303
+    ],
+    "inner_folds": 3,
+    "inner_split": "StratifiedKFold(shuffle=True, random_state=seed + outer_fold*10000 + 17)",
+    "outer_folds": 5,
+    "outer_split": "StratifiedKFold(shuffle=True, random_state=seed)",
+    "threshold_grid": "0.05..0.95 inclusive step 0.005; maximize inner-OOF MCC; tie closest to 0.5 then lower threshold"
+  },
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "protected_test_status": "SEALED_AND_FORBIDDEN",
+    "role": "development only",
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "decision": {
+    "no_further_screening_branches": [
+      "T1",
+      "T2",
+      "T3",
+      "T5",
+      "T6"
+    ],
+    "primary_survivor": "T4",
+    "reason": "T4 was the unique aggregate Stage 4B3C winner on MCC, AUPRC, and AUROC across 15 outer evaluations; only T4 is expanded.",
+    "secondary_locked_ablation": "T6"
+  },
+  "execution_lock_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e",
+  "gpu": {
+    "memory_policy": "Do not automatically alter scientific settings after OOM; preserve checkpoints and fail loudly.",
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "total_vram_bytes": 16611409920
+  },
+  "parent_stage": {
+    "execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+    "integrity_status": "PASS",
+    "oof_prediction_records": 128178,
+    "outer_branch_records": 90,
+    "stage": "4B3C",
+    "t4_stage4b3c": {
+      "auprc_mean": 0.6825754229053874,
+      "auroc_mean": 0.9380672168615214,
+      "mcc_mean": 0.629586969940706,
+      "mcc_sd": 0.032385199033123,
+      "outer_fold_evaluations": 15
+    },
+    "winner_rederived": {
+      "auprc": "T4",
+      "auroc": "T4",
+      "mcc": "T4"
+    }
+  },
+  "preprocessing": {
+    "feature_count": 700,
+    "missing": "constant zero; no missingness indicators; no row deletion",
+    "mutual_information": "mutual_info_classif fit on current training partition only",
+    "representation": "raw Fusion2121 = RichRep841 + ESM2-650M masked-sum1280",
+    "sampling": "full applicable training partition; no class weights; no undersampling",
+    "scaling": "StandardScaler fit on current training partition only",
+    "variance_filter": "fit on current training partition only"
+  },
+  "q1_reporting": {
+    "development_reporting": "outer-fold mean, SD, descriptive t-based 95% CI, plus pooled OOF by seed",
+    "final_protected_test_reporting": "paired bootstrap CIs/differences to be performed only after final lock",
+    "primary_metrics": [
+      "MCC",
+      "AUPRC",
+      "AUROC"
+    ],
+    "probability_metrics": [
+      "Brier"
+    ],
+    "secondary_metrics": [
+      "balanced_accuracy",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "NPV",
+      "F1",
+      "accuracy"
+    ]
+  },
+  "software": {
+    "cuda_runtime": "12.8",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "tabpfn_distribution": "7.1.1",
+    "torch": "2.7.0+cu128"
+  },
+  "stage": "4B3D",
+  "status": "LOCKED_BEFORE_T4_SEEDS_404_505_RESULTS",
+  "survivor": {
+    "id": "T4",
+    "k": 700,
+    "representation": "Fusion2121",
+    "sampling": "full"
+  },
+  "tabpfn": {
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "checkpoint_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "ignore_pretraining_limits": false,
+    "model_version": "v2.6",
+    "package_version": "7.1.1",
+    "scientific_device": "cuda",
+    "scientific_fit_mode": "low_memory",
+    "scientific_inference_precision": "auto",
+    "scientific_memory_saving_mode": true,
+    "scientific_n_estimators": 8,
+    "validation_prediction_batching": "FORBIDDEN"
+  },
+  "version": "1.0"
+}

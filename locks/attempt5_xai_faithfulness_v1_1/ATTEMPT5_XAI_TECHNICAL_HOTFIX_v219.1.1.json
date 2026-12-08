@@ -1,0 +1,17 @@
+{
+  "bug": "partial census summary was written through immutable final-artifact helper after each fold",
+  "calibration_changed": false,
+  "checkpoint_identity_version": "219.1",
+  "committed_fold_checkpoints_preserved": 2,
+  "fix": "partial summary now atomically replaces a dedicated PARTIAL file; final 25-fold summary remains immutable",
+  "patch_action": "PATCHED",
+  "payload_sha256": "a3c6cde9c5eaf45fc9001113a3255e3cfc33e26d15d7967488721331c85b81ef",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "runner_sha256": "627fe8fdc0a549d28477812a5ee67d8156cd836a510e0c694f7919210d11bd00",
+  "scientific_xai_values_read": false,
+  "status": "PASS",
+  "status_script_sha256": "9a0dfcdffb2c1a314a54f4e095818181b5c78862d71266a735b7598e9b08ba88",
+  "threshold_changed": false,
+  "version": "219.1.1"
+}

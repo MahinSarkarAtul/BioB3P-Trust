@@ -1,0 +1,224 @@
+{
+  "cuda_runtime": "12.8",
+  "gate_version": "1.4-final-two-backbone",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "models": [
+    {
+      "config_class": "EsmConfig",
+      "config_provenance": {
+        "config_mode": "native_hub",
+        "hub_config_path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t30_150M_UR50D/snapshots/a695f6045e2e32885fa60af20c13cb35398ce30c/config.json",
+        "hub_config_raw": {
+          "_name_or_path": "/tmp/facebook/esm2_t30_150M_UR50D",
+          "architectures": [
+            "EsmForMaskedLM"
+          ],
+          "attention_probs_dropout_prob": 0.0,
+          "classifier_dropout": null,
+          "emb_layer_norm_before": false,
+          "esmfold_config": null,
+          "hidden_act": "gelu",
+          "hidden_dropout_prob": 0.0,
+          "hidden_size": 640,
+          "initializer_range": 0.02,
+          "intermediate_size": 2560,
+          "is_folding_model": false,
+          "layer_norm_eps": 1e-05,
+          "mask_token_id": 32,
+          "max_position_embeddings": 1026,
+          "model_type": "esm",
+          "num_attention_heads": 20,
+          "num_hidden_layers": 30,
+          "pad_token_id": 1,
+          "position_embedding_type": "rotary",
+          "token_dropout": true,
+          "torch_dtype": "float32",
+          "transformers_version": "4.25.0.dev0",
+          "use_cache": true,
+          "vocab_list": null,
+          "vocab_size": 33
+        },
+        "hub_config_sha256": "e512f68ec444d99477703a9806639ca83da3dbc19f6c5fe428d6e5b7460972dc",
+        "load_mode": "bare_esm2_encoder",
+        "loading_info": {
+          "error_msgs_n": 0,
+          "mismatched_keys_n": 0,
+          "missing_keys": [
+            "pooler.dense.weight",
+            "pooler.dense.bias"
+          ],
+          "missing_keys_n": 2,
+          "unexpected_keys": [
+            "lm_head.layer_norm.weight",
+            "lm_head.dense.bias",
+            "lm_head.bias",
+            "lm_head.dense.weight",
+            "lm_head.layer_norm.bias"
+          ],
+          "unexpected_keys_n": 5
+        },
+        "repo": "facebook/esm2_t30_150M_UR50D",
+        "resolved_config": {
+          "config_class": "EsmConfig",
+          "hidden_size": 640,
+          "intermediate_size": 2560,
+          "num_attention_heads": 20,
+          "num_hidden_layers": 30,
+          "vocab_size": 33
+        }
+      },
+      "forward_shape": [
+        1,
+        11,
+        640
+      ],
+      "hidden_size": 640,
+      "key": "E2_150",
+      "model_class": "EsmModel",
+      "repo": "facebook/esm2_t30_150M_UR50D",
+      "tokenizer_class": "EsmTokenizer",
+      "weight_path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t30_150M_UR50D/snapshots/a695f6045e2e32885fa60af20c13cb35398ce30c/model.safetensors",
+      "weight_sha256": "c3f1da8aea53bddd32c246c86168c23b9fd72341fb9db9a94436f855f5053566"
+    },
+    {
+      "config_class": "EsmConfig",
+      "config_provenance": {
+        "config_mode": "native_hub",
+        "hub_config_path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c/config.json",
+        "hub_config_raw": {
+          "architectures": [
+            "EsmForMaskedLM"
+          ],
+          "attention_probs_dropout_prob": 0.0,
+          "classifier_dropout": null,
+          "emb_layer_norm_before": false,
+          "esmfold_config": null,
+          "hidden_act": "gelu",
+          "hidden_dropout_prob": 0.0,
+          "hidden_size": 1280,
+          "initializer_range": 0.02,
+          "intermediate_size": 5120,
+          "is_folding_model": false,
+          "layer_norm_eps": 1e-05,
+          "mask_token_id": 32,
+          "max_position_embeddings": 1026,
+          "model_type": "esm",
+          "num_attention_heads": 20,
+          "num_hidden_layers": 33,
+          "pad_token_id": 1,
+          "position_embedding_type": "rotary",
+          "token_dropout": true,
+          "torch_dtype": "float32",
+          "transformers_version": "4.25.0.dev0",
+          "use_cache": true,
+          "vocab_list": null,
+          "vocab_size": 33
+        },
+        "hub_config_sha256": "539095c22efc52a09d6147074ba4ca119f76a890df5901213b2b55f7d2f96b2b",
+        "load_mode": "bare_esm2_encoder",
+        "loading_info": {
+          "error_msgs_n": 0,
+          "mismatched_keys_n": 0,
+          "missing_keys": [
+            "pooler.dense.weight",
+            "pooler.dense.bias"
+          ],
+          "missing_keys_n": 2,
+          "unexpected_keys": [
+            "lm_head.layer_norm.weight",
+            "lm_head.dense.bias",
+            "lm_head.bias",
+            "lm_head.dense.weight",
+            "lm_head.layer_norm.bias"
+          ],
+          "unexpected_keys_n": 5
+        },
+        "repo": "facebook/esm2_t33_650M_UR50D",
+        "resolved_config": {
+          "config_class": "EsmConfig",
+          "hidden_size": 1280,
+          "intermediate_size": 5120,
+          "num_attention_heads": 20,
+          "num_hidden_layers": 33,
+          "vocab_size": 33
+        }
+      },
+      "forward_shape": [
+        1,
+        11,
+        1280
+      ],
+      "hidden_size": 1280,
+      "key": "E2_650",
+      "model_class": "EsmModel",
+      "repo": "facebook/esm2_t33_650M_UR50D",
+      "tokenizer_class": "EsmTokenizer",
+      "weight_path": "/home/mahin/.cache/huggingface/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c/model.safetensors",
+      "weight_sha256": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0"
+    }
+  ],
+  "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+  "protected_test_loaded": false,
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "root": "/home/mahin/BioB3P_Trust",
+  "runtime_metadata_consistency": {
+    "accelerate": {
+      "metadata": "1.14.0",
+      "runtime": "1.14.0"
+    },
+    "numpy": {
+      "metadata": "1.26.4",
+      "runtime": "1.26.4"
+    },
+    "peft": {
+      "metadata": "0.20.0",
+      "runtime": "0.20.0"
+    },
+    "scikit-learn": {
+      "metadata": "1.7.2",
+      "runtime": "1.7.2"
+    },
+    "scipy": {
+      "metadata": "1.15.2",
+      "runtime": "1.15.2"
+    },
+    "tokenizers": {
+      "metadata": "0.22.2",
+      "runtime": "0.22.2"
+    },
+    "torch": {
+      "metadata": "2.7.0+cu128",
+      "runtime": "2.7.0+cu128"
+    },
+    "transformers": {
+      "metadata": "5.15.1",
+      "runtime": "5.15.1"
+    }
+  },
+  "stage": "5A",
+  "status": "PASS",
+  "technical_exclusions": {
+    "EC_300": {
+      "expected_hidden": 960,
+      "reason": "398 missing + 398 unexpected checkpoint keys under the tested HF-native EsmcForMaskedLM path; no lossless automatic mapping was demonstrated.",
+      "reconsideration_rule": "Only in a future separately versioned stage after an official/stable lossless loader is independently verified; never retroactively added to Stage 5A-1.",
+      "repo": "biohub/ESMC-300M",
+      "status": "TECHNICAL_NO_GO_PRE_RESULT"
+    }
+  },
+  "versions": {
+    "accelerate": "1.14.0",
+    "huggingface-hub": "1.28.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "peft": "0.20.0",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.2",
+    "tabpfn": "8.4.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.7.0+cu128",
+    "transformers": "5.15.1"
+  },
+  "vram_gib": 15.4705810546875
+}

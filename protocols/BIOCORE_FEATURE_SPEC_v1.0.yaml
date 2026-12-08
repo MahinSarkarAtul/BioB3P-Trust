@@ -1,0 +1,29 @@
+spec_version: "1.0"
+status: "FREEZE-EXACT-PRIOR-IMPLEMENTATION-BEFORE-NEW-EXPERIMENTS"
+note: >
+  These 13 features were already used in earlier BioB3P-Trust baseline experiments.
+  Stage 4A must identify and hash the exact prior implementation. We do not pretend this
+  specification predates all model results; it is frozen before RichRep/BioHybrid experiments.
+
+features:
+  - length
+  - molecular_weight
+  - net_charge_pH_7_4
+  - charge_density
+  - isoelectric_point
+  - GRAVY
+  - aromatic_fraction
+  - hydrophobic_fraction
+  - polar_fraction
+  - positive_fraction
+  - negative_fraction
+  - proline_fraction
+  - glycine_fraction
+
+dominance_audit:
+  enabled: true
+  method: "leave-one-feature-out after implementation lock"
+  flag_rule: >
+    If one feature explains more than approximately 50% of BioCore's MCC gain over the
+    length-only comparator, report single-feature dominance as a limitation/shortcut
+    concentration diagnostic. This is an operational diagnostic, not a significance threshold.

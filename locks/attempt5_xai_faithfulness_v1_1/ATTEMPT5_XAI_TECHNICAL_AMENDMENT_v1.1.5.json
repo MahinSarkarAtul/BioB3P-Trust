@@ -1,0 +1,50 @@
+{
+  "amendment_payload_sha256": "ee849cc832552e0ac2b00261c8e912859a78be101169e197897eeab3d22617f0",
+  "calibration_changed": false,
+  "code_sha256": {
+    "code/189_attempt5_xai_preresult_hardening_amendment_v1_1_5.py": "e2e64da034546d0dcf7fcaaccd6ed910bca5f4a45a831e93867c815769276a01",
+    "code/190_attempt5_xai_nofit_preflight_v1_1_5.py": "0de5a25569042e09ae6d14104d1444bec70b15cf54037336aea64717babbbde8",
+    "code/191_attempt5_xai_historical_t4_canary_v1_1_5.py": "0ca2ad1309f48687d3f987955a849e57a8c05d1664bc29ef313c08d945f8868d",
+    "code/192_attempt5_xai_primary_crossfitted_v1_1_5.py": "610b13a51e1ab45197768cc44872e940643fe830e98e29ba2d4b12acbdacbf84",
+    "code/193_attempt5_xai_primary_analyze_q1_v1_1_5.py": "624d13529c60f6dcfb962e22e7cabc89e84d07d62ddb351e30d66c7bf97804fa",
+    "code/194_attempt5_freeze_xai_primary_conclusions_v1_1_5.py": "b4ceb783d6c7388d6b5b3b7679a492717ce64b2c7c23051af77d09040fe87942",
+    "code/195_attempt5_xai_protected_confirmatory_v1_1_5.py": "6887f464ad7c23084d63a0423eb836fec494d82d863a81f4a12cd94983040d95",
+    "code/196_attempt5_xai_final_q1_v1_1_5.py": "d90439103d22ba807dcaccef20dcb8e07fa856366abfc4d12430fd90581e1718",
+    "code/197_pack_attempt5_xai_evidence_v1_1_5.sh": "f05bf514c5823f4a09aa0fe7ad3eab83744c11eb186ce92c3123a9ab29d4de52",
+    "code/attempt5_xai_common_v1_1_5.py": "9f07ce5dad9d697d760c5cd684352cab67e34aab717dc7e54a2272e40391e5d6",
+    "code/attempt5_xai_methods_v1_1_5.py": "00f0a18cce4082c3b8653336b64db869ef4ecd13d550eb751078731acdb9f683"
+  },
+  "created_local": "2026-09-01T20:36:27+06:00",
+  "gate_direction": "STRICTER",
+  "introduced_before_xai_results": true,
+  "parent_locked_reproduction_ceiling": 0.005,
+  "parent_v1_1_4_amendment_payload_sha256": "22c24a66e2c8a47d6a239ed481d537c8cc613dbf2ab70e99be51b2c64f6af375",
+  "pre_result_xai_fidelity_gate": 0.0001,
+  "prediction_context_numerical_tolerance": 1e-06,
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "repairs": [
+    "exact D1 lock CSV is read as strings; hexadecimal binary64 is authoritative and decimal text is independently round-trip checked",
+    "query-context runtime audit expanded to all 12 feature families and exact supergroup/empty representation states",
+    "permutation-Shapley state batching is sampled against singleton invocation",
+    "Wilcoxon handling fails closed except for the exact all-zero paired-difference degeneracy",
+    "support-stratum reporting explicitly states fold/seed-specific membership"
+  ],
+  "scientific_estimand_changed": false,
+  "scientific_protocol_preserved": {
+    "centered_attribution": "unchanged",
+    "cohorts": "unchanged",
+    "donor_replacement": "unchanged",
+    "faithfulness": "unchanged",
+    "groups": "unchanged",
+    "permutation_shapley": "unchanged",
+    "protected_role": "confirmatory only after primary freeze",
+    "supergroups": "unchanged",
+    "support_reliability": "unchanged"
+  },
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "XAI_PRERESULT_RUNTIME_VALIDITY_HARDENING_LOCKED_BEFORE_SCIENTIFIC_XAI_RESULTS",
+  "technical_execution_gate_changed": true,
+  "threshold_changed": false,
+  "version": "1.1.5"
+}

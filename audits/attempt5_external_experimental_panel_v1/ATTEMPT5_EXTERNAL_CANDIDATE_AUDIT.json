@@ -1,0 +1,29 @@
+{
+  "analysis_manifest_sha256": "568fc5b490779224446165ed297fd8535b8a3cec5e3ed578a2ce12b31a195826",
+  "audited_manifest_sha256": "9375d4682b8ace6474156695287f43786cac59139c230d7dec25797ebb271b14",
+  "challenge_predictions_accessed": false,
+  "completed_local": "2026-08-30T17:53:50+06:00",
+  "control_only_rows": 0,
+  "effective_tier_counts": {
+    "EXCLUDE": 4,
+    "EXPLORATORY_STRUCTURAL_MISMATCH": 3
+  },
+  "exact_challenge_overlap_rows": 0,
+  "exact_development_overlap_rows": 4,
+  "excluded_rows": 4,
+  "exploratory_structural_mismatch_rows": 3,
+  "known_legacy_genealogy_rows": 4,
+  "model_predictions_accessed": false,
+  "protected_benchmark_accessed": false,
+  "raw_csv_sha256": "6f6b88175035880145b61eb894c112daa3e52d3a5af2191e7ee1b6f39b309903",
+  "raw_rows": 7,
+  "stage": "attempt5_external_experimental_panel_v1",
+  "status": "PASS",
+  "strict_primary_rows": 0,
+  "support_quartiles": {
+    "cache_sha256": "f1621f56865a351fa319edd3f816edc87b196f292b8c16ff44d76c96cc7e8a1a",
+    "q25": 0.2758546478339611,
+    "q50": 0.37962374920825287,
+    "q75": 0.7599763308707065
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "audit_script_sha256_unchanged": "5cd51a37be4e54ea22e16a6ea3b2f7b5fe3474251d04d9ab75d81cffacb69b12",
+  "authoritative_hard_decision_source": "parent ATTEMPT5_T4_TARGET_PRIOR_OOF_DECISIONS.csv D1_pred_label",
+  "documented_D1_serialization_edges": 1,
+  "hotfix_payload_sha256": "22ebe32c5d1231a9f4cef4257f40eeb61548b6854e7b6169f9b1c9d839a5af2b",
+  "lock_script_sha256_unchanged": "a36d102609d876266802a24c8faabf0855bedac115dfee184c4b958ba8053a77",
+  "new_common_sha256": "f43ea29d778a43f663fd6310445d8acaf25d756b4d325e21c452f0cd6639a391",
+  "new_inference": false,
+  "new_training": false,
+  "old_common_sha256": "33cd08cce2c533636cc7b759b5bc3a014707847a52a62b3f4fa3ca1c83e2e779",
+  "predictive_candidate_selection": false,
+  "protected_benchmark_accessed": false,
+  "reason": "The v2.2.0 verifier incorrectly re-derived authoritative D1 hard labels by applying the decimal-serialized D1_threshold column. The parent D1 evidence has one already-documented equality-sensitive CSV serialization edge at seed 505/fold 4/row 2029.",
+  "scientific_results_exist_before_hotfix": false,
+  "scientific_settings_changed": false,
+  "seed101_serialization_edge_count_required": 0,
+  "stage": "attempt5_raic_v2_stageB5_prelock_hotfix",
+  "status": "PASS_TECHNICAL_ONLY_PRELOCK_HOTFIX",
+  "threshold_fitting": false,
+  "version": "2.2.1"
+}

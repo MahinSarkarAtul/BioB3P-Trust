@@ -1,0 +1,7 @@
+evidence,scope,tier,interpretation
+Frozen T4 predictive performance,Frozen original artifacts,Primary,Unchanged
+Historical fresh-refit fidelity census,25 folds,Technical reproducibility,3/25 <=0.005; 16 D1 mismatches in completed census
+Fresh-refit intervention XAI,Closed,Not a primary claim,Historical fitted state not restorable
+Frozen-output surrogate fidelity,25 folds,Primary interpretability gate,Cross-fitted surrogate approximation
+Family surrogate attribution,25 folds,Primary interpretability,Conditional on surrogate fidelity
+Existing seed101/fold1 intervention outputs,1 targeted fold,Exploratory archive only,Not promoted to frozen-predictor claim

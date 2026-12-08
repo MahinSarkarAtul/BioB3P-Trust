@@ -1,0 +1,47 @@
+{
+  "metrics": {
+    "conformal90_coverage": {
+      "ci95_high": 0.9207421710433927,
+      "ci95_low": 0.9092824041567196,
+      "mean": 0.9151376885268925
+    },
+    "conformal90_mean_set_size": {
+      "ci95_high": 1.1698925712680803,
+      "ci95_low": 1.1561016711136076,
+      "mean": 1.1629111529279594
+    },
+    "conformal90_negative_coverage": {
+      "ci95_high": 0.9205734767330891,
+      "ci95_low": 0.908803286663752,
+      "mean": 0.9149058376214604
+    },
+    "conformal90_positive_coverage": {
+      "ci95_high": 0.9432861079219288,
+      "ci95_low": 0.8948946816134317,
+      "mean": 0.9197474311574689
+    },
+    "error_rate_80": {
+      "ci95_high": 0.06210783837418644,
+      "ci95_low": 0.05186078906885284,
+      "mean": 0.056876022844197564
+    },
+    "error_rate_full": {
+      "ci95_high": 0.12149978935542761,
+      "ci95_low": 0.10866451341103778,
+      "mean": 0.11503821935121471
+    },
+    "errors_abstained_fraction_80": {
+      "ci95_high": 0.6273646344836528,
+      "ci95_low": 0.5815803180776443,
+      "mean": 0.6043525902231813
+    },
+    "risk_reduction_80": {
+      "ci95_high": 0.5329931811371958,
+      "ci95_low": 0.4789163117165183,
+      "mean": 0.5057127605817755
+    }
+  },
+  "replicates": 5000,
+  "seed": 20260829,
+  "unit": "unique peptide row_index; all five seed predictions retained; uncertainty/conformal decisions fixed before resampling"
+}

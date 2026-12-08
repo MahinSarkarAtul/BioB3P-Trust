@@ -1,0 +1,42 @@
+{
+  "lock_name": "BioB3P-Trust Stage4A v1.4",
+  "timestamp_local": "2026-08-22T18:15:20+0600",
+  "files": [
+    {
+      "path": "protocols/DATA_PROCESSING_PROTOCOL_v1.0.md",
+      "sha256": "24c8be66c07a91a2754c9b8b8b2dc8da27c44cf9945f2693f1bb6795fb6f92f4",
+      "bytes": 5125
+    },
+    {
+      "path": "protocols/MODEL_SELECTION_PROTOCOL_v1.0.yaml",
+      "sha256": "80b843885876a763e704a92b12712fbc57e24408a38b0eff115c78f890bbc7fa",
+      "bytes": 1704
+    },
+    {
+      "path": "protocols/BIOCORE_FEATURE_SPEC_v1.0.yaml",
+      "sha256": "a645d318ac9e5ecffb962f2025d217a0ef937858ca8cca053dd6aa880d87682e",
+      "bytes": 1007
+    },
+    {
+      "path": "code/11_genealogy_audit_v1.py",
+      "sha256": "43b26cb58323a79503e9847954a2ac580af6146b63958bc2f703a3e3d78ef6f3",
+      "bytes": 7659
+    },
+    {
+      "path": "code/12_b3bpfn_artifact_audit_v1.py",
+      "sha256": "f40f38641d6f75a01726bfd1d483abd5a499980996493fefdc6ae3d3754472d7",
+      "bytes": 6600
+    },
+    {
+      "path": "code/13_biocore_provenance_audit_v1.py",
+      "sha256": "d6c1043976b55b9024637ce13361c1c1059bd90d256b7a1b4ba54e1c78cb9b26",
+      "bytes": 3103
+    },
+    {
+      "path": "code/14_richrep_preflight_v1.py",
+      "sha256": "2ad7bcbfc6c2d805ec862ade7af4f7ba5d7676dbf70d83a76fcdf1a61b87082d",
+      "bytes": 3417
+    }
+  ],
+  "note": "Any change to these files after this lock requires a new protocol version."
+}

@@ -1,0 +1,169 @@
+{
+  "amendment_payload_sha256": "22c24a66e2c8a47d6a239ed481d537c8cc613dbf2ab70e99be51b2c64f6af375",
+  "calibration_changed": false,
+  "code_sha256": {
+    "code/180_attempt5_xai_consolidated_amendment_v1_1_4.py": "0011bf31fdc1e3818993f49ff549959d539277c4a4b2cbe31db84086b101e9c3",
+    "code/181_attempt5_xai_nofit_preflight_v1_1_4.py": "607282d8b2ded347d65b0f516001765fad221439d80a6c33d8a0306180af3d88",
+    "code/182_attempt5_xai_historical_t4_canary_v1_1_4.py": "8697fcaee07076f54018554224cfdd3181f34f3fac6d063ecdc5206bb67bd757",
+    "code/183_attempt5_xai_primary_crossfitted_v1_1_4.py": "b4ccf23c6773c716cce58c5ff4596bb5c6a3b425e993713d0a6c57209578e85a",
+    "code/184_attempt5_xai_primary_analyze_q1_v1_1_4.py": "21e56c11e88112acfa249a4c7b4226df0aa65e5e9e7ad793d078b771ca7b36fc",
+    "code/185_attempt5_freeze_xai_primary_conclusions_v1_1_4.py": "3c2e49c0956fc547dbbd986a19b4cea0e9aff792a01e85533f6031fa15e95672",
+    "code/186_attempt5_xai_protected_confirmatory_v1_1_4.py": "dde37a44e2014cf1f31e6546d009feda8382cf9c12021cf7dfa7cacb09ed0372",
+    "code/187_attempt5_xai_final_q1_v1_1_4.py": "7a1e49f56efebd65f7a4cf245132d4b385e89a7d98636e7535d24308ef43c17a",
+    "code/188_pack_attempt5_xai_evidence_v1_1_4.sh": "62986aecd3e656ec2b127f632ff3fa8368e1bdc7109975e0e9c62348989f1c45",
+    "code/attempt5_xai_common_v1_1_4.py": "fa38910a59d2b7c73caadff6a6553ef24c8f2e63af36c5676d2bca75fb1896fa",
+    "code/attempt5_xai_methods_v1_1_4.py": "e6a21658b4ec900cce01109fc06e6301dce11925e775b8b7962ad1d6238724a3"
+  },
+  "created_local": "2026-09-01T19:33:32+06:00",
+  "historical_authority": {
+    "current_xai_compatibility_scipy": "1.15.2",
+    "historical_full_row_policy": "original training-partition order; no permutation",
+    "historical_model_version": "V2.6",
+    "historical_outer_mi_seed": "stable_seed(seed, fold, 5201)",
+    "historical_outer_model_seed": "stable_seed(seed, fold, 9101)",
+    "historical_tabpfn_distribution": "7.1.1",
+    "historical_validation_prediction_batching": "FORBIDDEN",
+    "historically_locked_software_fields": [
+      "cuda_runtime",
+      "numpy",
+      "pandas",
+      "platform",
+      "python",
+      "scikit_learn",
+      "tabpfn_distribution",
+      "torch"
+    ],
+    "historically_unbound_software_fields": [
+      "scipy"
+    ],
+    "runner29_sha256": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "runner32_sha256": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+    "stage4b3c_execution_lock_path": "locks/stage4b3c_tabpfn_v1/STAGE4B3C_TABPFN_EXECUTION_LOCK_v1.0.json",
+    "stage4b3c_execution_lock_payload_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+    "stage4b3d_execution_lock_path": "locks/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_EXECUTION_LOCK_v1.0.json",
+    "stage4b3d_execution_lock_payload_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e"
+  },
+  "historical_final_sha256": {
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4.json": "4f618c83fa2af588082c4444fd9daaa6ee51922a1e4d600a17d7abbf2e315fdf",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4.npz": "8529ad5eb62942f5be7267bc4cb41bbf2375d01dc9c95e2e523e93511ac3bd18",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4.json": "c76847e8e5cd2f3ae4c43667a981f2a2b5f58e3f1c77fd7154827aff377e0274",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4.npz": "7a6c88db7f89501e97586bedad146fa738ee9f9bb158a9a55aff1eca35fde986",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4.json": "e7e27b8eeac295225206a485a569ffebee0cc0c2df79872b25d9325fe067eb98",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4.npz": "19ae46e3ac4b1fb5eb789ee2cd34419514b2bcaac5d5bec24ca5baf0ab7241ea",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4.json": "8136ef87e7877195c40d830a3f27d1d5c129e37ff1ddce9e5a27550551f0475d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4.npz": "df36581edea98d118f488f98c2ae81ad6252a950e12e8a0917201bdb8e60eece",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4.json": "dba3fe1c2b4568c50b079c629c4277a6579e17c6707d326f221f713ecdf618b3",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4.npz": "04e292a404bbfd2f18a09f245884a7f4610e1ba7d238b41163cd97051f78b37d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4.json": "993c0a10d1555ac9bb30f27c7f8401a3e5302912e1cbe7514be60f7747fb508b",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4.npz": "87a1acbf77fa4739be5d75496e30678ebbbc7880e8354bf85b98ab04e7df44db",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4.json": "7530872611cd5a12d814c829b995a619967323f80207a043c556ed27b74c8bd7",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4.npz": "0fe6e1e15f5b4bc1c6ecd3ff809dabefee66b734f471fd1150e3e1166dc531bc",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4.json": "e7ef1abb49b1661173993057223e236cd62c3fd87bca594042a34bb2ac642488",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4.npz": "54ecff64c481e1b061036316113e3c7cb860cecbb8846034de686afaa139ea97",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4.json": "24943358ccb4ffbe22ffac4b8aec44a29316924589ddc5de6f44e2f4074ffab8",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4.npz": "610740437d4f5b6d2765bb756aa950b0c3ab9cccd7012696d6a777c484b335bc",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4.json": "9221244303e2f16e3724f8f37b47af0d516810a24edc775e202578e0315aa1cf",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4.npz": "24b5c6849d36bded5209bd0f387b8450e181302afc07c4c41dfb7893809a6204",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4.json": "eaa34878bffa3170ebf73544f3af8da465a4b2db7d3db5c51dc79b7f8ff89912",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4.npz": "ee52e27e61d39f247d7c68bb3abf006ad5b56a1921ae9a2428c0869b6d337bd2",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4.json": "326f0f759aea6e3c3897437a638e2d1de5b65e41cfce6188e014811c3429ee58",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4.npz": "6734e7494f325c1634db98bbb07fe5db38bfb43915f995f81a1503553da6e0f1",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4.json": "1c51b7f4e579a42a9a89576f0cf4109bd1d8b336aa77d700fd1d9b8f9329bab2",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4.npz": "e561801022540786b1eb036750799227d914ba7cb84e1be3e74e0e7426f5db4d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4.json": "9503d47ac29cdc7b4aea52711dfd80a37ad7ae12e88a2fc7a3ca9bd65033a94e",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4.npz": "03a590c7d98cc2e9a4590401c6e728fd761c9cdf2dbf6457c5a82fcc1100e45a",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4.json": "79b79e3e9a621ff0cc32f5b1f5e31d0aae2cd4701ea576adb58c6d74d19b9484",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4.npz": "f59486ad2e2addbf9a96b04f7a00e8ebbd87788e23544835f5dc7258aa01320b",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4.json": "39d8b170e39ac4fd985f1b599d8f0372aba600e9701569ff6290fbb7286058fa",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4.npz": "873cbfd001226847fdf761c4962aaab0e757484ab5cc207f1856db43b40bb005",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4.json": "27379befcb8a82bb40d4cd4318f5563b2cb0e2e0f2d3e940617bf314ab953bdd",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4.npz": "d09e5d6f809075dad87ec34c30fca9d75695ff8f7fb7ab6f58e9ae23432ff956",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4.json": "81eabe644a14b5bdfb4f5cedc81dfebb0f01a0bcebe46d0ae97535ab24792eeb",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4.npz": "dba56d9cd42a31d0a360a5dedebf051d3dc0b6157690b273323af4f4882c9d3e",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4.json": "f3cfc239c6130069a0ba10f1488c334c62349beda8cfc2c338bbb86469e35035",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4.npz": "b412375fc9b965ace7363dba3bed6ce0b3777e47ef775d1d3d4877c47f5725cc",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4.json": "595a77d978de6a4e112433312f7b3fdca0c8e8aabd75c5292812d7503b346c86",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4.npz": "6e22d2645cba8a5ecb95e2a388ecad5eb8b2035f460a2f3d87f2985f520e79c5",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4.json": "e87203c51392bfb8cbc5610f65d53a77f3a31b353ea31683c0d1a5836ddcf39b",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4.npz": "4bf671a9c565ddc8e9c7184f0071589a2930f0adcddee889a60f9ccd627acf28",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4.json": "308eacd4b81556a0b603ffd3685b44703570b0d35d594028fee2c271d0090aae",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4.npz": "b29c2b4b1e7dd53142151314a80061571fec802c095c73702a3bd86f30cee6d6",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4.json": "000623ee3dc3540d63671777f41eb07dcc77e0a9d4e807b0914521598f47cff9",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4.npz": "7c31852109c4f53ef3e110098721147b18a1bf94b817d433d41f71b63518e0e1",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4.json": "f3e95f69a6f72c5d5fb218166ec2d7f57e9493e9e0964d1e644e886ada487ba6",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4.npz": "49cee5859ea32dc4289523fc0f462ee21fb1969196c357128a13d16b463ab9cf",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4.json": "b01afd11e43c8ae9170e95e4afaa3a4dd7075f2845d0e6b37bb69e45df450fd5",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4.npz": "3c59040f3fc398a98c615d8bb5eba4107d072a4b826c051503272125eff0eda2"
+  },
+  "historical_runtime_overlay": {
+    "path": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1",
+    "size_bytes": 2222828,
+    "tabpfn_version": "7.1.1",
+    "tree_sha256": "a3db89945ae32700c207c83f4891751dd8e14664cbc351c875db56006fa336a4"
+  },
+  "parent_protocol_lock_payload_sha256": "04577f41f24cbef70754641fdfb008917070bc9d7b9865bb3ce9fe26d71654a9",
+  "parent_v1_1_2_amendment_payload_sha256": "8cd0682e1d36a33f70139a9e55c12f6748496e8aa114b2c6f1360f8c002f02c6",
+  "parent_v1_1_3_amendment_payload_sha256": "ffa900e5492a77b9b63e257f296f018252707811effb3dc721e5899bb9f57a52",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "query_context_validity_gate": {
+    "checks": [
+      "full_vs_compact_subset",
+      "subset_order_reversal",
+      "subset_vs_singletons",
+      "DPC intervention contexts",
+      "ESM2 intervention contexts"
+    ],
+    "failure_policy": "fail closed before scientific XAI outputs",
+    "required": true,
+    "tolerance": 1e-06
+  },
+  "reason": "Consolidated pre-result correction of historical runtime/schema integration after mandatory canaries exposed feature-name, historical-runtime, dynamic-import, and non-existent historical-SciPy-field assumptions. No scientific XAI output existed when this amendment was frozen.",
+  "scientific_change": false,
+  "scientific_protocol_preserved": {
+    "centered_attribution": "unchanged from v1.1",
+    "donor_replacement": "four deterministic outer-training donors; same donor along cumulative path",
+    "faithfulness": "MoDSF / four Random controls / LRF; MOF diagnostic",
+    "groups": [
+      "AAC",
+      "DPC",
+      "CTDC",
+      "CTDT",
+      "CTDD",
+      "PAAC",
+      "QSOrder",
+      "APAAC",
+      "GAAC",
+      "Moran",
+      "Geary",
+      "ESM2"
+    ],
+    "permutation_shapley": "32 antithetic paths on frozen 64-peptide subset",
+    "primary_cohort": "341 BBBP+ + deterministic 341 BBBP-; five held-out seed explanations",
+    "protected_role": "confirmatory only after primary conclusions freeze",
+    "supergroups": [
+      "RichRep",
+      "ESM2"
+    ],
+    "support_primary": "support similarity vs cross-seed cosine explanation stability"
+  },
+  "scientific_xai_results_before_amendment": false,
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "XAI_CONSOLIDATED_RUNTIME_PROVENANCE_AMENDMENT_LOCKED_BEFORE_SCIENTIFIC_XAI_RESULTS",
+  "superseded_failed_runtime_attempts": [
+    {
+      "failure": "historical T4 reconstructed with later current/deployment runtime semantics; canary stopped before XAI outputs",
+      "version": "v1.1/v1.1.1"
+    },
+    {
+      "failure": "dynamic file import omitted sys.modules pre-registration for @dataclass module; stopped before model fit",
+      "version": "v1.1.2"
+    },
+    {
+      "failure": "validator required scipy field absent from historical Stage4B3D lock; stopped before model fit",
+      "version": "v1.1.3"
+    }
+  ],
+  "threshold_changed": false,
+  "version": "1.1.4"
+}

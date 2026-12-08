@@ -1,0 +1,300 @@
+{
+  "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "code_sha256": {
+    "code/167_attempt5_lock_xai_protocol_v1_1.py": "1d36614b396a65ac84e5cae67237fbce86012b193ea6adfd610ff8288dfe5726",
+    "code/168_attempt5_xai_primary_crossfitted_v1_1.py": "a874bf2a73f1d1e091105799a4a088dffe854346fec1d2248a1f22b3cd289e7c",
+    "code/169_attempt5_xai_primary_analyze_q1_v1_1.py": "d912f4f8cbe23a532a3eeeaf24c1ae1ec07fbc89173b80bdf8514bb6a96d0211",
+    "code/170_attempt5_freeze_xai_primary_conclusions_v1_1.py": "63430423b93c7161dee447b2c69af3301ad47a45e27db420ea506770879e29d7",
+    "code/171_attempt5_xai_protected_confirmatory_v1_1.py": "4dc99ded3633d1e0e99d0f6ecbcb521f1018af3d933f744eb1dd45fcd3dc4ed1",
+    "code/172_attempt5_xai_final_q1_v1_1.py": "fb15cc529da78eecd55b6181d3e7557c0ea60f6dd099b5038ded6374115dabc4",
+    "code/173_pack_attempt5_xai_evidence_v1_1.sh": "739193272a9e9a57a7e7278ee244f1572f55d2662426ba60614b68b0d0b3ff02",
+    "code/attempt5_xai_common_v1_1.py": "210cbbb1e077d459eecce0de3ee918f9c8660926527b0fc3331b369496499261"
+  },
+  "created_local": "2026-09-01T15:37:59+06:00",
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "8.4.0"
+    }
+  },
+  "explanation_layers": {
+    "donor_robustness": {
+      "cohort": 136,
+      "cumulative_faithfulness": true,
+      "donors_per_seed_query": 4,
+      "same_outer_training_donor_within_each_cumulative_trajectory": true,
+      "single_group_agreement": true
+    },
+    "faithfulness_centered": {
+      "LRF_definition": "ascending absolute contribution; direction is not confused with relevance",
+      "primary": "AOPC decision-directed logit drop",
+      "steps": "1..12 cumulative groups",
+      "strategies": [
+        "MoDSF",
+        "RandomMean(4 deterministic orders)",
+        "LRF",
+        "MOF diagnostic"
+      ]
+    },
+    "family": "12-family centered outer-training-mean occlusion; decision-directed support relative to exact fold D1 boundary",
+    "permutation_shapley": {
+      "antithetic_pairs": 16,
+      "cohort": 64,
+      "convergence": "first 16 paths versus all 32",
+      "paths": 32
+    },
+    "stability": {
+      "metrics": [
+        "Spearman",
+        "cosine",
+        "Top3 Jaccard",
+        "entropy",
+        "effective groups",
+        "Top3 concentration"
+      ],
+      "same_peptide_across_seeds": true
+    },
+    "supergroup": "RichRep vs ESM2 direct occlusion + exact two-player Shapley on decision logit",
+    "support_reliability": {
+      "error_frequency": "fraction of five seeds misclassifying the peptide",
+      "primary_association": "mean support similarity vs cross-seed cosine explanation stability",
+      "secondary_associations_holm_corrected": true
+    }
+  },
+  "feature_structure": {
+    "esm2_dim": 1280,
+    "family_groups": [
+      {
+        "available_dim": 20,
+        "name": "AAC",
+        "start": 0,
+        "stop": 20,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 400,
+        "name": "DPC",
+        "start": 20,
+        "stop": 420,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 39,
+        "name": "CTDC",
+        "start": 420,
+        "stop": 459,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 39,
+        "name": "CTDT",
+        "start": 459,
+        "stop": 498,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 195,
+        "name": "CTDD",
+        "start": 498,
+        "stop": 693,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 23,
+        "name": "PAAC",
+        "start": 693,
+        "stop": 716,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 46,
+        "name": "QSOrder",
+        "start": 716,
+        "stop": 762,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 26,
+        "name": "APAAC",
+        "start": 762,
+        "stop": 788,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 5,
+        "name": "GAAC",
+        "start": 788,
+        "stop": 793,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 24,
+        "name": "Moran",
+        "start": 793,
+        "stop": 817,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 24,
+        "name": "Geary",
+        "start": 817,
+        "stop": 841,
+        "supergroup": "RichRep"
+      },
+      {
+        "available_dim": 1280,
+        "name": "ESM2",
+        "start": 841,
+        "stop": 2121,
+        "supergroup": "ESM2"
+      }
+    ],
+    "fusion_dim": 2121,
+    "richrep_dim": 841,
+    "semantic_checks": {
+      "esm2_name_encoding": "ESM2_650M_MASKED_SUM::dim_0000..1279",
+      "first_841_numeric_identity_after_float32_cast": true,
+      "fusion_loader_name_source": "authoritative:FUSED_2121_FEATURE_NAMES.json",
+      "fusion_name_count": 2121,
+      "fusion_name_uniqueness": 2121,
+      "last_1280_numeric_identity_float32": true,
+      "richrep_name_encoding": "RichRep::<authoritative RichRep name>",
+      "stage4b3b_integrity_report_status": "PASS"
+    },
+    "semantic_verification": "Exact frozen builder semantics: RichRep::<name> for columns 0..840 and ESM2_650M_MASKED_SUM::dim_0000..1279 for columns 841..2120; both numeric blocks are verified against their authoritative source caches before lock."
+  },
+  "input_sha256": {
+    "audits/attempt5_predictive_tuning_closure_v1/ATTEMPT5_PREDICTIVE_TUNING_CLOSURE_AUDIT_v1.0.json": "4fe5a16389cee74511d208c0e93f9ac39399f506568fb91ea5a4e22ebf4e86ec",
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "audits/stage4b3b_fusion2121_v1/STAGE4B3B_FUSION2121_INTEGRITY_REPORT.json": "5d9341e02508ec4effc7e64e309f044415814877c175db583b7a2774047134ff",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9",
+    "cache/stage4b3b_esm650_v1/ESM2_650M_MASKED_SUM_1280_FLOAT32.npy": "4555e00932616f210f23b3dd0e95c0e657149a4f5c621820e112045415556a54",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/26_stage4b3b_build_raw_fusion_v1.py": "d99188d6ec5e86ba3d431235d4985790653c59554b8b6e38800092cef7e81aef",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_deployment_challenge_common_v1.py": "9ef1f7e2c87b006d98265977292d0651c311790e96b57a24cf719200799af363",
+    "code/attempt5_final_protected_common_v1.py": "58191cc22afb1b40479e87b98a10b2acbbe4b9eba1763b8c2caf281b51000757",
+    "inputs/attempt5_xai_faithfulness_v1_1/XAI_DONOR_ROBUSTNESS_COHORT.csv": "ab6c2b52771eb431096635e45c05c193c08579c30d1d8d1d7d6c629a54680fe9",
+    "inputs/attempt5_xai_faithfulness_v1_1/XAI_EXACT_D1_THRESHOLDS_25FOLD.csv": "a8e0f659ac16ea0ce973e933afd3f6175388729b4f532b077c119df59f073852",
+    "inputs/attempt5_xai_faithfulness_v1_1/XAI_FEATURE_GROUP_MAP.csv": "41f9f50425f3e7e5a63477e2ebe4f666d4b6e193bbe49b2cf9f9f526eff03824",
+    "inputs/attempt5_xai_faithfulness_v1_1/XAI_PRIMARY_CROSSFITTED_COHORT.csv": "dd54ffd93d4b42f2df9411369a78d83a7c4d5335fee1a79418fef15df3aed9ef",
+    "inputs/attempt5_xai_faithfulness_v1_1/XAI_SHAPLEY_AUDIT_COHORT.csv": "57d17fc870e7dccc390e0538c027fc0d6772e7ff1a6db087f761bfffed30423f",
+    "locks/attempt5_final_preprotected_freeze_v1/ATTEMPT5_FINAL_PREPROTECTED_FREEZE_LOCK_v1.0.json": "ba65a6fb37ab4657401f1afcbc6233b0f318376263cc9d1003fdb34c0c2325d9",
+    "locks/attempt5_predictive_tuning_closure_v1/ATTEMPT5_PREDICTIVE_TUNING_CLOSURE_LOCK_v1.0.json": "350e9bccc0fa27c30f190590d7a1068ef4d8e53499041511d99a7e8d208fa860",
+    "locks/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_DECISION_LOCK_v1.0.json": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "results/attempt5_similarity_stratified_robustness_v1/SIMILARITY_SUPPORT_OOF.csv": "2314c0de69a33b7fe030d34aab1358b28f2dc51b8ee97cb29f93fe1b9d65bc4f",
+    "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "lock_payload_sha256": "04577f41f24cbef70754641fdfb008917070bc9d7b9865bb3ce9fe26d71654a9",
+  "predictive_tuning_closure_sha256": "5792980afdd24498baf77088254a4b8d64d0c3775d058f97bd1dd3fdd0baceb3",
+  "primary_design": {
+    "cohort_rule": "all positives + deterministic SHA-selected 341 negatives; same unique peptides under all five held-out seeds",
+    "cross_fitted": true,
+    "dataset": "B-PRIMARY development",
+    "estimand_label": "class-balanced cross-fitted attribution; not population feature importance",
+    "heldout_explanation_instances": 3410,
+    "negatives": 341,
+    "positives": 341,
+    "unique_peptides": 682
+  },
+  "protected_confirmation": {
+    "allowed_only_after_primary_conclusions_freeze": true,
+    "balanced_85x85": true,
+    "cannot_select_method_or_change_predictor": true,
+    "direct_official_ensemble_explanation": true,
+    "external_xai": false,
+    "n": 170
+  },
+  "reconstruction_guard": {
+    "D1_threshold_source": "full-precision reconstruction from hash-bound inner_oof; decimal CSV only lineage tolerance check",
+    "authoritative_reference": "historical T4 OOF probabilities",
+    "exact_D1_hard_decision_agreement_required": true,
+    "max_abs_probability_delta": 0.005
+  },
+  "scientific_boundary": {
+    "calibration_change": false,
+    "ensemble_weight_selection": false,
+    "feature_change": false,
+    "model_change": false,
+    "official_predictor": "T4 Fusion2121 -> fold-local MI700 -> TabPFN V2.6 + D1",
+    "predictive_tuning_closed": true,
+    "protected_result_can_change": false,
+    "seed_selection": false,
+    "threshold_change": false,
+    "xai_interpretive_not_model_selection": true
+  },
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "state_sha256": {
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4_STATE.json": "d95ae9857ed3e48bc1701c93ab4515f331af4fc5808446fc4392f1a82502e61f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4_STATE.npz": "1ed72df8488377a0ca204c1ea965e25afa0598d97dc71d4b343aa656ff9c891f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4_STATE.json": "0073c49a1819ad6894ea7839843d048bcc70a68947c9f4cbfd29680f044fc5f1",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4_STATE.npz": "b9679d7d5e6e46f6537206405e0e2708431c88f2a0d6dc18fbe3f2ffc29ad41d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4_STATE.json": "e9824e879362cbc053afa4d89718a6819fbd0265cdf03c1c197f0d0673bbb899",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4_STATE.npz": "0d7d01b4dab724d70b29ded94fa0fab142a23da0cf6bd824bc8eee839698812e",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4_STATE.json": "f4b54bf6b6b53bfc73295b3c5a65ffba77bc92b9fb3e071f540724da06df9f61",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4_STATE.npz": "da3be8a7b2b9ef6a1b1e9d0d811cff42e171b2be0c00e0b469d5d37835e03063",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4_STATE.json": "53839eb89568f292e31ab2303c010e456c883a484e49e5216f407d853a80c16c",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4_STATE.npz": "a12f020868747e009aa5c2f96fe72fd949e972b3efaf66213f7e4d5ecc90e242",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4_STATE.json": "bd96804a150cc21cca9e28d26d3efc0f9a64ce627302d75ea9e9e17f988d2729",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4_STATE.npz": "20d5039cf099f86ed8229cc908b5a551625f7df652aa1a9c479d9239909a297b",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4_STATE.json": "1a3fdacf07229553acf7045350d8037171cc95c471476310b54d7b299401c1dc",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4_STATE.npz": "8fb3d1b17f69f5295423a52ae54b6d0cb450eee1b1dac2c38e01bcb4a7ee345d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4_STATE.json": "cd3d7a1ab6e6bd402ec4c43293835314aa1df110c914d9b774669f3578f1c700",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4_STATE.npz": "9e5ddbc6a5ed7b46d265f40bda1c08631f8555ecfdefd8922643fc1479515521",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4_STATE.json": "3f83566142cd2a1896b2f8458bfb722c3d36375cc607895a9a346beac57ddd01",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4_STATE.npz": "56bffdc7b675c11ea1f1ec126125a95190fbaf10a695d886e4a516003bc0ee97",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4_STATE.json": "3af2601c69bca801de31dd72e12a9a49fc3c7e1342c1fb16f9fa82621468fc69",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4_STATE.npz": "cdbbc5bcb73008b76390b5ec26f5242902b6d4ad3d8f43bbd26ec716a792514e",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4_STATE.json": "73872804f1531c8b50ecf751efc56953808207d8427908a28a5e3be62515503f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4_STATE.npz": "e5c932d84df19e52ca6a499e862a205ac6c16b0e6c944e8ab3024b7ecfb3c71a",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4_STATE.json": "5de91d47b24511ab022ecd70d01e195fbb3e826cc6a878ef97189b7c2be7f451",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4_STATE.npz": "838629c9f72b878a237cee3b4d619b45e26c6d7baec02134a89c257c0b43dccb",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4_STATE.json": "73d396b63498849333316f90ba85bb1643b5565c8cf6ec725c366cb1e01a4893",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4_STATE.npz": "870dc5fc54a7e4b4c676769372c83555887c5839d3a60898206ffb5f92615aa2",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4_STATE.json": "b608568477f5fd7c1a9e7f42cbbdb89545e2f3361917d0dddb5a72b83479d4d5",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4_STATE.npz": "7b3320ab739c1dbee33d12c9e9d02faf0ca893f09d2d2b10fafe9e227ebccb12",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4_STATE.json": "f1ae456260af49b43dc46f97ebb256199049b5ea92740d8e46928fc756fde9e1",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4_STATE.npz": "2d5038d1587732ff58fe92accb130e4477a3902a9666af21797420b24dd2f5a0",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4_STATE.json": "38659b074fac22246e9cabc058205a66beae2b6c93d32d979ff8177146282e15",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4_STATE.npz": "87c7068a55817f21fe85f232d24b9c2cb8d6779bcdb08232afe1748866720b99",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4_STATE.json": "b2ee353aa8260826b5ad031370b1bb006b7619aac61889c5d63924671005827a",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4_STATE.npz": "5f8b95dfd9c57cab5841e8d51227c7f544a35e6f2eebb3e5536a5978e441489f",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4_STATE.json": "65fc8857b609c70e3388c6fa8cc801ed6977dfe34d508d800f2368503b9f7eed",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4_STATE.npz": "c937ca62d04ca4ecf2307fabe1b8dcb55f70ef5fbc9d61808a750afc2b6105ff",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4_STATE.json": "c30e465f9db9be3372e2f49f86af213c2576a1ec3ca0ee659fba1691f9e9b27e",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4_STATE.npz": "62a971212f9f01c6668c3167d018f548973fba8946dc9510f7a787cc5bf029a0",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4_STATE.json": "09932058d5fbc5b3d87767864eafc59bcff0347096973ef7a6902395a11bf366",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4_STATE.npz": "91cba6bebec9c804dc8697d05f64291df2a93ea65b634ef475ffc17e67dca780",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4_STATE.json": "7b3f48a692238fc183f529b40a37b8c8f6b7ce304f392d982e9fc42b48e63322",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4_STATE.npz": "2955b30f8db6855849d4c95d643c6f04cc37181a70e92c3da189bb04a5eb862c",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4_STATE.json": "599642ecdf87369ff0f53e35686db0f8cce95e55b9b4a34a49bb7cce9b6b61cf",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4_STATE.npz": "575ed69404e4b821831d1073c62dce9dd5b0749ea3a9484ff48aa0c55733b2b4",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4_STATE.json": "8c39ae42e503414af1a5121ee28d4a9dd9deb2460188f2b9a36d9feaa40fd9a8",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4_STATE.npz": "f1646601d35002a644a7fb3d5dd2cf6dd033ef70a43f94821e1fb0f7d8f363ea",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4_STATE.json": "b02f4466b6f0ba2faec27481571126591f95869418e0a9167452fd5589b46e7c",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4_STATE.npz": "113ba3c6ab24e6e95586efcec46a3160273d1a810c2f192e1d039535a0115d87",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4_STATE.json": "44bc76b6356f174cafe828c11c545e760322b3c0c1e5c7db5a39141ad0e97c9d",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4_STATE.npz": "cc20b76589102da38b5f374768fa9b32ee54a917123938fe1239bf84d49893c7"
+  },
+  "statistics": {
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 20260901,
+    "bootstrap_unit": "unique peptide row_index after seed aggregation",
+    "fold_means": "descriptive only",
+    "holm_multiple_testing": true,
+    "paired_wilcoxon": true
+  },
+  "status": "XAI_PROTOCOL_LOCKED_NO_MODEL_CHANGE",
+  "version": "1.1.1"
+}

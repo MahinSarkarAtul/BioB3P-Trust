@@ -1,0 +1,75 @@
+{
+  "change_scope": {
+    "affected_model": "SAGA elastic-net logistic meta-model only",
+    "forbidden": [
+      "change solver",
+      "relax tolerance",
+      "change regularisation",
+      "change splits",
+      "change promotion gate",
+      "discard completed folds based on performance"
+    ],
+    "locked_first_attempt_max_iter": 20000,
+    "meta_max_iter_retry_ladder": [
+      20000,
+      50000,
+      100000
+    ],
+    "retry_initialization": "restart deterministically from scratch with identical random_state",
+    "retry_trigger": "ConvergenceWarning only",
+    "unchanged": [
+      "solver=saga",
+      "C=1.0",
+      "l1_ratio=0.5",
+      "class_weight=balanced",
+      "tol=1e-5",
+      "StandardScaler",
+      "all data splits",
+      "all base experts",
+      "all feature views",
+      "all random-seed formulas",
+      "target prior=0.50",
+      "threshold objective/tie-break",
+      "P0/P1/P2 definitions",
+      "promotion rule"
+    ]
+  },
+  "created_local": "2026-08-26T19:41:49+06:00",
+  "failure_trigger": {
+    "exception": "sklearn.exceptions.ConvergenceWarning promoted to RuntimeError",
+    "location": "P1 elastic-net meta cross-fit",
+    "message": "The max_iter was reached which means the coef_ did not converge",
+    "observed_after_completed_outer_folds": 21,
+    "outer_fold": 2,
+    "seed": 505
+  },
+  "hardened_packer_script": "code/55_pack_attempt5_bioview_evidence_hardened.sh",
+  "hardened_packer_script_sha256": "314f616e005cc5ae525095b5dc15f19155e7fecb2ff0436447d66b01a1895369",
+  "hardened_runner": "code/51_attempt5_bioview_expert_repr_v1.py",
+  "hardened_runner_sha256": "117e6b944c010f4db8d04964f29e84b7062a91098b74fa11217470cb2a64e41c",
+  "hardening_lock_script": "code/54_attempt5_bioview_convergence_hardening_lock_v1.py",
+  "hardening_lock_script_sha256": "2388ef550982a0b2105dfb9af66b9880c9463e08bd3217dc80ada57359a67ecd",
+  "lock_payload_sha256": "911f5899dce91bd9fe31591fae71f6f38919f42edc8accd5eab28184ed7dad33",
+  "meta_max_iter_retry_ladder": [
+    20000,
+    50000,
+    100000
+  ],
+  "original_runner_backup": "code/51_attempt5_bioview_expert_repr_v1_LOCKED_v1_0_0.py",
+  "original_runner_backup_sha256": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+  "original_runner_sha256": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+  "parent_scientific_lock": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_EXPERT_REPR_LOCK_v1.0.json",
+  "parent_scientific_lock_sha256": "42d24c6ec5c0de9e278ea1c14697008fba3e2deae96dc5b340b547fd9afa5d40",
+  "protected_benchmark_accessed": false,
+  "reuse_policy": {
+    "completed_v1_0_folds": "REUSE_ALLOWED",
+    "incomplete_seed505_fold2_base_channel_states": "REUSE_ALLOWED",
+    "reason": "the v1.0 runner failed closed on any ConvergenceWarning, so every written PASS fold had already converged under max_iter=20000; the hardened runner first attempts the identical 20000-iteration configuration",
+    "reason_partial": "base-view learner code is unchanged and each channel checkpoint was written only after a successful fit; the incomplete meta layer is recomputed"
+  },
+  "runner_revision": "1.0.1-convergence-ceiling",
+  "scientific_design_changed": false,
+  "scientific_version": "1.0.0",
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "status": "TECHNICAL_HARDENING_AFTER_CONVERGENCE_FAILURE"
+}

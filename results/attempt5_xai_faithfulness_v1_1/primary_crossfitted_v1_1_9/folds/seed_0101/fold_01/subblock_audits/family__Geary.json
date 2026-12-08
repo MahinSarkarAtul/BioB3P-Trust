@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "Geary",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__Geary.csv",
+  "data_sha256": "5ef80e9bade8ed1eb3dd5db017ad576bef44861a9438e20ce001407ecce13b7b",
+  "elapsed_seconds": 38.06898307800293,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "b8136562d2608b721de80162020618c152131b2b72d5c45b4ef9b074e234ca41",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "7460b617c0e441cd99f21db786402738ad46dbd52e10d96711a337e04bc18c43",
+  "version": "1.1.9"
+}

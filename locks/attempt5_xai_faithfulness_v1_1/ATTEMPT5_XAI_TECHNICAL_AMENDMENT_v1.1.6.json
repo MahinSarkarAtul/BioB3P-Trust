@@ -1,0 +1,62 @@
+{
+  "active_historical_probability_tolerance": 0.005,
+  "amendment_payload_sha256": "5785e4917fe17923718556fdeadf25a06ecaf64f5f6a765bd763899f6c847d97",
+  "calibration_changed": false,
+  "code_sha256": {
+    "code/198_attempt5_xai_historical_repro_contract_amendment_v1_1_6.py": "3115a4f6372c74da0bf69a7d4b47a8f8c5e6de7a5a10a3e796b6d9a952cdf28d",
+    "code/199_attempt5_xai_historical_t4_canary_v1_1_6.py": "9b12e29418d732b9551cead05d656d682db6a4d22367db3374404069a70a1337",
+    "code/200_attempt5_xai_primary_crossfitted_v1_1_6.py": "35229dff9d24738c62b1e5ba6f20cd24283164b8af00e2f49a51530bb3cbd8c3",
+    "code/201_attempt5_xai_primary_analyze_q1_v1_1_6.py": "85c72495a9c7bfcf8100ea13f534e0ad398de6b0f60b072f711da05077081c59",
+    "code/202_attempt5_freeze_xai_primary_conclusions_v1_1_6.py": "9a1ad0debdc131b860a010a5fb0da8f2838a6fbf1d356292981ea22c3599e135",
+    "code/203_attempt5_xai_protected_confirmatory_v1_1_6.py": "8a2b46d2a471d253dd512b00f90ac947b5f4d2718833c2f2ae56a9f5b0b033b6",
+    "code/204_attempt5_xai_final_q1_v1_1_6.py": "c84d381c8615617c83f558954fd1c7ba95684ed7f3b3853a881a2eaef65ecd78",
+    "code/205_pack_attempt5_xai_evidence_v1_1_6.sh": "20502cd8da0afacb368373360e8a5c8cd1f125c2819229354215dfa413c825ab",
+    "code/attempt5_xai_common_v1_1_6.py": "e9d3d5f62c73b94ed2d831fc1a4a3414e0868f81aa4efc55036a2ca819a48f24",
+    "code/attempt5_xai_methods_v1_1_6.py": "cacef23392309c44ec039e6e8e7a1b82e40de03857277d7e776979cb5802580d"
+  },
+  "composite_xai_eligibility_contract": {
+    "D1_hard_decisions": "exact equality required",
+    "historical_probability_reproduction": "max_abs_delta <= 0.005",
+    "historical_split_and_MI700_lineage": "exact/no-fit preflight PASS",
+    "query_context_runtime_equivalence": "max_abs_delta <= 1e-6",
+    "seed101_fold1_original_runner_equivalence": "hash-bound 191E diagnostic required"
+  },
+  "created_local": "2026-09-01T21:41:47+06:00",
+  "diagnostic_observed_original_runner_max_abs_delta": 0.004334885627031312,
+  "diagnostic_original_runner_d1_hard_mismatch_count": 0,
+  "evidence_basis": [
+    "three fresh same-seed historical refits were exactly identical to one another",
+    "the exact original hash-locked Stage4B3D runner reproduced the same probability offset as the XAI reconstruction under today's historical overlay",
+    "original and XAI MI700 train/validation matrices were byte-identical",
+    "original and XAI TabPFN constructor snapshots matched",
+    "the observed original-runner offset passed the frozen 0.005 historical ceiling but could not satisfy the unsupported 1e-4 gate",
+    "D1 hard decisions remained exact in the diagnostics"
+  ],
+  "gate_direction": "RESTORED_TO_HISTORICALLY_LOCKED_CEILING_AFTER_PRE_RESULT_REPRO_DIAGNOSTIC",
+  "historical_fidelity_diagnostic_payload_sha256": "dad08898cf08ac8ab99d370be30dc1435742b79d52a66f9c2ab278398d221703",
+  "introduced_before_xai_results": true,
+  "original_runner_diagnostic_payload_sha256": "f4e6d39a28ab9299768bd92a87076109b5ef32a940f7b632e399bce866c7b138",
+  "parent_v1_1_5_amendment_payload_sha256": "ee849cc832552e0ac2b00261c8e912859a78be101169e197897eeab3d22617f0",
+  "prediction_context_numerical_tolerance": 1e-06,
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "retired_unsupported_probability_tolerance": 0.0001,
+  "reused_v1_1_5_nofit_preflight_payload_sha256": "e5e1a1c2c1b0271d31c6f483be34e49820c509c9ab328e84c24dec5523091fd5",
+  "scientific_estimand_changed": false,
+  "scientific_protocol_preserved": {
+    "centered_attribution": "unchanged",
+    "cohorts": "unchanged",
+    "donor_replacement": "unchanged",
+    "faithfulness": "unchanged",
+    "groups": "unchanged",
+    "permutation_shapley": "unchanged",
+    "protected_role": "confirmatory only after primary freeze",
+    "supergroups": "unchanged",
+    "support_reliability": "unchanged"
+  },
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "XAI_PRERESULT_HISTORICAL_REPRODUCTION_CONTRACT_CORRECTION_LOCKED_BEFORE_SCIENTIFIC_XAI_RESULTS",
+  "technical_execution_gate_changed": true,
+  "threshold_changed": false,
+  "version": "1.1.6"
+}

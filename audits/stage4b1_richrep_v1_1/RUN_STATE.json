@@ -1,0 +1,10 @@
+{
+  "completed_local": "2026-08-22T19:19:21+0600",
+  "durable_rows": 7121,
+  "elapsed_hms": "00:00:21",
+  "elapsed_seconds": 20.535,
+  "stage": "4B1",
+  "status": "PASS",
+  "total_rows": 7121,
+  "version": "1.1"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "CREATED_IMMUTABLE_MANIFEST",
+  "builder_revision": "1.7-final-two-backbone",
+  "environment_gate": "/home/mahin/BioB3P_Trust/audits/stage5a_sequence_peft_v1/STAGE5A_SEQUENCE_ENV_GATE.json",
+  "environment_gate_sha256": "c575db91c66fc60f2647842c2d2e23e27c8e95b5e68b3ff004b23e75315879c7",
+  "manifest": "/home/mahin/BioB3P_Trust/cache/stage5a_sequence_peft_v1/DEV_MANIFEST.csv",
+  "manifest_sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+  "max_length": 50,
+  "mean_length": 25.69007161915461,
+  "min_length": 5,
+  "neg_fasta": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN/data/final_model_split/train_neg_pool.fasta",
+  "neg_fasta_sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d",
+  "negative": 6780,
+  "pos_fasta": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN/data/final_model_split/train_pos.fasta",
+  "pos_fasta_sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd",
+  "positive": 341,
+  "protected_test_loaded": false,
+  "rows": 7121,
+  "scientific_backbones": [
+    "E2_150",
+    "E2_650"
+  ],
+  "scope_note": "Only train_pos.fasta and train_neg_pool.fasta are parsed. No protected-test file is opened by this script.",
+  "status": "PASS",
+  "technical_exclusions": {
+    "EC_300": {
+      "expected_hidden": 960,
+      "reason": "398 missing + 398 unexpected checkpoint keys under the tested HF-native EsmcForMaskedLM path; no lossless automatic mapping was demonstrated.",
+      "reconsideration_rule": "Only in a future separately versioned stage after an official/stable lossless loader is independently verified; never retroactively added to Stage 5A-1.",
+      "repo": "biohub/ESMC-300M",
+      "status": "TECHNICAL_NO_GO_PRE_RESULT"
+    }
+  },
+  "total_residues": 182939,
+  "unique_sequence_sha256": 7121
+}

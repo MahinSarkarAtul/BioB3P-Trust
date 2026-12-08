@@ -1,0 +1,88 @@
+{
+  "change_reason": "Pre-result literature-backed bounded depth factor: last4 versus last16; no other PEFT expansion",
+  "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+  "created_before_stage5a2_scientific_results": true,
+  "dev_manifest_sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+  "frozen_screen_lock_sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b",
+  "frozen_summary_sha256": "ef162a69edf00fc2e76e51a3a4d5c10aed70dbeda2bcc4e466f06ec2da5aa37f",
+  "name": "pre-lock scientific specification for full 2x2x2 PEFT factorial",
+  "protected_test_loaded": false,
+  "runner_sha256": "26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad",
+  "runtime_sha256": "4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494",
+  "scientific_protocol_changed_from_original_last4_plan": true,
+  "scientific_spec": {
+    "backbones": [
+      "E2_150",
+      "E2_650"
+    ],
+    "closed_choices": [
+      "no additional backbone",
+      "no LoRA rank outside {1,4}",
+      "no adaptation depth outside {last4,last16}",
+      "Q/K/V projections only",
+      "no QLoRA/DoRA/IA3/AdaLoRA",
+      "no ESM-C/ProtT5/Ankh in Stage 5A-2",
+      "no augmentation",
+      "no balanced sampler",
+      "no focal/Stable-MCC loss",
+      "no protected test"
+    ],
+    "confirmation_outer_evaluations": 10,
+    "confirmation_seeds": [
+      202,
+      303
+    ],
+    "depths": [
+      4,
+      16
+    ],
+    "design": "full_factorial_backbone_rank_depth",
+    "early_stopping": {
+      "calibration_fraction": 0.15,
+      "metric": "train-only calibration AUPRC",
+      "patience": 2
+    },
+    "epochs": 8,
+    "head": {
+      "dropout": 0.2,
+      "feature_selection": "Sparsemax hidden-channel gate trained only in the current model-training partition",
+      "hidden_head": 256,
+      "pooling": "masked_mean + gated_attention"
+    },
+    "inner_folds_for_threshold": 3,
+    "lora_alpha_rule": "2 * rank",
+    "lora_dropout": 0.05,
+    "loss": "weighted BCE only",
+    "lr": 0.0001,
+    "max_grad_norm": 1.0,
+    "optimizer": "AdamW",
+    "outer_folds": 5,
+    "ranks": [
+      1,
+      4
+    ],
+    "scheduler": "10% linear warmup then cosine decay with floor 0.05",
+    "screen_outer_evaluations": 40,
+    "screen_seed": 101,
+    "selection_rule": [
+      "mean MCC desc",
+      "mean AUPRC desc",
+      "mean AUROC desc",
+      "MCC SD asc",
+      "deterministic configuration key"
+    ],
+    "stage": "5A-2",
+    "target_modules": [
+      "Q",
+      "K",
+      "V"
+    ],
+    "threshold_grid_start": 0.05,
+    "threshold_grid_step": 0.0049999999999999975,
+    "threshold_grid_stop": 0.95,
+    "threshold_protocol": "3-fold inner OOF MCC on the current outer-training partition; outer validation untouched",
+    "weight_decay": 0.0001
+  },
+  "scientific_spec_sha256": "a780ec995db8b3f69c0fb618ac586e32a30961052b8d07317d8aca696a6372f7",
+  "stage": "5A-2"
+}

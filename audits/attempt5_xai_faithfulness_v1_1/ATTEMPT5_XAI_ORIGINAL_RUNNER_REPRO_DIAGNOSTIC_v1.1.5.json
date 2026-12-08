@@ -1,0 +1,92 @@
+{
+  "classification": "ORIGINAL_RUNNER_SAME_OFFSET_TODAY",
+  "constructor": {
+    "equal": true,
+    "original": {
+      "auto_scale_n_estimators": "UNAVAILABLE",
+      "average_before_softmax": "False",
+      "balance_probabilities": "False",
+      "device": "cuda",
+      "fit_mode": "low_memory",
+      "ignore_pretraining_limits": "False",
+      "inference_precision": "auto",
+      "memory_saving_mode": "True",
+      "model_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+      "n_estimators": "8",
+      "n_preprocessing_jobs": "1",
+      "random_state": "1677832841",
+      "softmax_temperature": "0.9"
+    },
+    "xai": {
+      "auto_scale_n_estimators": "UNAVAILABLE",
+      "average_before_softmax": "False",
+      "balance_probabilities": "False",
+      "device": "cuda",
+      "fit_mode": "low_memory",
+      "ignore_pretraining_limits": "False",
+      "inference_precision": "auto",
+      "memory_saving_mode": "True",
+      "model_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+      "n_estimators": "8",
+      "n_preprocessing_jobs": "1",
+      "random_state": "1677832841",
+      "softmax_temperature": "0.9"
+    }
+  },
+  "fold": 1,
+  "fusion_sha256": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+  "input_equivalence": {
+    "original_train_sha256": "90a12a62544f20e688dbf5f0ba7ee0d935b82deb0b5501b18f484d3192ec2e64",
+    "original_val_sha256": "2c83e895b3aab8290d1542bc4aef177c29145144553edba34d9d15a8f41d2890",
+    "selected_indices_exact": true,
+    "train_array_exact": true,
+    "train_max_abs_delta": 0.0,
+    "val_array_exact": true,
+    "val_max_abs_delta": 0.0,
+    "xai_train_sha256": "90a12a62544f20e688dbf5f0ba7ee0d935b82deb0b5501b18f484d3192ec2e64",
+    "xai_val_sha256": "2c83e895b3aab8290d1542bc4aef177c29145144553edba34d9d15a8f41d2890"
+  },
+  "interpretation": "The exact original Stage4B3D source, with byte-identical MI700 matrices and the same constructor state, reproduces the same systematic offset under today's reconstructed 7.1.1 overlay. This points to historical runtime/dependency reconstruction rather than an XAI wrapper bug. Do not change T4/D1; audit the full historical dependency environment before deciding the technical XAI fidelity gate.",
+  "mi_seed": 1626889661,
+  "model_seed": 1677832841,
+  "original_runner_vs_authoritative": {
+    "d1_hard_mismatch_count": 0,
+    "max_abs_delta": 0.004334885627031312,
+    "mean_abs_delta": 0.00014234304070158584,
+    "parent_0_005_pass": true,
+    "peak_cuda_mb": 5201.21240234375,
+    "strict_1e_4_pass": false,
+    "threshold_hex": "0x1.69e9620000000p-5"
+  },
+  "payload_sha256": "f4e6d39a28ab9299768bd92a87076109b5ef32a940f7b632e399bce866c7b138",
+  "predictor_threshold_calibration_changed": false,
+  "prior_191d": {
+    "max_abs_delta_fit1": 0.004334885627031312,
+    "payload_sha256": "dad08898cf08ac8ab99d370be30dc1435742b79d52a66f9c2ab278398d221703"
+  },
+  "protected_benchmark_accessed": false,
+  "runner32_sha256": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+  "runtime": {
+    "packages": {
+      "einops": "0.8.2",
+      "huggingface-hub": "1.28.0",
+      "joblib": "1.5.2",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "pydantic": "2.10.3",
+      "pydantic-settings": "2.15.0",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "7.1.1",
+      "tabpfn-common-utils": "0.2.23",
+      "threadpoolctl": "3.6.0",
+      "torch": "2.7.0+cu128"
+    },
+    "python": "3.10.19",
+    "pythonpath": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1:/home/mahin/BioB3P_Trust/code"
+  },
+  "scientific_xai_outputs_written": false,
+  "seed": 101,
+  "status": "DIAGNOSTIC_COMPLETE",
+  "version": "191E.1"
+}

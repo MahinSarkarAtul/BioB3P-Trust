@@ -1,0 +1,243 @@
+{
+  "classification": "COMPACT_FIXED_CONTEXT_ELIGIBLE",
+  "created_local": "2026-09-02T11:52:18+06:00",
+  "diagnostic_payload_sha256": "602bb7e2468377a96fb85f2c83933d73695e47c32882d005dd1e5f654e80d82d",
+  "elapsed_seconds": 775.1893699169159,
+  "execution_contract": {
+    "causal_claims_allowed": false,
+    "compact_context_effect_direction_and_rank_bridge_required": true,
+    "compact_context_eligible": true,
+    "compact_context_exact_d1_decision_concordance_required": true,
+    "compact_context_probability_invariance_required": false,
+    "context_drift_reported_not_hidden": true,
+    "fallback_if_compact_not_eligible": "use official full-fold context; do not loosen a tolerance",
+    "official_prediction_context": "intact full outer-validation fold",
+    "primary_xai_value_function_context": "fixed fold-specific primary-XAI cohort; sorted row order; baseline and every perturbation evaluated in that same declared context"
+  },
+  "parent_amendment_payload_sha256": "8cbd10d6eff8fca067db90dda24f3994897bc0f360ac00d302318c20fc044dc0",
+  "protected_benchmark_accessed": false,
+  "scientific_diagnostic_semantics": "IDENTICAL_TO_v1.1.7__ENGINEERING_RESUME_ONLY",
+  "scientific_xai_outputs_written": false,
+  "stage": "ATTEMPT5_XAI_FIXED_CONTEXT_BRIDGE_DIAGNOSTIC",
+  "status": "PASS",
+  "steps": {
+    "fixed_context_bridge": {
+      "cache": {
+        "relative_path": "audits/attempt5_xai_faithfulness_v1_1/fixed_context_bridge_v1_1_7_1_cache/step2_fixed_context.npz",
+        "sha256": "3be015c3bc7357eae12fff527687617822b1953910fc485b5ad4bba4abaefa9f"
+      },
+      "d1_agreement_n": 144,
+      "d1_mismatch_n": 0,
+      "d1_total_n": 144,
+      "max_abs_probability_delta": 0.0,
+      "mean_abs_probability_delta": 0.0,
+      "median_abs_probability_delta": 0.0,
+      "official_context": "intact full outer-validation fold",
+      "spearman_probability_rank": 1.0,
+      "status": "PASS",
+      "threshold_full_precision": 0.04417866840958595,
+      "threshold_hex": "0x1.69e9620000000p-5",
+      "xai_context": "all frozen primary-XAI rows belonging to the fold, sorted by row_index",
+      "xai_rows": 144
+    },
+    "fixed_context_repeat": {
+      "max_abs_delta": 0.0,
+      "status": "PASS"
+    },
+    "historical_reconstruction": {
+      "meta": {
+        "active_xai_historical_probability_tolerance": 0.005,
+        "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+        "d1_threshold_candidate_count": 4653,
+        "d1_threshold_full_precision": 0.04417866840958595,
+        "d1_threshold_hex": "0x1.69e9620000000p-5",
+        "exact_d1_hard_decisions_required": true,
+        "fidelity_grade": "HISTORICAL_LOCK_PLUS_EXACT_D1_FIDELITY_PASS",
+        "hard_decision_agreement_n": 1425,
+        "historical_execution_lock_sha256": "8d059d6fcc75aaddcb451d42581fdb2b43bfb137f276793ecd700afaf5db8324",
+        "historical_final_npz_arrays": [
+          "classifier_sample_local_indices",
+          "outer_pred_labels",
+          "outer_probabilities",
+          "outer_val_indices",
+          "selected_source_indices"
+        ],
+        "historical_mi_seed": 1626889661,
+        "historical_model_seed": 1677832841,
+        "max_abs_probability_delta": 0.004334885627031312,
+        "mean_abs_probability_delta": 0.00014234304070158584,
+        "mi700_reconstructed": true,
+        "mi_seed": 1626889661,
+        "model_seed": 1677832841,
+        "outer_fold": 1,
+        "outer_train_hash": "0f6d43fd8a6c120297f5bed79de33617616b573c63b1154aa3c735259cf7ced5",
+        "outer_train_rows": 5696,
+        "outer_val_hash": "f4475f8c146b7581fce55fad8bc48b7dc799f882ad7ce2c2bb6cc1943436dfdd",
+        "outer_val_rows": 1425,
+        "parent_locked_probability_tolerance": 0.005,
+        "retired_unsupported_pre_result_tolerance": 0.0001,
+        "runtime_lineage": "historical_stage4b3c_d_tabpfn_7.1.1",
+        "saved_final_vs_authoritative_oof_max_abs_delta": 1.1102230246251565e-16,
+        "seed": 101,
+        "selected_source_indices_sha256": "a949ec5333f08141dff83f9eb0570fce93d150b10df9814e54028dd0d04bfaf3",
+        "tabpfn_distribution": "7.1.1",
+        "training_row_policy": "historical_full_distribution_original_order_no_permutation",
+        "validation_prediction_policy": "intact full outer fold",
+        "variance_kept": 2121
+      },
+      "note": "model reconstructed each process start; not pickled",
+      "status": "PASS"
+    },
+    "intervention_effect_bridge": {
+      "aggregate_effect_sign_agreement_n": 16,
+      "aggregate_effect_sign_total_n": 16,
+      "aggregate_effect_spearman": 1.0,
+      "compact_route_predeclared_requirements": {
+        "exact_d1_concordance": true,
+        "intervention_repeat_exact": true,
+        "probe_effect_sign_agreement_fraction": 1.0,
+        "probe_effect_spearman_min": 0.9,
+        "same_context_repeat_exact": true
+      },
+      "families": {
+        "CTDD": {
+          "compact_context_effects": [
+            0.1368921399116516,
+            -0.012906014919281006,
+            -0.009601293131709099,
+            0.011876881122589111,
+            0.565399706363678,
+            0.1619550585746765,
+            -0.024188332259655,
+            0.6640553623437881
+          ],
+          "effect_max_abs_difference": 0.0,
+          "effect_sign_agreement_n": 8,
+          "effect_sign_total_n": 8,
+          "full_context_effects": [
+            0.1368921399116516,
+            -0.012906014919281006,
+            -0.009601293131709099,
+            0.011876881122589111,
+            0.565399706363678,
+            0.1619550585746765,
+            -0.024188332259655,
+            0.6640553623437881
+          ],
+          "same_fixed_context_intervention_repeat_max_abs_delta": 0.0,
+          "selected_features": 178
+        },
+        "ESM2": {
+          "compact_context_effects": [
+            0.7814531624317169,
+            -0.018380600959062576,
+            -0.007826803252100945,
+            0.6075375825166702,
+            0.708466112613678,
+            0.2044355273246765,
+            -0.05923894792795181,
+            0.5925759524106979
+          ],
+          "effect_max_abs_difference": 0.0,
+          "effect_sign_agreement_n": 8,
+          "effect_sign_total_n": 8,
+          "full_context_effects": [
+            0.7814531624317169,
+            -0.018380600959062576,
+            -0.007826803252100945,
+            0.6075375825166702,
+            0.708466112613678,
+            0.2044355273246765,
+            -0.05923894792795181,
+            0.5925759524106979
+          ],
+          "same_fixed_context_intervention_repeat_max_abs_delta": 0.0,
+          "selected_features": 396
+        }
+      },
+      "status": "PASS_CHARACTERIZED"
+    },
+    "intervention_family__CTDD": {
+      "result": {
+        "compact_context_effects": [
+          0.1368921399116516,
+          -0.012906014919281006,
+          -0.009601293131709099,
+          0.011876881122589111,
+          0.565399706363678,
+          0.1619550585746765,
+          -0.024188332259655,
+          0.6640553623437881
+        ],
+        "effect_max_abs_difference": 0.0,
+        "effect_sign_agreement_n": 8,
+        "effect_sign_total_n": 8,
+        "full_context_effects": [
+          0.1368921399116516,
+          -0.012906014919281006,
+          -0.009601293131709099,
+          0.011876881122589111,
+          0.565399706363678,
+          0.1619550585746765,
+          -0.024188332259655,
+          0.6640553623437881
+        ],
+        "same_fixed_context_intervention_repeat_max_abs_delta": 0.0,
+        "selected_features": 178
+      },
+      "status": "COMPLETE"
+    },
+    "intervention_family__ESM2": {
+      "result": {
+        "compact_context_effects": [
+          0.7814531624317169,
+          -0.018380600959062576,
+          -0.007826803252100945,
+          0.6075375825166702,
+          0.708466112613678,
+          0.2044355273246765,
+          -0.05923894792795181,
+          0.5925759524106979
+        ],
+        "effect_max_abs_difference": 0.0,
+        "effect_sign_agreement_n": 8,
+        "effect_sign_total_n": 8,
+        "full_context_effects": [
+          0.7814531624317169,
+          -0.018380600959062576,
+          -0.007826803252100945,
+          0.6075375825166702,
+          0.708466112613678,
+          0.2044355273246765,
+          -0.05923894792795181,
+          0.5925759524106979
+        ],
+        "same_fixed_context_intervention_repeat_max_abs_delta": 0.0,
+        "selected_features": 396
+      },
+      "status": "COMPLETE"
+    },
+    "probe_context_characterization": {
+      "cache": {
+        "relative_path": "audits/attempt5_xai_faithfulness_v1_1/fixed_context_bridge_v1_1_7_1_cache/step4_probe_context.npz",
+        "sha256": "48d5d058c4cd7d66eceb0e01af9c16019f67d63cc3371fe4c12652043d366cd9"
+      },
+      "fixed_context_vs_probe_subset_max_abs_delta": 0.0022870898246765137,
+      "probe_rows": [
+        9,
+        500,
+        10,
+        18,
+        21,
+        23,
+        24,
+        26
+      ],
+      "probe_subset_vs_reversed_max_abs_delta": 0.0,
+      "probe_subset_vs_singletons_max_abs_delta": 0.00048828125,
+      "status": "PASS_CHARACTERIZED"
+    }
+  },
+  "updated_local": "2026-09-02T12:05:13+06:00",
+  "version": "1.1.7.1"
+}

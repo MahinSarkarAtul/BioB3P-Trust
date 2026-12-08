@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "five_seed_feature_frequency": "results/stage4b3d_t4_5seed_v1/TABLE_STAGE4B3D_T4_5SEED_FEATURE_FREQUENCY.csv",
+    "five_seed_oof_predictions": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv",
+    "five_seed_outer_metrics": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OUTER_METRICS.csv",
+    "five_seed_pooled_oof_by_seed": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_POOLED_OOF_BY_SEED.csv",
+    "five_seed_summary": "results/stage4b3d_t4_5seed_v1/TABLE_STAGE4B3D_T4_5SEED_SUMMARY.csv",
+    "new_oof_predictions": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_NEW_OOF_PREDICTIONS.csv",
+    "new_outer_metrics": "results/stage4b3d_t4_5seed_v1/STAGE4B3D_NEW_OUTER_METRICS.csv"
+  },
+  "combined_oof_records": 35605,
+  "combined_outer_records": 25,
+  "completed_local": "2026-08-24T22:12:17+06:00",
+  "confirmation_seeds": [
+    404,
+    505
+  ],
+  "execution_lock_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e",
+  "expected_new_oof_records": 14242,
+  "expected_new_outer_records": 10,
+  "historical_seeds": [
+    101,
+    202,
+    303
+  ],
+  "observed_new_oof_records": 14242,
+  "observed_new_outer_records": 10,
+  "protected_test_loaded": false,
+  "stage": "4B3D",
+  "status": "PASS",
+  "survivor": {
+    "id": "T4",
+    "k": 700,
+    "representation": "Fusion2121",
+    "sampling": "full"
+  },
+  "tabpfn_distribution": "7.1.1",
+  "tabpfn_model_version": "v2.6",
+  "version": "1.0"
+}

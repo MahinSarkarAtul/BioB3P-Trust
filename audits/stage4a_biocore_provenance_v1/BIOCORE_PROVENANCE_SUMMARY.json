@@ -1,0 +1,51 @@
+{
+  "audit_version": "1.0",
+  "timestamp_local": "2026-08-22T18:15:20+0600",
+  "files_scanned": 57,
+  "candidate_files": 7,
+  "top_candidates": [
+    {
+      "path": "code/13_biocore_provenance_audit_v1.py",
+      "sha256": "d6c1043976b55b9024637ce13361c1c1059bd90d256b7a1b4ba54e1c78cb9b26",
+      "hit_count": 13,
+      "terms": "charge_at_pH;isoelectric_point;ProteinAnalysis;molecular_weight;gravy;aromatic_fraction;hydrophobic_fraction;polar_fraction;positive_fraction;negative_fraction;proline_fraction;glycine_fraction;charge_density"
+    },
+    {
+      "path": "code/05_stage0_1_physchem_baselines.py",
+      "sha256": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+      "hit_count": 11,
+      "terms": "charge_at_pH;isoelectric_point;ProteinAnalysis;molecular_weight;gravy;aromatic_fraction;hydrophobic_fraction;polar_fraction;proline_fraction;glycine_fraction;charge_density"
+    },
+    {
+      "path": "protocols/BIOCORE_FEATURE_SPEC_v1.0.yaml",
+      "sha256": "a645d318ac9e5ecffb962f2025d217a0ef937858ca8cca053dd6aa880d87682e",
+      "hit_count": 11,
+      "terms": "isoelectric_point;molecular_weight;gravy;aromatic_fraction;hydrophobic_fraction;polar_fraction;positive_fraction;negative_fraction;proline_fraction;glycine_fraction;charge_density"
+    },
+    {
+      "path": "code/07_stage2b_meanpool_physchem_fusion.py",
+      "sha256": "c80c98690ae950b3a3a83728ec09d08cf95ed2ade9a2cfa353d07deb1d30055a",
+      "hit_count": 9,
+      "terms": "isoelectric_point;molecular_weight;gravy;aromatic_fraction;hydrophobic_fraction;polar_fraction;proline_fraction;glycine_fraction;charge_density"
+    },
+    {
+      "path": "results/phase1/baseline_summary.json",
+      "sha256": "43a2e10bde9a50fabd0a37d866fc53e36f5f52163e02824fd640278a32049ef0",
+      "hit_count": 9,
+      "terms": "isoelectric_point;molecular_weight;gravy;aromatic_fraction;hydrophobic_fraction;polar_fraction;proline_fraction;glycine_fraction;charge_density"
+    },
+    {
+      "path": "protocols/BASELINE_PROTOCOL_v1.0.md",
+      "sha256": "9f0c1ebd44f10640a12136902972be3949f7e51dcbb0d05af7554a78c92727bb",
+      "hit_count": 1,
+      "terms": "gravy"
+    },
+    {
+      "path": "protocols/DATA_PROCESSING_PROTOCOL_v1.0.md",
+      "sha256": "24c8be66c07a91a2754c9b8b8b2dc8da27c44cf9945f2693f1bb6795fb6f92f4",
+      "hit_count": 1,
+      "terms": "gravy"
+    }
+  ],
+  "decision_rule": "Do not create a new BioCore implementation until the prior implementation is identified or an explicit documented migration is approved."
+}

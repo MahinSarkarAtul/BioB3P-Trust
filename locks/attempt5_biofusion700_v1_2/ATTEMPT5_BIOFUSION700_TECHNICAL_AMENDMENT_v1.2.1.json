@@ -1,0 +1,27 @@
+{
+  "amendment_payload_sha256": "fac580fecb44144c7bc2eef3b64a89de75fddee9f2ccaa1233e43c372491ef97",
+  "new_runner_path": "code/65_attempt5_biofusion700_matched_v1_2_1.py",
+  "new_runner_sha256": "b58ceee917a9944ee930482e1c2f4618dc9a4a33e75c7900b36c72c2aa286d37",
+  "parent_runner_path": "code/65_attempt5_biofusion700_matched_v1_2.py",
+  "parent_runner_sha256": "03601f33fbb6deb3e9987b1303fec34d29f2cef74d05e403f3e76971d4838e22",
+  "protected_benchmark_accessed": false,
+  "reason": "Resume-only metadata restoration bug: persisted BIOFUSION_STATE.npz completion flags/probabilities survived, but v1.2 reset in-memory metadata on restart, causing KeyError('M0') when an outer branch had already completed.",
+  "recovery_rule": "Restore selector provenance from the hash-matched BIOFUSION_STATE.json metadata. If metadata is absent/stale, deterministically recompute only the fold-local selector indices; do not fit TabPFN and do not alter persisted predictions.",
+  "scientific_change": false,
+  "scientific_invariants_preserved": [
+    "same v1.2 scientific lock and checkpoint fingerprint",
+    "same seeds and outer/inner splits",
+    "same M0 MI700 and M1 BioCore13+MI687 representations",
+    "same TabPFN V2.6 checkpoint and 8-estimator configuration",
+    "same deterministic row mixing",
+    "same target-prior threshold policy",
+    "completed FOLD_FINAL results reused unchanged",
+    "persisted partial probabilities reused unchanged"
+  ],
+  "scientific_lock_file_sha256": "05e80fd061b4eb006d1b37491249dc67756c624b929342b78ca69eecd5e6827d",
+  "scientific_lock_path": "locks/attempt5_biofusion700_v1_2/ATTEMPT5_BIOFUSION700_LOCK_v1.2.json",
+  "scientific_lock_payload_sha256": "f94a257cbeb5fa56c3bab3cd7b3dd33c2fe455bc4ba7c47ea7f9d0484c0dd94c",
+  "stage": "attempt5_biofusion700_matched_v1_2",
+  "status": "TECHNICAL_RESUME_HOTFIX",
+  "technical_amendment_version": "1.2.1"
+}

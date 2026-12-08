@@ -1,0 +1,283 @@
+{
+  "base_learners": {
+    "ExtraTrees": {
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 300,
+      "n_jobs": 1
+    },
+    "LR": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 5000,
+      "penalty": "l2",
+      "solver": "liblinear"
+    },
+    "RBF_SVM": {
+      "C": 1.0,
+      "cache_size_MiB": 2048,
+      "class_weight": "balanced",
+      "gamma": "scale",
+      "kernel": "rbf",
+      "probability": true
+    },
+    "hyperparameter_search": false,
+    "preprocessing": [
+      "constant-zero imputation",
+      "zero-variance removal",
+      "StandardScaler for LR/SVM only"
+    ],
+    "training_row_order": "deterministically permuted within every fit"
+  },
+  "branches": {
+    "P0": "immutable historical T4 probabilities + exact promoted Phase-1 D1 fold threshold",
+    "P1": "cross-fitted biological-view probability representation + sparse meta-expert",
+    "P2": "T4 + P1 sparse cross-fitted late stack"
+  },
+  "code_sha256": {
+    "code/50_attempt5_lock_bioview_expert_repr_v1.py": "883f6496c02eaed4cd69962228b03cd754512f10b8ff240c4801f2fb8debc968",
+    "code/51_attempt5_bioview_expert_repr_v1.py": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+    "code/52_attempt5_bioview_q1_tables_figures_v1.py": "b7d103acaece90b7a4dfbd6fe2c2a83ef7d23ea19a487aa8b3834d32b5f064e2",
+    "code/53_pack_attempt5_bioview_evidence.sh": "da63ae9bf2fefc34251b3247e3b3c442b2dd21aacab9d5e41d4f8a1d73d06f4a"
+  },
+  "created_local": "2026-08-26T18:41:14+06:00",
+  "cross_fitting": {
+    "base_training_feature_rule": "every training-row expert probability must be out-of-fold for that row",
+    "inner_folds": 3,
+    "meta_threshold_rule": "P1 and P2 thresholds selected from meta-cross-fitted outer-training probabilities only",
+    "outer_folds": 5,
+    "outer_validation_rule": "untouched until all base/meta fits and threshold selection for the fold are complete",
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ]
+  },
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "name": "B-PRIMARY development",
+    "negative": 6780,
+    "positive": 341,
+    "protected_benchmark_allowed": false,
+    "rows": 7121
+  },
+  "decision_policy": {
+    "candidate_thresholds": "unique inner/meta-OOF score boundaries plus an all-negative boundary",
+    "objective": "target-prior MCC reconstructed from sensitivity/specificity",
+    "target_positive_prior": 0.5,
+    "tie_break": [
+      "higher target-prior MCC",
+      "closer to 0.5",
+      "lower threshold"
+    ]
+  },
+  "forbidden": [
+    "protected 85+85 prediction or label access",
+    "new descriptor-family search after seeing Phase-2 results",
+    "base/meta hyperparameter tuning",
+    "undersampling, SMOTE, ADASYN or augmentation in this phase",
+    "new PLM, PEFT or GNN training",
+    "threshold tuning on outer validation or protected benchmark",
+    "partial-run promotion decisions"
+  ],
+  "input_artifact_sha256": {
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9",
+    "code/05_stage0_1_physchem_baselines.py": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+    "locks/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_DECISION_LOCK_v1.0.json": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36",
+    "results/phase1/b_primary_train_features.csv": "1be9d8bfc9250daa4e399996e0d4762830cfe9d14ba7c76e2d8d977c4b8800b8",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "lock_payload_sha256": "06e4355750fb1257f9a29d91f07d8126f9a1f71aaf93d8dd51552b0661b3ba0b",
+  "meta_learner": {
+    "C": 1.0,
+    "P1_input": "36 cross-fitted biological-view probabilities",
+    "P2_input": [
+      "historical T4 probability",
+      "P1 probability"
+    ],
+    "class_weight": "balanced",
+    "hyperparameter_search": false,
+    "l1_ratio": 0.5,
+    "max_iter": 20000,
+    "solver": "saga",
+    "tol": 1e-05,
+    "type": "elastic-net logistic regression"
+  },
+  "parent_phase": {
+    "audit_sha256": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "decision_required": "PROMOTE_D1_TARGET_PRIOR_POLICY",
+    "lock_sha256": "8b78022007a3978ab416c6d2c88a7805ae92539aabda520f46ec1ac8bf2f39c4",
+    "name": "Attempt-5 Phase 1 target-prior decision alignment",
+    "target_positive_prior": 0.5
+  },
+  "promotion_rule": {
+    "consistency": "P2 target-prior MCC wins >=15/25 matched outer folds and >=4/5 seed-level pooled OOF evaluations",
+    "no_adaptive_reopening": true,
+    "primary": "mean paired P2-P0 target-prior MCC > 0",
+    "ranking_guardrail": "at least one of mean AUROC or target-prior AUPRC improves; neither may decrease by >0.002"
+  },
+  "reporting": {
+    "calibration_reference": [
+      "overall Brier",
+      "positive Brier",
+      "negative Brier",
+      "class-balanced Brier"
+    ],
+    "figure_standard": "600-dpi PNG plus vector PDF and SVG; bold legible labels/ticks/annotations",
+    "primary": [
+      "target-prior MCC",
+      "AUROC",
+      "target-prior AUPRC"
+    ],
+    "secondary": [
+      "source MCC",
+      "source AUPRC",
+      "balanced accuracy",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "F1"
+    ],
+    "uncertainty_note": "25 repeated outer folds reuse the same peptides; fold mean\u00b1SD are descriptive, not independent-sample inferential confidence intervals"
+  },
+  "resume_policy": {
+    "first_signal": "safe pause after current sklearn fit is durably checkpointed",
+    "per_channel_atomic_state": true,
+    "per_fold_final_checkpoint": true,
+    "per_inner_fit_checkpoint": true,
+    "per_outer_fit_checkpoint": true,
+    "second_signal": "emergency hard interrupt; current fit may repeat"
+  },
+  "runner_sha256": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "status": "LOCKED_BEFORE_BIOVIEW_RESULTS",
+  "t4_state_json_sha256": {
+    "seed_0101_fold_01": "d95ae9857ed3e48bc1701c93ab4515f331af4fc5808446fc4392f1a82502e61f",
+    "seed_0101_fold_02": "0073c49a1819ad6894ea7839843d048bcc70a68947c9f4cbfd29680f044fc5f1",
+    "seed_0101_fold_03": "e9824e879362cbc053afa4d89718a6819fbd0265cdf03c1c197f0d0673bbb899",
+    "seed_0101_fold_04": "f4b54bf6b6b53bfc73295b3c5a65ffba77bc92b9fb3e071f540724da06df9f61",
+    "seed_0101_fold_05": "53839eb89568f292e31ab2303c010e456c883a484e49e5216f407d853a80c16c",
+    "seed_0202_fold_01": "bd96804a150cc21cca9e28d26d3efc0f9a64ce627302d75ea9e9e17f988d2729",
+    "seed_0202_fold_02": "1a3fdacf07229553acf7045350d8037171cc95c471476310b54d7b299401c1dc",
+    "seed_0202_fold_03": "cd3d7a1ab6e6bd402ec4c43293835314aa1df110c914d9b774669f3578f1c700",
+    "seed_0202_fold_04": "3f83566142cd2a1896b2f8458bfb722c3d36375cc607895a9a346beac57ddd01",
+    "seed_0202_fold_05": "3af2601c69bca801de31dd72e12a9a49fc3c7e1342c1fb16f9fa82621468fc69",
+    "seed_0303_fold_01": "73872804f1531c8b50ecf751efc56953808207d8427908a28a5e3be62515503f",
+    "seed_0303_fold_02": "5de91d47b24511ab022ecd70d01e195fbb3e826cc6a878ef97189b7c2be7f451",
+    "seed_0303_fold_03": "73d396b63498849333316f90ba85bb1643b5565c8cf6ec725c366cb1e01a4893",
+    "seed_0303_fold_04": "b608568477f5fd7c1a9e7f42cbbdb89545e2f3361917d0dddb5a72b83479d4d5",
+    "seed_0303_fold_05": "f1ae456260af49b43dc46f97ebb256199049b5ea92740d8e46928fc756fde9e1",
+    "seed_0404_fold_01": "38659b074fac22246e9cabc058205a66beae2b6c93d32d979ff8177146282e15",
+    "seed_0404_fold_02": "b2ee353aa8260826b5ad031370b1bb006b7619aac61889c5d63924671005827a",
+    "seed_0404_fold_03": "65fc8857b609c70e3388c6fa8cc801ed6977dfe34d508d800f2368503b9f7eed",
+    "seed_0404_fold_04": "c30e465f9db9be3372e2f49f86af213c2576a1ec3ca0ee659fba1691f9e9b27e",
+    "seed_0404_fold_05": "09932058d5fbc5b3d87767864eafc59bcff0347096973ef7a6902395a11bf366",
+    "seed_0505_fold_01": "7b3f48a692238fc183f529b40a37b8c8f6b7ce304f392d982e9fc42b48e63322",
+    "seed_0505_fold_02": "599642ecdf87369ff0f53e35686db0f8cce95e55b9b4a34a49bb7cce9b6b61cf",
+    "seed_0505_fold_03": "8c39ae42e503414af1a5121ee28d4a9dd9deb2460188f2b9a36d9feaa40fd9a8",
+    "seed_0505_fold_04": "b02f4466b6f0ba2faec27481571126591f95869418e0a9167452fd5589b46e7c",
+    "seed_0505_fold_05": "44bc76b6356f174cafe828c11c545e760322b3c0c1e5c7db5a39141ad0e97c9d"
+  },
+  "t4_state_sha256": {
+    "seed_0101_fold_01": "1ed72df8488377a0ca204c1ea965e25afa0598d97dc71d4b343aa656ff9c891f",
+    "seed_0101_fold_02": "b9679d7d5e6e46f6537206405e0e2708431c88f2a0d6dc18fbe3f2ffc29ad41d",
+    "seed_0101_fold_03": "0d7d01b4dab724d70b29ded94fa0fab142a23da0cf6bd824bc8eee839698812e",
+    "seed_0101_fold_04": "da3be8a7b2b9ef6a1b1e9d0d811cff42e171b2be0c00e0b469d5d37835e03063",
+    "seed_0101_fold_05": "a12f020868747e009aa5c2f96fe72fd949e972b3efaf66213f7e4d5ecc90e242",
+    "seed_0202_fold_01": "20d5039cf099f86ed8229cc908b5a551625f7df652aa1a9c479d9239909a297b",
+    "seed_0202_fold_02": "8fb3d1b17f69f5295423a52ae54b6d0cb450eee1b1dac2c38e01bcb4a7ee345d",
+    "seed_0202_fold_03": "9e5ddbc6a5ed7b46d265f40bda1c08631f8555ecfdefd8922643fc1479515521",
+    "seed_0202_fold_04": "56bffdc7b675c11ea1f1ec126125a95190fbaf10a695d886e4a516003bc0ee97",
+    "seed_0202_fold_05": "cdbbc5bcb73008b76390b5ec26f5242902b6d4ad3d8f43bbd26ec716a792514e",
+    "seed_0303_fold_01": "e5c932d84df19e52ca6a499e862a205ac6c16b0e6c944e8ab3024b7ecfb3c71a",
+    "seed_0303_fold_02": "838629c9f72b878a237cee3b4d619b45e26c6d7baec02134a89c257c0b43dccb",
+    "seed_0303_fold_03": "870dc5fc54a7e4b4c676769372c83555887c5839d3a60898206ffb5f92615aa2",
+    "seed_0303_fold_04": "7b3320ab739c1dbee33d12c9e9d02faf0ca893f09d2d2b10fafe9e227ebccb12",
+    "seed_0303_fold_05": "2d5038d1587732ff58fe92accb130e4477a3902a9666af21797420b24dd2f5a0",
+    "seed_0404_fold_01": "87c7068a55817f21fe85f232d24b9c2cb8d6779bcdb08232afe1748866720b99",
+    "seed_0404_fold_02": "5f8b95dfd9c57cab5841e8d51227c7f544a35e6f2eebb3e5536a5978e441489f",
+    "seed_0404_fold_03": "c937ca62d04ca4ecf2307fabe1b8dcb55f70ef5fbc9d61808a750afc2b6105ff",
+    "seed_0404_fold_04": "62a971212f9f01c6668c3167d018f548973fba8946dc9510f7a787cc5bf029a0",
+    "seed_0404_fold_05": "91cba6bebec9c804dc8697d05f64291df2a93ea65b634ef475ffc17e67dca780",
+    "seed_0505_fold_01": "2955b30f8db6855849d4c95d643c6f04cc37181a70e92c3da189bb04a5eb862c",
+    "seed_0505_fold_02": "575ed69404e4b821831d1073c62dce9dd5b0749ea3a9484ff48aa0c55733b2b4",
+    "seed_0505_fold_03": "f1646601d35002a644a7fb3d5dd2cf6dd033ef70a43f94821e1fb0f7d8f363ea",
+    "seed_0505_fold_04": "113ba3c6ab24e6e95586efcec46a3160273d1a810c2f192e1d039535a0115d87",
+    "seed_0505_fold_05": "cc20b76589102da38b5f374768fa9b32ee54a917123938fe1239bf84d49893c7"
+  },
+  "version": "1.0.0",
+  "views": {
+    "BioCore13": [
+      "length",
+      "molecular_weight",
+      "net_charge_pH7_4",
+      "charge_density_pH7_4",
+      "isoelectric_point",
+      "gravy",
+      "aromatic_fraction",
+      "hydrophobic_fraction",
+      "polar_fraction",
+      "positive_residue_fraction",
+      "negative_residue_fraction",
+      "proline_fraction",
+      "glycine_fraction"
+    ],
+    "RichRep_family_blocks": [
+      [
+        "AAC",
+        20
+      ],
+      [
+        "DPC",
+        400
+      ],
+      [
+        "CTDC",
+        39
+      ],
+      [
+        "CTDT",
+        39
+      ],
+      [
+        "CTDD",
+        195
+      ],
+      [
+        "PAAC",
+        23
+      ],
+      [
+        "QSOrder",
+        46
+      ],
+      [
+        "APAAC",
+        26
+      ],
+      [
+        "GAAC",
+        5
+      ],
+      [
+        "Moran",
+        24
+      ],
+      [
+        "Geary",
+        24
+      ]
+    ],
+    "missing_faculty_descriptors": "deferred; this phase tests the probability-representation concept using already-validated views",
+    "total_probability_channels": 36,
+    "total_views": 12
+  }
+}

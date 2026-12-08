@@ -1,0 +1,59 @@
+{
+  "attempts": [
+    {
+      "checkpoint_roundtrip": "PASS",
+      "effective_batch_size": 32,
+      "elapsed_seconds_for_updates": 1.2510755062103271,
+      "grad_accum": 4,
+      "micro_batch": 8,
+      "n_target_modules": 48,
+      "optimizer_updates": 2,
+      "peak_cuda_allocated_mib": 1789.1845703125,
+      "peak_nvidia_smi_mib": 2130.0,
+      "selected_layers": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "status": "PASS",
+      "total_parameters": 652602647,
+      "trainable_parameters": 1561986
+    }
+  ],
+  "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+  "label_dependent_operations": false,
+  "pilot_type": "label-blind worst-case technical feasibility",
+  "preflight_audit_sha256": "8fc3d130a01ee3156cc6e7936ef0dc4bbe06347453b8c961751988518c28642e",
+  "prelock_spec_sha256": "67cc659b90c41bb09c963a4aca43f332274697d103af6597fb099fee3b66655b",
+  "protected_test_loaded": false,
+  "runner_sha256": "26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad",
+  "runtime_sha256": "4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494",
+  "scientific_spec_sha256": "a780ec995db8b3f69c0fb618ac586e32a30961052b8d07317d8aca696a6372f7",
+  "selected_engineering_config": {
+    "effective_batch_size": 32,
+    "eval_batch_size": 16,
+    "grad_accum": 4,
+    "micro_batch": 8
+  },
+  "selection_rule": "largest feasible predeclared microbatch while preserving effective batch size 32",
+  "status": "PASS",
+  "true_labels_used": false,
+  "worst_case_branch": {
+    "backbone": "E2_650",
+    "depth": 16,
+    "rank": 4
+  }
+}

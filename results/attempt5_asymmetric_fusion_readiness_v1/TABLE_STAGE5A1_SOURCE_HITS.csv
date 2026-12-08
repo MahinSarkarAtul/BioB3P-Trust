@@ -1,0 +1,209 @@
+path,sha256,line,text
+code/39_stage5a_logic_selftest_v1.py,b15f3d01eda01f11411af007343c8e62e7843448c332a204c14bedf9e8143b83,16,# Threshold objective sanity.
+code/39_stage5a_logic_selftest_v1.py,b15f3d01eda01f11411af007343c8e62e7843448c332a204c14bedf9e8143b83,17,"y=np.array([0,0,0,1,1,1]); p=np.array([.05,.2,.4,.6,.8,.95]); t,m=choose_threshold_mcc(y,p)"
+code/39_stage5a_logic_selftest_v1.py,b15f3d01eda01f11411af007343c8e62e7843448c332a204c14bedf9e8143b83,19,print('PASS threshold optimizer')
+code/39_stage5a_logic_selftest_v1.py,b15f3d01eda01f11411af007343c8e62e7843448c332a204c14bedf9e8143b83,64,"report={'status':'PASS','tests':['threshold optimizer','outer split integrity','Sparsemax feature selection','masked pooling','ESM2 QKV discovery','ESMC QKV discovery','protected-test lexical guard'],'protected_test_loaded':False}"
+code/42p_stage5a_residue_cache_vram_pilot_v1.py,cca63438647d0b72307296f6aa8028e56388a26dae3ad73cc50d0df29b695fba,81,"'note':'Pilot performs backbone inference only. It creates no BBBP predictions, thresholds, model-selection result, or protected-test access.'}"
+code/43_stage5a_lock_frozen_screen_v1.py,238706fa44b6bd17bddc5629137e92813ef98c74e41c8748f92a34240e669cb9,28,"'inner_folds':INNER_FOLDS,'threshold_grid':THRESH_GRID.tolist(),"
+code/43_stage5a_lock_frozen_screen_v1.py,238706fa44b6bd17bddc5629137e92813ef98c74e41c8748f92a34240e669cb9,31,"**FROZEN_HEAD_CONFIG,"
+code/43_stage5a_lock_frozen_screen_v1.py,238706fa44b6bd17bddc5629137e92813ef98c74e41c8748f92a34240e669cb9,35,"'threshold':'inner-OOF MCC, grid 0.05..0.95 step 0.005',"
+code/43_stage5a_lock_frozen_screen_v1.py,238706fa44b6bd17bddc5629137e92813ef98c74e41c8748f92a34240e669cb9,47,"print('Outer/inner     :',OUTER_FOLDS,'/',INNER_FOLDS)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,136,"oofs.append({'backbone':d['backbone'],'seed':d['seed'],'fold':d['fold'],'row_index':int(rid),'label':int(y),'prob':float(p),'pred':int(pred),'threshold':d['threshold']})"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,139,"write_csv(RESULTS/'STAGE5A1_FROZEN_OOF_PREDICTIONS.csv',oofs)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,175,stores={b:RaggedEmbeddingStore(CACHE/f'cache_{b.lower()}') for b in args.backbones}
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,182,print('Threshold         : 3-fold inner OOF MCC')
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,208,"store=stores[b]; inner=StratifiedKFold(n_splits=INNER_FOLDS,shuffle=True,random_state=seed*100+fold)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,209,"inner_prob=np.zeros(len(tr),dtype=float); inner_seen=np.zeros(len(tr),dtype=bool)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,211,inner_meta=[]
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,212,"for ik,(itr_rel,iva_rel) in enumerate(inner.split(np.zeros(len(tr)),y[tr]),1):"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,214,"print(f'    inner {ik}/{INNER_FOLDS}: fit={len(itr)} val={len(iva)}',flush=True)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,215,"st,meta,gate=fit_head(store,y,itr,seed+fold*1000+ik*17,task_ck/f'inner{ik}',stop,**FROZEN_HEAD_CONFIG)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,218,"ids,p=predict_head(store,y,iva,st,FROZEN_HEAD_CONFIG['dropout'],FROZEN_HEAD_CONFIG['hidden_head'])"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,220,"for rid,pr in zip(ids,p): inner_prob[pos[int(rid)]]=pr; inner_seen[pos[int(rid)]]=True"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,221,inner_meta.append(meta)
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,223,if not inner_seen.all(): raise RuntimeError('Incomplete inner OOF threshold predictions')
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,224,"threshold,inner_mcc=choose_threshold_mcc(y[tr],inner_prob)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,225,"print(f'    threshold={threshold:.3f} inner-OOF-MCC={inner_mcc:.4f}',flush=True)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,226,"st,outer_meta,gate=fit_head(store,y,tr,seed+fold*1000+999,task_ck/'outer',stop,**FROZEN_HEAD_CONFIG)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,229,"ids,p=predict_head(store,y,va,st,FROZEN_HEAD_CONFIG['dropout'],FROZEN_HEAD_CONFIG['hidden_head'])"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,232,"met=binary_metrics(yy,pp,threshold)"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,236,"'n_train':len(tr),'n_val':len(va),'hidden_size':store.hidden,'threshold':threshold,'inner_oof_mcc':inner_mcc,"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,241,pred=(pp>=threshold).astype(np.int8)
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,242,"np.savez_compressed(npz,row_index=va.astype(np.int64),y=yy.astype(np.int8),prob=pp.astype(np.float32),pred=pred,gate=gate.astype(np.float32))"
+code/44_stage5a_frozen_screen_v1.py,7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4,259,"for metric in ['mcc','auprc','auroc','balanced_accuracy','sensitivity','specificity','precision','f1','brier','threshold','gate_nonzero_channels','peak_cuda_allocated_mib','elapsed_seconds']:"
+code/45_stage5a_lock_peft_finalists_v1.py,f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e,89,"scientific_artifacts = list(PEFT_TASK_DIR.glob(""*.json"")) + list(PEFT_INNER_DIR.glob(""**/THRESHOLD.json""))"
+code/45_stage5a_lock_peft_finalists_v1.py,f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e,189,"""winner_rule"": SCIENTIFIC_SPEC[""selection_rule""],"
+code/45_stage5a_lock_peft_finalists_v1.py,f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e,190,"""threshold_protocol"": SCIENTIFIC_SPEC[""threshold_protocol""],"
+code/45_stage5a_lock_peft_finalists_v1.py,f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e,203,"print(""Threshold      : 3-fold inner OOF MCC within each outer-training partition"")"
+code/45_stage5a_lock_peft_finalists_v1.py,f2abbd920f3e06478686c85648cfd4d74651eaaa556cf68b5bd4b1bff83c2e6e,204,"print(""Confirmation   : one winner × seeds 202/303 × 5 folds = 10 outer evaluations"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,706,"def _inner_dir(mode: str, outer_seed: int, outer_fold: int, backbone: str, rank: int, depth: int) -> Path:"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,707,"return PEFT_INNER_DIR / f""{mode}_seed{outer_seed}_fold{outer_fold}_{backbone}_r{rank}_d{depth}"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,710,def inner_oof_threshold(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,729,"idir = _inner_dir(mode, outer_seed, outer_fold, backbone, rank, depth)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,731,"threshold_json = idir / ""THRESHOLD.json"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,732,"threshold_npz = idir / ""INNER_OOF.npz"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,734,threshold_signature = canonical_json_sha256(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,745,"""inner_folds"": int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,750,if threshold_json.exists() or threshold_npz.exists():
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,751,if not (threshold_json.exists() and threshold_npz.exists()):
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,752,"raise RuntimeError(f""Incomplete inner-OOF threshold artifact pair in {idir}"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,753,d = read_json(threshold_json)
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,754,"if d.get(""threshold_signature"") != threshold_signature or d.get(""execution_lock_sha256"") != execution_lock_sha:"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,755,"raise RuntimeError(f""Stale/incompatible inner threshold artifact: {threshold_json}"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,756,z = np.load(threshold_npz)
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,758,"raise RuntimeError(""Cached inner OOF does not cover each outer-training row exactly once"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,759,"return float(d[""threshold""]), float(d[""inner_oof_mcc""]), d"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,761,inner = StratifiedKFold(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,762,"n_splits=int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,767,"for inner_fold, (itr_rel, iva_rel) in enumerate("
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,768,"inner.split(np.zeros(len(outer_train_idx)), y[outer_train_idx]), 1"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,772,"inner_json = idir / f""INNER{inner_fold}.json"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,773,"inner_npz = idir / f""INNER{inner_fold}.npz"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,774,inner_sig = canonical_json_sha256(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,776,"""threshold_signature"": threshold_signature,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,777,"""inner_fold"": inner_fold,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,782,if inner_json.exists() or inner_npz.exists():
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,783,if not (inner_json.exists() and inner_npz.exists()):
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,784,"raise RuntimeError(f""Incomplete cached inner fold artifact: inner={inner_fold}"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,785,jj = read_json(inner_json)
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,786,"if jj.get(""inner_signature"") != inner_sig:"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,787,"raise RuntimeError(f""Stale inner-fold cache: {inner_json}"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,788,zz = np.load(inner_npz)
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,791,"print(f""        INNER {inner_fold}/3 REUSE"", flush=True)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,797,"derive_seed(outer_seed, outer_fold, inner_fold, 4141),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,799,"fit_seed = derive_seed(outer_seed, outer_fold, inner_fold, 5151)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,800,"ck = PEFT_CKPT_DIR / idir.name / f""inner{inner_fold}"""
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,802,"f""        INNER {inner_fold}/3 START fit={len(fit_idx)} cal={len(cal_idx)} val={len(iva)}"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,817,"role=f""{mode}:outer{outer_fold}:inner{inner_fold}"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,830,"np.savez_compressed(inner_npz, row_index=iva.astype(np.int64), y=y[iva].astype(np.int8), prob=pp)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,832,"inner_json,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,834,"""inner_signature"": inner_sig,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,836,"""inner_fold"": inner_fold,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,854,"raise RuntimeError(""Inner OOF construction failed exact one-time coverage of outer-training rows"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,857,"raise RuntimeError(""Inner OOF row identity mismatch"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,860,"threshold, inner_mcc = choose_threshold_mcc(y[all_idx], all_prob)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,861,np.savez_compressed(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,862,"threshold_npz,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,868,"""threshold_signature"": threshold_signature,"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,870,"""threshold"": float(threshold),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,871,"""inner_oof_mcc"": float(inner_mcc),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,873,"""inner_folds"": int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,876,"atomic_json(threshold_json, obj)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,877,"print(f""        INNER OOF THRESHOLD={threshold:.3f} MCC={inner_mcc:.4f}"", flush=True)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,878,"return float(threshold), float(inner_mcc), obj"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,931,threshold_info = inner_oof_threshold(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,947,if threshold_info is None:
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,949,"threshold, inner_mcc, threshold_audit = threshold_info"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,981,"met = binary_metrics(y[va], pp, threshold)"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,982,pred = (pp >= threshold).astype(np.int8)
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1003,"""threshold_source"": ""3-fold inner OOF MCC"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1004,"""inner_oof_mcc"": float(inner_mcc),"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1020,np.savez_compressed(
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1033,"f""threshold={threshold:.3f} best_epoch={fit['best_epoch']} CUDA={fit['peak_cuda_allocated_mib']:.0f} MiB"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1072,"""threshold"": d[""threshold""],"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1110,"""threshold"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1111,"""inner_oof_mcc"","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1727,"f""{len(requested)-len(pending)} reusable. Each new outer evaluation uses 3 inner threshold fits + 1 outer fit."","
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1808,"""winner_rule"": SCIENTIFIC_SPEC[""selection_rule""],"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1810,"""winner"": {"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1829,"print(""Winner       :"", obj[""winner""])"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1866,"print(""Threshold       : 3-fold inner OOF MCC inside each outer-training partition"")"
+code/46_stage5a_peft_gate_v1.py,26885a31446824bd9c7502a4059ba0b1cbc19826ba0e26253f89df02db71f0ad,1881,"win = c[""winner""]"
+code/47_stage5a_q1_tables_figures_v1.py,f71b15c5cdd3ebeb6eaac381a50ee7bb105946c6e72c6093d8d2a9044b95b762,90,"frozen_oof = RESULTS / ""STAGE5A1_FROZEN_OOF_PREDICTIONS.csv"""
+code/47_stage5a_q1_tables_figures_v1.py,f71b15c5cdd3ebeb6eaac381a50ee7bb105946c6e72c6093d8d2a9044b95b762,210,"""Threshold"": f""{float(r['threshold_mean']):.3f} ± {float(r['threshold_sd']):.3f}"","
+code/47_stage5a_q1_tables_figures_v1.py,f71b15c5cdd3ebeb6eaac381a50ee7bb105946c6e72c6093d8d2a9044b95b762,248,# Only outer-fit histories are plotted; inner-threshold fit histories are audit artifacts.
+code/47_stage5a_q1_tables_figures_v1.py,f71b15c5cdd3ebeb6eaac381a50ee7bb105946c6e72c6093d8d2a9044b95b762,303,"""5. Stage 5A-2 threshold selection is three-fold inner OOF MCC within each outer-training partition; outer validation is untouched.\n"""
+code/48_stage5a2_close_early_v1_1.py,06010585dc46647f8ab24759358a2760f05b4ad8429a3d545136ea3fc877e207,78,inner_artifacts = hash_scientific_artifacts(rt.STAGE5A2_INNER_DIR)
+code/48_stage5a2_close_early_v1_1.py,06010585dc46647f8ab24759358a2760f05b4ad8429a3d545136ea3fc877e207,133,"""It must never be reported as a completed factorial or used to select a PEFT winner."""
+code/48_stage5a2_close_early_v1_1.py,06010585dc46647f8ab24759358a2760f05b4ad8429a3d545136ea3fc877e207,144,"""inner_scientific_artifacts"": inner_artifacts,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,25,"choose_threshold_mcc,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,72,"np.savez_compressed(f, **arrays)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,445,"def _inner_dir(outer_seed, outer_fold, backbone):"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,446,"return INNER_DIR / f""seed{outer_seed}_fold{outer_fold}_{backbone}"""
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,449,"def inner_oof_threshold(*, outer_seed, outer_fold, backbone, outer_train_idx, rows, y, stop, execution_lock_sha):"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,451,"idir = _inner_dir(outer_seed, outer_fold, backbone); idir.mkdir(parents=True, exist_ok=True)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,452,"threshold_json = idir / ""THRESHOLD.json""; threshold_npz = idir / ""INNER_OOF.npz"""
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,453,"repair_orphan_pair(threshold_json, threshold_npz, ""inner-threshold pair"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,455,threshold_signature = canonical_json_sha256({
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,459,"""inner_folds"": int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]),"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,462,if threshold_json.exists():
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,463,d = read_json(threshold_json); z = np.load(threshold_npz)
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,464,"if d.get(""threshold_signature"") != threshold_signature or d.get(""execution_lock_sha256"") != execution_lock_sha:"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,465,"raise RuntimeError(f""Stale threshold artifact: {threshold_json}"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,468,"raise RuntimeError(""Cached inner OOF coverage mismatch"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,470,"raise RuntimeError(""Cached inner OOF row identity mismatch"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,471,"print(""        INNER OOF THRESHOLD REUSE"", flush=True)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,472,"return float(d[""threshold""]), float(d[""inner_oof_mcc""]), d"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,474,inner = StratifiedKFold(
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,475,"n_splits=int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]), shuffle=True,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,479,"for inner_fold, (itr_rel, iva_rel) in enumerate(inner.split(np.zeros(len(outer_train_idx)), y[outer_train_idx]), 1):"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,481,"inner_json = idir / f""INNER{inner_fold}.json""; inner_npz = idir / f""INNER{inner_fold}.npz"""
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,482,"repair_orphan_pair(inner_json, inner_npz, f""inner-fold-{inner_fold} pair"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,483,inner_sig = canonical_json_sha256({
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,484,"""threshold_signature"": threshold_signature, ""inner_fold"": int(inner_fold),"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,487,if inner_json.exists():
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,488,jj = read_json(inner_json); zz = np.load(inner_npz)
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,489,"if jj.get(""inner_signature"") != inner_sig or jj.get(""execution_lock_sha256"") != execution_lock_sha:"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,490,"raise RuntimeError(f""Stale inner-fold artifact: {inner_json}"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,493,"raise RuntimeError(f""Cached inner-fold row order/identity mismatch: fold {inner_fold}"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,495,"print(f""        INNER {inner_fold}/3 REUSE"", flush=True)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,498,"fit_idx, cal_idx = split_fit_cal(itr, y, derive_seed(outer_seed, outer_fold, inner_fold, 4141))"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,499,"fit_seed = derive_seed(outer_seed, outer_fold, inner_fold, 5151)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,500,"ck = CKPT_DIR / idir.name / f""inner{inner_fold}"""
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,501,"print(f""        INNER {inner_fold}/3 START fit={len(fit_idx)} cal={len(cal_idx)} val={len(iva)}"", flush=True)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,505,"role=f""outer{outer_fold}:inner{inner_fold}"","
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,513,"raise RuntimeError(f""Inner prediction row-order mismatch: fold {inner_fold}"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,515,"atomic_npz(inner_npz, row_index=iva.astype(np.int64), y=y[iva].astype(np.int8), prob=pp)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,516,"atomic_json(inner_json, {"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,517,"""inner_signature"": inner_sig, ""execution_lock_sha256"": execution_lock_sha,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,518,"""inner_fold"": int(inner_fold), ""n_fit"": int(len(fit_idx)), ""n_cal"": int(len(cal_idx)),"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,529,"raise RuntimeError(""Inner OOF failed exact one-time outer-training coverage"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,531,"raise RuntimeError(""Inner OOF outer-training row identity mismatch"")"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,533,"threshold, inner_mcc = choose_threshold_mcc(y[all_idx], all_prob)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,534,"atomic_npz(threshold_npz, row_index=all_idx.astype(np.int64), y=y[all_idx].astype(np.int8), prob=all_prob.astype(np.float32))"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,536,"""threshold_signature"": threshold_signature, ""execution_lock_sha256"": execution_lock_sha,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,537,"""threshold"": float(threshold), ""inner_oof_mcc"": float(inner_mcc), ""n_oof"": int(len(all_idx)),"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,538,"""inner_folds"": int(SCIENTIFIC_SPEC[""inner_folds_for_threshold""]), ""protected_test_loaded"": False,"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,540,"atomic_json(threshold_json, obj)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,541,"print(f""        INNER OOF THRESHOLD={threshold:.3f} MCC={inner_mcc:.4f}"", flush=True)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,542,"return float(threshold), float(inner_mcc), obj"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,574,threshold_info = inner_oof_threshold(
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,578,"if threshold_info is None or stop.stop: return ""PAUSE"""
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,579,"threshold, inner_mcc, _ = threshold_info"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,595,"pp = p.astype(float); met = binary_metrics(y[va], pp, threshold)"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,596,pred = (pp >= threshold).astype(np.int8)
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,603,"""threshold_source"": ""3-fold inner OOF MCC"", ""inner_oof_mcc"": float(inner_mcc),"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,626,"f""threshold={threshold:.3f} best_epoch={fit['best_epoch']} CUDA={fit['peak_cuda_allocated_mib']:.0f} MiB"","
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,647,"""tp"", ""tn"", ""fp"", ""fn"", ""threshold"", ""inner_oof_mcc"", ""best_cal_auprc"", ""best_epoch"","
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,663,"for metric in [""mcc"", ""auprc"", ""auroc"", ""sensitivity"", ""specificity"", ""brier"", ""threshold"", ""best_epoch""]:"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,772,"pre_result_artifacts = list(TASK_DIR.glob(""*.json"")) + list(TASK_DIR.glob(""*.npz"")) + list(INNER_DIR.glob(""**/THRESHOLD.json""))"
+code/49_stage5a3_exact_nolora_control_v1_1.py,736307280146765593a9f1fb509aea3f1ff98ba69d1423da71361b9d23095957,969,"f""{len(requested)-len(pending)} reusable. Each new outer evaluation uses 3 inner fits + 1 outer fit."","
+code/50_stage5a3_lock_exact_nolora_control_v1_1.py,1c880f35bee991e6b385b80a24b9aebdf0751f5a89336813a116319137b351df,27,"premature = list(rt.TASK_DIR.glob(""*.json"")) + list(rt.TASK_DIR.glob(""*.npz"")) + list(rt.INNER_DIR.glob(""**/THRESHOLD.json""))"
+code/50_stage5a3_lock_exact_nolora_control_v1_1.py,1c880f35bee991e6b385b80a24b9aebdf0751f5a89336813a116319137b351df,107,"print(""Protocol           : exact Stage5A2-v1.1 live model/head/loss/splits/early-stop/threshold, LoRA absent"")"
+code/51_stage5a3_protocol_attribution_report_v1_1.py,b73842fc00acbd39ca30d7a5693451f121f3230c8916d44ba5d8ccb8e9a7e962,58,"hv, cv = fnum(h, ""threshold""), fnum(r, ""threshold"")"
+code/51_stage5a3_protocol_attribution_report_v1_1.py,b73842fc00acbd39ca30d7a5693451f121f3230c8916d44ba5d8ccb8e9a7e962,60,"row[""historical_threshold""] = hv; row[""exact_nolora_threshold""] = cv; row[""delta_threshold""] = cv - hv"
+code/51_stage5a3_protocol_attribution_report_v1_1.py,b73842fc00acbd39ca30d7a5693451f121f3230c8916d44ba5d8ccb8e9a7e962,69,"for m in core_metrics + optional_metrics + [""threshold""]:"
+code/51_stage5a3_protocol_attribution_report_v1_1.py,b73842fc00acbd39ca30d7a5693451f121f3230c8916d44ba5d8ccb8e9a7e962,112,"for m in core_metrics + optional_metrics + [""threshold""]:"
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,42,"""inner_folds_for_threshold"": 3,"
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,68,"""threshold_protocol"": ""3-fold inner OOF MCC on the current outer-training partition; outer validation untouched"","
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,109,"INNER_DIR = DIAG_ROOT / ""inner_oof"""
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,120,"STAGE5A1_OOF = RESULTS / ""STAGE5A1_FROZEN_OOF_PREDICTIONS.csv"""
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,124,"STAGE5A2_INNER_DIR = RESULTS / ""peft_inner_oof_v1_1"""
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,128,"for p in [AUDITS, LOCKS, DIAG_ROOT, TASK_DIR, CKPT_DIR, INNER_DIR]:"
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,157,"torch.save(obj, tmp)"
+code/stage5a3_exact_control_runtime_v1_1.py,459f99f1e356e9ff1d6247980c3c76587c36eaa9c6f96154b2a0c70c06a54b94,321,"required = {""backbone"", ""seed"", ""fold"", ""mcc"", ""auprc"", ""auroc"", ""sensitivity"", ""specificity"", ""threshold""}"
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,55,INNER_FOLDS = 3
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,59,FROZEN_HEAD_CONFIG = {
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,125,"torch.save(obj, tmp)"
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,236,"def binary_metrics(y: np.ndarray, p: np.ndarray, threshold: float) -> Dict[str, float]:"
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,239,pred = (p >= threshold).astype(int)
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,257,"""threshold"": float(threshold),"
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,261,"def choose_threshold_mcc(y: np.ndarray, p: np.ndarray) -> Tuple[float, float]:"
+code/stage5a_common_v1.py,5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59,549,class RaggedEmbeddingStore:
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,51,"""inner_folds_for_threshold"": 3,"
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,52,"""threshold_protocol"": ""3-fold inner OOF MCC on the current outer-training partition; outer validation untouched"","
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,53,"""threshold_grid_start"": float(THRESH_GRID[0]),"
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,54,"""threshold_grid_stop"": float(THRESH_GRID[-1]),"
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,55,"""threshold_grid_step"": float(THRESH_GRID[1] - THRESH_GRID[0]),"
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,132,"PEFT_INNER_DIR = RESULTS / ""peft_inner_oof_v1_1"""
+code/stage5a_peft_runtime_v1_1.py,4a892675276d084ca17d9efdfc955fdea082d4bb47b6130e4b77fc8c3fd01494,321,"for p in [PEFT_TASK_DIR, PEFT_CKPT_DIR, PEFT_INNER_DIR, AUDITS, LOCKS]:"

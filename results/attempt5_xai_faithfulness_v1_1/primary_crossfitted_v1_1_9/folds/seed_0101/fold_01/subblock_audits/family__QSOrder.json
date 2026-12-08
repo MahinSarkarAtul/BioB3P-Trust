@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "QSOrder",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__QSOrder.csv",
+  "data_sha256": "6d65db3f298e8304f7a516ec557624a96232d06a53befd8c18939065f7c115cf",
+  "elapsed_seconds": 38.025344133377075,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "7e503b9da9bc3257efd3c2839611a95259699750aa10cabd69a4a4867f7eba89",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "94dce72e05180f5239b5ce80f864b33c52f3c46b994b2c8010764c47d7f87c8d",
+  "version": "1.1.9"
+}

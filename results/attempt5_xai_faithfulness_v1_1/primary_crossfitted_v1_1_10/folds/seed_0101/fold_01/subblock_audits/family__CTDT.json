@@ -1,0 +1,22 @@
+{
+  "block": "family",
+  "block_key": "CTDT",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/family__CTDT.csv",
+  "data_sha256": "27b1ce19f5a4cbc605bbdb554342c38328fa716d12eb25dd7857bcef12454601",
+  "elapsed_seconds": 0.0,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "3fafa3925cf2e045bfab95a3a5d76ae8bde1dd4ba1363b8078d3b8e2e4dc28c1",
+  "migrated_from_v1_1_9": true,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "source_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/family__CTDT.json",
+  "source_audit_sha256": "f39cfbebf887a200a8db653fce25eff949056a77456b6bb53fb7d33df1fbfeda",
+  "source_data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__CTDT.csv",
+  "source_data_sha256": "8256fe40ccc1732b3b070b9ff3e92736d30cc36d473758fc1dec45f0c8a3c307",
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "43df34111a40e66cb99b69d88a33c1a2d613949b65e59fc7155d1aa3505319cb",
+  "version": "1.1.10"
+}

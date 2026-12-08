@@ -1,0 +1,82 @@
+{
+  "preflight_version": "1.0",
+  "timestamp_local": "2026-08-22T18:15:20+0600",
+  "package_name_detected": null,
+  "package_version_detected": null,
+  "commands": {
+    "iFeatureOmegaCLI": null,
+    "ifeatureomega": null,
+    "iFeatureOmega": null
+  },
+  "b_primary_train_counts": {
+    "train_pos": 341,
+    "train_neg_pool": 6780
+  },
+  "reported_target_families": [
+    "AAC",
+    "DPC",
+    "CTDC",
+    "CTDT",
+    "CTDD",
+    "PAAC",
+    "QSOrder",
+    "APAAC",
+    "GAAC",
+    "Moran",
+    "Geary"
+  ],
+  "repository_text_evidence": {
+    "AAC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "DPC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "CTDC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "CTDT": [
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "CTDD": [
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "PAAC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "QSOrder": [
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "APAAC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "GAAC": [
+      "data/final_model_split/split_manifest.csv",
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "Moran": [
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ],
+    "Geary": [
+      "predict_peptide.py",
+      "train_peptide_final.py"
+    ]
+  },
+  "protected_test_feature_extraction_performed": false,
+  "next_rule": "Do not install or run descriptor extraction until Stage 4A audit confirms the intended tool/version/API and the prior BioCore provenance is locked."
+}

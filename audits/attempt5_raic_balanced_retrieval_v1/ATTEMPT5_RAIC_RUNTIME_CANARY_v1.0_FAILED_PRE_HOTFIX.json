@@ -1,0 +1,40 @@
+{
+  "batch_size": 24,
+  "batched_seconds": 17.96216792299998,
+  "completed_local": "2026-08-31T18:24:54+06:00",
+  "equivalence_gate_pass": false,
+  "equivalence_tolerance": 5e-06,
+  "fit_metadata": {
+    "batch_size": 24,
+    "model_seed": 228416353,
+    "params": {
+      "auto_scale_n_estimators": "False",
+      "average_before_softmax": "False",
+      "balance_probabilities": "False",
+      "device": "cuda",
+      "factory": "TabPFNClassifier.create_default_for_version(ModelVersion.V2_6)",
+      "fit_mode": "low_memory",
+      "ignore_pretraining_limits": "True",
+      "inference_precision": "autocast",
+      "memory_saving_mode": "auto",
+      "model_path": "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt",
+      "n_estimators": "8",
+      "n_preprocessing_jobs": "1",
+      "random_state": "228416353",
+      "softmax_temperature": "0.9"
+    }
+  },
+  "individual_check_n": 8,
+  "individual_seconds": 5.307942161999961,
+  "max_abs_difference_batched_vs_individual": 0.0019841045141220093,
+  "mean_abs_difference": 0.00024801306426525116,
+  "peak_cuda_allocated_gib": 1.8759393692016602,
+  "protected_benchmark_accessed": false,
+  "protocol_lock_payload_sha256": "3814dcee7cbb1d4931ba71b110e27cf234963d97832130924caefb868d4c97ef",
+  "query_n": 24,
+  "scientific_performance_evaluated": false,
+  "stage": "attempt5_raic_balanced_retrieval_v1",
+  "status": "FAIL",
+  "summary_payload_sha256": "e2f8074ba3a7dc59d6ae84721d7c6ff75932717d471599e7721dbe0cdc0c115d",
+  "version": "1.0.0"
+}

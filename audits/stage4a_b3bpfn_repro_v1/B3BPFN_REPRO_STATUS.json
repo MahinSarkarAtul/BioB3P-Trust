@@ -1,0 +1,178 @@
+{
+  "audit_version": "1.0",
+  "timestamp_local": "2026-08-22T18:15:20+0600",
+  "repository": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN",
+  "file_count": 23,
+  "installed_package_versions_current_environment": {
+    "tabpfn": null,
+    "iFeatureOmegaCLI": null,
+    "transformers": null,
+    "torch": "2.7.0+cu128",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "numpy": null,
+    "pandas": "2.3.3"
+  },
+  "released_model_or_preprocessing_artifact_candidates": [
+    {
+      "relative_path": "data/final_model_split/split_summary.json",
+      "size_bytes": 1741,
+      "suffix": ".json",
+      "sha256": "48a1ed2a675c02f6c4779b816b2b6face0d68bad8e58693291ad3def30ec7f83"
+    },
+    {
+      "relative_path": "data/final_model_split/test_neg.fasta",
+      "size_bytes": 5891,
+      "suffix": ".fasta",
+      "sha256": "691bdc0eddc17e35c4dd6c108e74d060b8463e9affbbfb309308592f056e8fc3"
+    },
+    {
+      "relative_path": "data/final_model_split/fit_train_neg_undersampled.fasta",
+      "size_bytes": 119911,
+      "suffix": ".fasta",
+      "sha256": "b00087067232cac707c9e29c59c8410728d0fa3c25e200586cd27bee6ebf1c42"
+    },
+    {
+      "relative_path": "data/final_model_split/train_pos.fasta",
+      "size_bytes": 19613,
+      "suffix": ".fasta",
+      "sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+    },
+    {
+      "relative_path": "data/final_model_split/fit_train_pos.fasta",
+      "size_bytes": 19613,
+      "suffix": ".fasta",
+      "sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+    },
+    {
+      "relative_path": "data/final_model_split/split_manifest.csv",
+      "size_bytes": 710965,
+      "suffix": ".csv",
+      "sha256": "80cbda8a3ab4c40ce27768a2af7dd80e1749c5993ffb17f5256be49baa4b0196"
+    },
+    {
+      "relative_path": "data/final_model_split/test_pos.fasta",
+      "size_bytes": 4720,
+      "suffix": ".fasta",
+      "sha256": "52162062a84d7e11f636d7e7fd8fad8e3073d2159da7d62705565465707e2a6b"
+    },
+    {
+      "relative_path": "data/final_model_split/fit_train_mixed_order.fasta",
+      "size_bytes": 169107,
+      "suffix": ".fasta",
+      "sha256": "2963d40640890ad7cbe81395e625cabc0e8fe2f91d460791f8fa9cc1f4975674"
+    },
+    {
+      "relative_path": "data/final_model_split/README.md",
+      "size_bytes": 860,
+      "suffix": ".md",
+      "sha256": "21dae81407f619fc206b1b0587ed33e15f7a919ca904ac3bf649bf3927aee837"
+    },
+    {
+      "relative_path": "data/final_model_split/train_neg_pool.fasta",
+      "size_bytes": 473610,
+      "suffix": ".fasta",
+      "sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d"
+    },
+    {
+      "relative_path": "models/standard_scaler.pkl",
+      "size_bytes": 51503,
+      "suffix": ".pkl",
+      "sha256": "fd1d9414e9debe330fbac128f99cc69f04cb16bc15997bbba29f3076eaf711c1"
+    },
+    {
+      "relative_path": "models/optimal_threshold.txt",
+      "size_bytes": 19,
+      "suffix": ".txt",
+      "sha256": "8ae74855a6bad58e67fedc1a61df4e674d297b3b77bce55aa6db78431306a034"
+    },
+    {
+      "relative_path": "models/kbest_selector.pkl",
+      "size_bytes": 17435,
+      "suffix": ".pkl",
+      "sha256": "a3d42a75fb9abf406ba1aee78825ccf537f69b2a8bb05bd6100cf23cec7bc744"
+    },
+    {
+      "relative_path": "models/tabpfn_classifier.pkl",
+      "size_bytes": 134,
+      "suffix": ".pkl",
+      "sha256": "3ce100221a92cdc1be2c08ebd2487887b2bb8d62b8f45bee9f94ed22530b84c8"
+    },
+    {
+      "relative_path": "models/variance_selector.pkl",
+      "size_bytes": 17359,
+      "suffix": ".pkl",
+      "sha256": "e57fcf9d1d73a256cab800c5333a3f700d9c6b37854eb40a2943682ea8b31437"
+    }
+  ],
+  "fasta_counts": {
+    "all_positive.fasta": [
+      {
+        "path": "data/all_positive.fasta",
+        "records": 426,
+        "sha256": "6b247b766f9e253ed8a9b907c2dc672baa899548523e31f26988646ee91e6667"
+      }
+    ],
+    "all_negative.fasta": [
+      {
+        "path": "data/all_negative.fasta",
+        "records": 6865,
+        "sha256": "6a6baf1b54ca46a3d3e3e89d6dbff878923733e1138ca30e959c01f2d9072ece"
+      }
+    ],
+    "train_pos.fasta": [
+      {
+        "path": "data/final_model_split/train_pos.fasta",
+        "records": 341,
+        "sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+      }
+    ],
+    "train_neg_pool.fasta": [
+      {
+        "path": "data/final_model_split/train_neg_pool.fasta",
+        "records": 6780,
+        "sha256": "02cf0fd34c8a6710d4b78c2a6d838b30eb89b761fec0523f97e11186a56b6e4d"
+      }
+    ],
+    "fit_train_pos.fasta": [
+      {
+        "path": "data/final_model_split/fit_train_pos.fasta",
+        "records": 341,
+        "sha256": "4c9170e24ad25fb2cb01a59299137bca5a96030f6460b01a264ba475991020cd"
+      }
+    ],
+    "fit_train_neg_undersampled.fasta": [
+      {
+        "path": "data/final_model_split/fit_train_neg_undersampled.fasta",
+        "records": 1705,
+        "sha256": "b00087067232cac707c9e29c59c8410728d0fa3c25e200586cd27bee6ebf1c42"
+      }
+    ],
+    "fit_train_mixed_order.fasta": [
+      {
+        "path": "data/final_model_split/fit_train_mixed_order.fasta",
+        "records": 2046,
+        "sha256": "2963d40640890ad7cbe81395e625cabc0e8fe2f91d460791f8fa9cc1f4975674"
+      }
+    ],
+    "test_pos.fasta": [
+      {
+        "path": "data/final_model_split/test_pos.fasta",
+        "records": 85,
+        "sha256": "52162062a84d7e11f636d7e7fd8fad8e3073d2159da7d62705565465707e2a6b"
+      }
+    ],
+    "test_neg.fasta": [
+      {
+        "path": "data/final_model_split/test_neg.fasta",
+        "records": 85,
+        "sha256": "691bdc0eddc17e35c4dd6c108e74d060b8463e9affbbfb309308592f056e8fc3"
+      }
+    ]
+  },
+  "important_warning": "Current environment versions are NOT evidence of versions used by B3BPFN. This audit records released evidence; exact reproduction status must be assigned conservatively.",
+  "reproduction_labels": {
+    "exact_artifact_reproduction": "Use only if released preprocessing/model artifacts can be executed/verified with adequately recovered software.",
+    "paper_faithful_algorithmic_reproduction": "Use if the published algorithm is reimplemented but exact historical environment/checkpoint cannot be established."
+  }
+}

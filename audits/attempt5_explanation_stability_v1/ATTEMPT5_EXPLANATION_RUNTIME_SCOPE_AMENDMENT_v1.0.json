@@ -1,0 +1,44 @@
+{
+  "amendment_payload_sha256": "c1715fc274da1022aedbf2f8ac9b22d7c53541edee6d2354307e8f60d97eb57e",
+  "amendment_version": "1.0.0",
+  "challenge_predictions_used": false,
+  "created_local": "2026-08-29T19:52:28+06:00",
+  "decision": "GROUP_PERMUTATION_WITHDRAWN_PRE_AGGREGATION_FOR_COMPUTE_EFFICIENCY",
+  "decision_basis": {
+    "completed_runtime_canary": {
+      "baseline_reproduction_max_abs": 0.0,
+      "fold": 1,
+      "json_sha256": "7c9a1af9cf61671e2cdae0fe2ced6b514497f4f807be3c8cf130a81bada42e95",
+      "npz_sha256": "c7cdbee9fc6ee3deeaebb771ef33e5aa20f3ed7603249894efdda6b12c19c9e5",
+      "seed": 101
+    },
+    "group_reliance_metrics_inspected_for_decision": false,
+    "observed_runtime_only": true,
+    "observed_wall_seconds": 2545.94,
+    "partial_permutation_probabilities_used_scientifically": false,
+    "projected_25_fold_wall_hours_linear": 17.680138888888887,
+    "projected_25_fold_wall_seconds_linear": 63648.5
+  },
+  "forbidden_after_amendment": [
+    "aggregating or interpreting the partial seed101/fold1 permutation probabilities",
+    "reporting any group-permutation reliance result from the incomplete experiment",
+    "restarting the withdrawn 25-fold permutation experiment as part of this locked stage",
+    "changing the official T4+D1 development anchor",
+    "using challenge predictions for model or feature selection",
+    "accessing the protected 85+85 benchmark"
+  ],
+  "lock_payload_sha256": "eeea66865de48d31925bcf9bcca542da8518b2b7e0dba23fae6027a268b1b0e9",
+  "model_selection_performed": false,
+  "official_development_anchor_changed": false,
+  "protected_benchmark_accessed": false,
+  "reason": "Measured compute burden was disproportionate to the value of this secondary explanation analysis; one locked fold required 42:25.94 wall time, projecting to about 17.7 hours for 25 folds.",
+  "retained_scientific_evidence": {
+    "MI700_feature_selection_stability": "RETAINED",
+    "group_permutation_reliance": "NOT_COMPLETED_NOT_REPORTED",
+    "partial_seed101_fold1": "RUNTIME_PROVENANCE_ONLY_NOT_SCIENTIFIC_EVIDENCE"
+  },
+  "scientific_scope_change": true,
+  "scientific_scope_change_type": "prespecified secondary group-permutation experiment withdrawn before aggregate scientific analysis",
+  "stage": "attempt5_explanation_stability_v1",
+  "status": "PASS"
+}

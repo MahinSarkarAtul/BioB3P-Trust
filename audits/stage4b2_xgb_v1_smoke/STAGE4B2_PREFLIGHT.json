@@ -1,0 +1,38 @@
+{
+  "artifact_hashes": {
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_RAW_FLOAT64.npy": "1dcffd18ff96bd21f5c3ad86ca998c6d63e489490b1ada7f116f5a787b1090e9"
+  },
+  "biocore_shape": [
+    7121,
+    13
+  ],
+  "biocore_source_sha256": "1c3ad1aeef1ccca27480a177273b6fae9b96279cb24c20620683c9cf15484f8e",
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "negative": 6780,
+  "positive": 341,
+  "protected_test_loaded": false,
+  "richrep_raw_inf_values": 0,
+  "richrep_raw_nan_values": 72,
+  "richrep_shape": [
+    7121,
+    841
+  ],
+  "rows": 7121,
+  "software": {
+    "n_jobs": 16,
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  },
+  "stage": "4B2",
+  "stage4b2_runner_script_sha256": "85846932f7d59a606b2493cb044786af99b0ec71a08adf58e6f4bd1829643091",
+  "status": "PASS",
+  "time_local": "2026-08-22T19:38:57+0600",
+  "version": "1.0"
+}

@@ -1,0 +1,8 @@
+{
+  "branch": "length_logistic",
+  "inner": 2,
+  "lock_sha256": "2e7c900d1eb925e57ecb18aad9824a715592a4319558ee56d04f34140aaf6e3d",
+  "model_seed": 1753048496,
+  "npz_sha256": "c9a205b670df955ee16513e554396b388c692d8551911dcb6e3b76191bbfe052",
+  "outer": 4
+}

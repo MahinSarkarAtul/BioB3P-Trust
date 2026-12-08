@@ -1,0 +1,212 @@
+{
+  "code_sha256": {
+    "code/74_attempt5_lock_e2150_inner_reconstruction_v1.py": "479848b8c9127508ec4a24c6ca65c7f6857c3291116480f6a946d50e9e8f033b",
+    "code/75_attempt5_reconstruct_e2150_inner_oof_v1.py": "5ea290df07bc205c224b5a7aada855df54836293f8285d174361ab5d1948717e",
+    "code/76_pack_attempt5_e2150_inner_reconstruction_evidence_v1.sh": "4f818b8cfb5925800e4f9e1a1f885a5ccf449e5a6eabbcb488b8cd2d8c3f936c"
+  },
+  "created_local": "2026-08-28T18:36:13+06:00",
+  "dataset": {
+    "inner_folds": 3,
+    "negative": 6780,
+    "outer_folds": 5,
+    "positive": 341,
+    "rows": 7121,
+    "seeds": [
+      101,
+      202,
+      303
+    ]
+  },
+  "forbidden": [
+    "protected 85+85 access",
+    "changing Stage5A1 head settings",
+    "using PEFT/Stage5A2/Stage5A3 checkpoints as substitutes",
+    "using outer-OOF rows to fit a fusion",
+    "changing E2_150 to another expert",
+    "post-hoc threshold or loss changes"
+  ],
+  "frozen_stage5a1_e2_150_tasks": {
+    "seed101_fold1": {
+      "inner_oof_mcc": 0.421602865936646,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold1_E2_150.json",
+      "json_sha256": "8cbbcffd258021f06dd3f65050d71ad41fd75feb714db2cec3dbf58d68ec7272",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold1_E2_150.npz",
+      "npz_sha256": "e8e9a7964f50a072d5c3c0502c44ccbb3e5274a438392fe5f1904cb32e0b2a5f",
+      "threshold": 0.945
+    },
+    "seed101_fold2": {
+      "inner_oof_mcc": 0.4824357185354359,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold2_E2_150.json",
+      "json_sha256": "f5b47abfbd1166afe3c853423b674c45b555c8ef8d9516e15d08f62a94df4736",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold2_E2_150.npz",
+      "npz_sha256": "29aa8891e242156e914659ea2d44cf03410497fa22d4be23b5e8b6ec33a4e3b4",
+      "threshold": 0.8
+    },
+    "seed101_fold3": {
+      "inner_oof_mcc": 0.5098682606810466,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold3_E2_150.json",
+      "json_sha256": "a46f0e7c298b34cade717dfe0d3af41e8a2923b741eba9ccd2f41d0eb5b6e68e",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold3_E2_150.npz",
+      "npz_sha256": "8b340254c671bb1d877fc218e65a9bbab5f3a6edc6a62caf6658e6fb6928a8b4",
+      "threshold": 0.905
+    },
+    "seed101_fold4": {
+      "inner_oof_mcc": 0.46490542972565324,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold4_E2_150.json",
+      "json_sha256": "fd8d0130e0891b8064f5b1d83d2221efad50202999568ae56696a9310ec83898",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold4_E2_150.npz",
+      "npz_sha256": "b75f127597f2759c9d740b5a766a25925d615c7019e6aebd0fe130a13811177a",
+      "threshold": 0.945
+    },
+    "seed101_fold5": {
+      "inner_oof_mcc": 0.47609480854394703,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold5_E2_150.json",
+      "json_sha256": "5c2364183a2a304a8767cec893fa9188a24608b46d298d5e313ef5ed552844d3",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed101_fold5_E2_150.npz",
+      "npz_sha256": "0c4b05ca309a2942e1d2588d8ce7fd6879b79c6471b47b4613d76d3912342e72",
+      "threshold": 0.755
+    },
+    "seed202_fold1": {
+      "inner_oof_mcc": 0.4792779551602,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold1_E2_150.json",
+      "json_sha256": "0d906ba89b30c73341015f9a4ff713d865c19534a2a7bcaf79a0b6066c485a76",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold1_E2_150.npz",
+      "npz_sha256": "a10293468785c9cae5d0e73bddb03a99ca3246fa4617726b8c559e7696b50d13",
+      "threshold": 0.915
+    },
+    "seed202_fold2": {
+      "inner_oof_mcc": 0.4435991727144983,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold2_E2_150.json",
+      "json_sha256": "c2833e358586ff58cc388e1fa971179efe17d4211982cc6d8e6c492658d9a900",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold2_E2_150.npz",
+      "npz_sha256": "b91200ff122978accd89726a7cf5c87e08874c538409f7c395919b4475babc68",
+      "threshold": 0.625
+    },
+    "seed202_fold3": {
+      "inner_oof_mcc": 0.5060369739476632,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold3_E2_150.json",
+      "json_sha256": "0824633e4bac0ef623169d1f36ee42d443475846ec13c7b5d473b5eb3a504d8d",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold3_E2_150.npz",
+      "npz_sha256": "4a411cd51cbc2b33c4c2c01f2f841eddc65fe2b58718e639a78c294d544c7be3",
+      "threshold": 0.73
+    },
+    "seed202_fold4": {
+      "inner_oof_mcc": 0.4205331193965779,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold4_E2_150.json",
+      "json_sha256": "804ce4a7cac2e0782f5767607e01d4f26c5323b9562022e1ad301f8b170f1169",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold4_E2_150.npz",
+      "npz_sha256": "b70f0706fc86a3efdd88f43f3bd418c6a5c4e24ad9e56a005b8ab40a56778369",
+      "threshold": 0.755
+    },
+    "seed202_fold5": {
+      "inner_oof_mcc": 0.5015592734335989,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold5_E2_150.json",
+      "json_sha256": "b9d2d46e9a4f17323bce0d3682b671f2f69290dcde7640bffd1564fba16d925d",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed202_fold5_E2_150.npz",
+      "npz_sha256": "441c546e8ed5e90b3641b8a4fad42ecb3a49f1006296610430d81c55db625cc3",
+      "threshold": 0.94
+    },
+    "seed303_fold1": {
+      "inner_oof_mcc": 0.5044200316043993,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold1_E2_150.json",
+      "json_sha256": "cdc3a319bfb6d8eaf5a0f85aa95bc759977e4a4d0967e6550423f3acc64bb219",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold1_E2_150.npz",
+      "npz_sha256": "f28b526966d6df61fa363aafc6b4f03aa869f72447be55ddc2ec998d8f2f2f66",
+      "threshold": 0.88
+    },
+    "seed303_fold2": {
+      "inner_oof_mcc": 0.4283346974561097,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold2_E2_150.json",
+      "json_sha256": "d0d3a618f0ce15f0cb034b3ff5602239ed052e065eedd2111d0317778f71dc05",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold2_E2_150.npz",
+      "npz_sha256": "7f1d4eaf7e3c31fea3f884965e5f0bbf56b787a0bd345da83249677bb4b8253d",
+      "threshold": 0.37
+    },
+    "seed303_fold3": {
+      "inner_oof_mcc": 0.48631262346232884,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold3_E2_150.json",
+      "json_sha256": "3e8f3322ab47ead5eee7217c7140161108889e2da2a3a5452982f69154d254e7",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold3_E2_150.npz",
+      "npz_sha256": "6cd998ebb6a5bfc6fe47ec0b001884b412728899755db21f0ca32bdea3711c8b",
+      "threshold": 0.92
+    },
+    "seed303_fold4": {
+      "inner_oof_mcc": 0.5037890816228199,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold4_E2_150.json",
+      "json_sha256": "b1407b5adb7d60e2e2295d45748df249f2bbed1a7b08adf1287e7f3c48d72f0f",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold4_E2_150.npz",
+      "npz_sha256": "e1a975d9cd836980e3b2f4f4f6fb49edcb82f3ac43871ed9982398c951b3ee94",
+      "threshold": 0.93
+    },
+    "seed303_fold5": {
+      "inner_oof_mcc": 0.5244682944136879,
+      "json_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold5_E2_150.json",
+      "json_sha256": "8cc18f4cb10e7d4b25ca93786eeb30891202e2f66ea05705e4a6990b7dfd6f8f",
+      "npz_path": "results/stage5a_sequence_peft_v1/frozen_tasks/seed303_fold5_E2_150.npz",
+      "npz_sha256": "ed00e5c45e1448d898984ee091e260401b18abbeeefda88d933f89e82b11b794",
+      "threshold": 0.915
+    }
+  },
+  "lock_payload_sha256": "2707fd7dbe502ba2f9eaaec29171a78f1bd7bde3e28ffa24864b98fbbea9bc95",
+  "parent_readiness": {
+    "path": "audits/attempt5_asymmetric_fusion_readiness_v1/ATTEMPT5_ASYMFUSION_READINESS_AUDIT.json",
+    "readiness_status": "NEEDS_MINIMAL_E2_150_INNER_OOF_RECONSTRUCTION",
+    "sha256": "7376b1b8845922117b29514d371c4be8441ad07720aaf5b70d1d9d3850c7170a"
+  },
+  "parent_sequence_complementarity": {
+    "audit_path": "audits/attempt5_sequence_complementarity_v1/ATTEMPT5_SEQUENCE_COMPLEMENTARITY_AUDIT_SUMMARY.json",
+    "audit_sha256": "3e9ab47c86e6d81634044d53ea1a2d1e18a6d2d055dc9866026923255bbdea25",
+    "lock_file_sha256": "619348e1dc37d110dcaf42de3933d3553c853df95636c30ea21ed45e34d27c15",
+    "lock_path": "locks/attempt5_sequence_complementarity_v1/ATTEMPT5_SEQUENCE_COMPLEMENTARITY_LOCK_v1.0.json",
+    "lock_payload_sha256": "c749fef9a17af0d8b1f01d856c40df61f4e65d9c9dbe055613bb6d4022b71a1d"
+  },
+  "purpose": "Deterministically reconstruct the missing Stage5A1 E2_150 inner-OOF development probabilities required for a later leakage-safe T4-anchored fusion. This is reconstruction compute, not new model selection.",
+  "reconstruction_contract": {
+    "head": {
+      "batch_size": 64,
+      "checkpoint_every_batches": 20,
+      "dropout": 0.2,
+      "epochs": 35,
+      "hidden_head": 256,
+      "loss": "BCEWithLogitsLoss(pos_weight=Nneg/Npos in current inner-training partition)",
+      "lr": 0.0003,
+      "pooling": "Sparsemax channel gate + masked mean + gated attention",
+      "weight_decay": 0.0001
+    },
+    "inner_split": "StratifiedKFold(n_splits=3, shuffle=True, random_state=seed*100+outer_fold)",
+    "inner_training_seed": "seed + outer_fold*1000 + inner_fold*17",
+    "new_hyperparameter_selection": false,
+    "new_scientific_model_search": false,
+    "new_threshold_policy": false,
+    "outer_split": "StratifiedKFold(n_splits=5, shuffle=True, random_state=seed)",
+    "output_indexing": "Every reconstructed probability is saved with explicit global row_index, label, and inner_fold_id; final arrays are ordered exactly by the outer-training indices.",
+    "protected_benchmark_access": false,
+    "reconstruction_training_performed": true,
+    "threshold_verification": "Reconstructed inner-OOF threshold and inner-OOF MCC must exactly reproduce the immutable Stage5A1 frozen-task metadata for every seed/fold."
+  },
+  "runtime_versions_at_lock": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.2",
+    "torch": "2.7.0+cu128"
+  },
+  "selected_expert": "E2_150",
+  "stage": "attempt5_e2150_inner_oof_reconstruction_v1",
+  "stage5a_provenance": {
+    "cache_meta_sha256": "94cc244e038f706204bafac2c29e56478ac82bc104fbde57179cefa14cd1163b",
+    "common_path": "code/stage5a_common_v1.py",
+    "common_sha256": "5e296d3a3ad2959db8fe1ae4ea4c04490e68a4b3157edf94f726e1eb71865b59",
+    "hardening_lock_path": "locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_RUNNER_HARDENING_LOCK_v1.1.json",
+    "hardening_lock_sha256": "270013e4738491c499c6fbf207a5a0edbc33458b1cbe45fff78ecd799fcf4590",
+    "manifest_sha256": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+    "offsets_sha256": "91de7b1dfd50a9e2229f75341d40342113e6d86981aab703fe7887467b931fa1",
+    "residues_sha256": "3f2590a36bde56f817fa2e64a5a54b37284662c4fac980fd275c57f20090594f",
+    "runner_path": "code/44_stage5a_frozen_screen_v1.py",
+    "runner_sha256": "7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4",
+    "scientific_lock_path": "locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_EXECUTION_LOCK_v1.0.json",
+    "scientific_lock_sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b"
+  },
+  "status": "LOCKED_BEFORE_RECONSTRUCTION_RESULTS",
+  "version": "1.0.0"
+}

@@ -1,0 +1,8 @@
+external_repos/deepB3P/data/df_all_final_1000.csv
+external_repos/deepB3P/data/neg_test.fasta
+external_repos/deepB3P/data/neg_train.fasta
+external_repos/deepB3P/data/pos.fasta
+external_repos/deepB3P/data/pos_test.fasta
+external_repos/deepB3P/data/test.fasta
+external_repos/deepB3P/data/train_neg_org.fasta
+external_repos/deepB3P/data/train_pos_org.fasta

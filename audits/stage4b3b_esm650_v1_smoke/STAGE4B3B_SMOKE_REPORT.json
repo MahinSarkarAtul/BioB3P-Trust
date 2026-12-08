@@ -1,0 +1,57 @@
+{
+  "dtype": "float32",
+  "elapsed_seconds": 0.49076151847839355,
+  "finite": true,
+  "fixture_lengths": [
+    5,
+    22,
+    16,
+    44,
+    9,
+    36,
+    27,
+    50
+  ],
+  "fixture_row_indices": [
+    15,
+    897,
+    1816,
+    4085,
+    4787,
+    4878,
+    5575,
+    7111
+  ],
+  "mode": "smoke",
+  "model_provenance": {
+    "config_commit_hash": "08e4846e537177426273712802403f7ba8261b6c",
+    "config_name_or_path": "facebook/esm2_t33_650M_UR50D",
+    "fine_tuned": false,
+    "hidden_size": 1280,
+    "max_length": 512,
+    "model_name": "facebook/esm2_t33_650M_UR50D",
+    "model_type": "esm",
+    "num_hidden_layers": 33,
+    "padding": true,
+    "pooling": "masked sum over last_hidden_state using tokenizer attention_mask",
+    "precision_policy": "FP32 model inference; no autocast",
+    "tokenizer_commit_hash": null,
+    "tokenizer_name_or_path": "facebook/esm2_t33_650M_UR50D",
+    "truncation": true
+  },
+  "model_provenance_key": "d525f72a71e1136a084edbcfdeb44e585bcadcd55e896c8e4fe38b0f7b62ac0d",
+  "protected_test_loaded": false,
+  "repeat_max_abs_diff": 0.0,
+  "shape": [
+    8,
+    1280
+  ],
+  "stage": "4B3B",
+  "status": "PASS",
+  "used_batch_sizes_first": [
+    8
+  ],
+  "used_batch_sizes_second": [
+    8
+  ]
+}

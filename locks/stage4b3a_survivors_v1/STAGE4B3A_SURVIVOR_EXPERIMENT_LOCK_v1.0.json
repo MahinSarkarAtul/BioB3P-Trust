@@ -1,0 +1,143 @@
+{
+  "closed_after_stage4b2": [
+    "further_XGBoost_hyperparameter_search",
+    "K100",
+    "nested_GLOBAL",
+    "XGB_B_REGULARIZED",
+    "GNN_structure_primary_track",
+    "Mamba",
+    "GAN_diffusion_augmentation_before_TabPFN_gate"
+  ],
+  "created_local": "2026-08-22T20:56:35+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "protected_test_status": "SEALED_AND_FORBIDDEN",
+    "role": "development only",
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "esm650_contract": {
+    "dimension": 1280,
+    "fine_tuning": false,
+    "framework": "transformers AutoTokenizer + AutoModel",
+    "model": "facebook/esm2_t33_650M_UR50D",
+    "pooling": "attention-mask-weighted SUM over outputs.last_hidden_state; matches released B3BPFN train_peptide_final.py, including attended special tokens",
+    "primary_cache_dtype": "float32",
+    "tokenizer": {
+      "max_length": 512,
+      "padding": true,
+      "truncation": true
+    }
+  },
+  "evidence_sha256": {
+    "audits/stage4b1_richrep_v1_1/STAGE4B1_INTEGRITY_REPORT.json": "a44aca8ed3b626b862989cbe3da8adaa1349001f1a8b681ebfc3899d68b1adb3",
+    "audits/stage4b2_xgb_v1/SHA256SUMS.txt": "6ac0abe48b8d1ea9c28ea1796e2086baf8a341e46845e3dd7f576820d9ec8430",
+    "audits/stage4b2_xgb_v1/STAGE4B2_INTEGRITY_REPORT.json": "716af18f4e422b18348b3e54b541f95f331fd94581c659a43244262199a10f55",
+    "code/21_stage4b2_lock_xgb_funnel_v1.py": "33ae3e3029f2692711fe0e03475cc2ed75d330096c2beac1f718606809af281f",
+    "code/22_stage4b2_nested_xgb_funnel_v1.py": "85846932f7d59a606b2493cb044786af99b0ec71a08adf58e6f4bd1829643091",
+    "results/stage4b2_xgb_v1/STAGE4B2_POOLED_OOF_METRICS_BY_SEED.csv": "36bbcc97a14233e315de820143dd610b1239bf635ca8661fe696f4e0bf65b42d",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_CANDIDATE_INNER_STABILITY.csv": "0f2726ae3a1cc84d210ea605888a165dfb6d5a58ec115d563397b65b57bcdf48",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_NESTED_SUMMARY.csv": "34fd8c2f355de4ddd0d0d8344e76b901f94c1f9ebad96bd715c10f958f9f2c9e",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_SELECTION_FREQUENCY.csv": "b6fd6c02762a8ecf8c44fbbd11581311e33b28fe0188ed136b06b5f69b4fd753"
+  },
+  "graph_gate": {
+    "opens_only_after": [
+      "Fused-2121 TabPFN completed",
+      "TabPFN vs residue-BiGRU comparison completed",
+      "leakage-safe late fusion evaluated",
+      "protected test still sealed"
+    ],
+    "status": "CLOSED"
+  },
+  "stage": "4B3A",
+  "stage4b2_evidence": {
+    "biohybrid_k500_outer_selections": 8,
+    "biohybrid_outer_auprc_mean": 0.5679942900103244,
+    "biohybrid_outer_auroc_mean": 0.9111642989888016,
+    "biohybrid_outer_mcc_mean": 0.5074047519521822,
+    "biohybrid_weighted_full_outer_selections": 14,
+    "richrep_k500_outer_selections": 6,
+    "richrep_outer_mcc_mean": 0.5170582659617418,
+    "richrep_weighted_full_outer_selections": 12,
+    "second_aggregate_candidate": "RichRep__K500__XGB_A_BASELINE__weighted_full",
+    "top_aggregate_candidate": "BioHybrid__K500__XGB_A_BASELINE__weighted_full"
+  },
+  "status": "PASS",
+  "survivors": [
+    {
+      "definition": "13 frozen BioCore features always retained + 500 RichRep dimensions selected using training-only MI",
+      "name": "BioHybrid-500",
+      "rank": 1,
+      "role": "primary survivor",
+      "xgb_gate_configuration": "BioHybrid__K500__XGB_A_BASELINE__weighted_full"
+    },
+    {
+      "definition": "500 RichRep dimensions selected using training-only MI",
+      "name": "RichRep-500",
+      "rank": 2,
+      "role": "secondary survivor",
+      "xgb_gate_configuration": "RichRep__K500__XGB_A_BASELINE__weighted_full"
+    }
+  ],
+  "tabpfn_screen_contract": {
+    "candidate_branches": [
+      {
+        "id": "T1",
+        "k": 500,
+        "representation": "RichRep",
+        "sampling": "full_pool_no_undersampling",
+        "status": "locked_pending_tabpfn_weighting_api_audit"
+      },
+      {
+        "id": "T2",
+        "k": 500,
+        "representation": "BioHybrid",
+        "sampling": "full_pool_no_undersampling",
+        "status": "locked_pending_tabpfn_weighting_api_audit"
+      },
+      {
+        "id": "T3",
+        "k": 700,
+        "representation": "Fused_RichRep841_ESM650_1280",
+        "sampling": "undersample_1_to_5",
+        "status": "locked"
+      },
+      {
+        "id": "T4",
+        "k": 700,
+        "representation": "Fused_RichRep841_ESM650_1280",
+        "sampling": "full_pool_no_undersampling",
+        "status": "locked_if_tabpfn_feasible"
+      },
+      {
+        "id": "T5",
+        "k": 500,
+        "representation": "Fused_RichRep841_ESM650_1280",
+        "sampling": "undersample_1_to_5",
+        "status": "locked"
+      },
+      {
+        "id": "T6",
+        "k": 500,
+        "representation": "Fused_RichRep841_ESM650_1280",
+        "sampling": "full_pool_no_undersampling",
+        "status": "locked_if_tabpfn_feasible"
+      }
+    ],
+    "class_weighting_policy": "DO NOT assume XGBoost scale_pos_weight transfers to TabPFN; audit the selected TabPFN API before defining any weighting. Full-pool and 1:5 are sampling regimes, not silently interchangeable with class weights.",
+    "finalist_expansion": "only genuine survivors expand to 5 seeds",
+    "full_pool_branches": "run only if the chosen TabPFN implementation supports the sample/feature regime without silent truncation/subsampling that changes the intended experiment",
+    "historical_version_policy": "DO_NOT_GUESS; run static provenance audit before environment creation",
+    "inner_folds": 3,
+    "outer_folds": 5,
+    "preprocessing": "NaN->0 explicit; variance/scaling/MI fit only on current training partition; threshold from inner OOF only",
+    "screening_seeds": [
+      101,
+      202,
+      303
+    ]
+  },
+  "version": "1.0"
+}

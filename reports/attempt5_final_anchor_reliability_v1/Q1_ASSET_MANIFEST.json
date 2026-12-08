@@ -1,0 +1,129 @@
+{
+  "asset_count": 24,
+  "assets": [
+    {
+      "bytes": 15817,
+      "file": "FIG_RELIABILITY_BRIER_DELTAS.pdf",
+      "sha256": "24c63bb6e607e2391a4bc9e401b019137244723020d083f69a5fbf0a87d0cdfd"
+    },
+    {
+      "bytes": 330529,
+      "file": "FIG_RELIABILITY_BRIER_DELTAS.png",
+      "sha256": "639f0e7ac46088d2ca07d1645ddc17c225ab68b6e16459256f5bff6d036ff90a"
+    },
+    {
+      "bytes": 43135,
+      "file": "FIG_RELIABILITY_BRIER_DELTAS.svg",
+      "sha256": "ae7df395366261d68fe3b41dffc720ac80a86b3d3949d5392bec5bf9b58b5510"
+    },
+    {
+      "bytes": 18217,
+      "file": "FIG_RELIABILITY_CALIBRATION_SLOPE.pdf",
+      "sha256": "88f703d6b7494f52d60dc303dccd685fa10f0607c15d491b54133f99e7ed9bb5"
+    },
+    {
+      "bytes": 387818,
+      "file": "FIG_RELIABILITY_CALIBRATION_SLOPE.png",
+      "sha256": "a6a46251d6b36db6392c399c453640e2551ee4b440f59ad8ec016f185b8f8ba3"
+    },
+    {
+      "bytes": 48784,
+      "file": "FIG_RELIABILITY_CALIBRATION_SLOPE.svg",
+      "sha256": "632ce7d1d69dd3ed97e25a6351fa4d73587721db5e8ecd2227c25dbeddee1c66"
+    },
+    {
+      "bytes": 15593,
+      "file": "FIG_RELIABILITY_LOGLOSS_DELTAS.pdf",
+      "sha256": "b8367f06bbdf38580c97ce5210ea9bb98a287d69de060dc213c48532d6e99d89"
+    },
+    {
+      "bytes": 340346,
+      "file": "FIG_RELIABILITY_LOGLOSS_DELTAS.png",
+      "sha256": "0a5cce4c189c8de1ae70b7b7b3a710882c931e3e3d97e411f917ad997b1f2aec"
+    },
+    {
+      "bytes": 43094,
+      "file": "FIG_RELIABILITY_LOGLOSS_DELTAS.svg",
+      "sha256": "998467a0f2caae1448540103bfbc053bad5133fef971507bb3e54eb60f9f4906"
+    },
+    {
+      "bytes": 15072,
+      "file": "FIG_RELIABILITY_SOURCE.pdf",
+      "sha256": "04e9bb22b93482a894ad6eee5c9ebf0b06942106ab63fc6870c3c2ae0d9097fd"
+    },
+    {
+      "bytes": 339776,
+      "file": "FIG_RELIABILITY_SOURCE.png",
+      "sha256": "f9bd9ce8c13a36851d25fc999652433a8d350cffa464d887b7ac685bc3dbf69d"
+    },
+    {
+      "bytes": 36485,
+      "file": "FIG_RELIABILITY_SOURCE.svg",
+      "sha256": "37d5a652eca1962ffe539b3cc3811de0378b0ee6ce06b0df5148b99eead350d5"
+    },
+    {
+      "bytes": 16824,
+      "file": "FIG_RELIABILITY_TARGET_PRIOR.pdf",
+      "sha256": "b40579968fbc334b8195c5a213318006e569d005ee21971fae3a4de15875bcd7"
+    },
+    {
+      "bytes": 445576,
+      "file": "FIG_RELIABILITY_TARGET_PRIOR.png",
+      "sha256": "3718c114fc8ccf512f03f196425202a68b2f11b7f5ef01153af681cef4bc9d08"
+    },
+    {
+      "bytes": 40726,
+      "file": "FIG_RELIABILITY_TARGET_PRIOR.svg",
+      "sha256": "c3d825ae836c9e2cd203c7cde36f80050c245a6f60243a6d57fcaa84f3210ada"
+    },
+    {
+      "bytes": 15107,
+      "file": "FIG_RELIABILITY_TEMPERATURES.pdf",
+      "sha256": "3dc6da00c6fefdbe71d7ba9d156f6b29cfb105effb7929e1e3e1340d7fc088ac"
+    },
+    {
+      "bytes": 524245,
+      "file": "FIG_RELIABILITY_TEMPERATURES.png",
+      "sha256": "f46edecd301bad36f07b9143870a44a2530b4a7af7e039a8917db36ad12c6fd3"
+    },
+    {
+      "bytes": 38037,
+      "file": "FIG_RELIABILITY_TEMPERATURES.svg",
+      "sha256": "0d6b6c1c877813a1acc0ee3e6194c9e9aeb27b509649b6379aa82fc7bdcf43f8"
+    },
+    {
+      "bytes": 589,
+      "file": "RELIABILITY_CLUSTER_BOOTSTRAP.json",
+      "sha256": "dab984c559046f625357317de55523f8ccebe00cb2205e59df5cd4fd5105b938"
+    },
+    {
+      "bytes": 1064,
+      "file": "RELIABILITY_Q1_CLOSURE.json",
+      "sha256": "ed388227f7f8bbea51cf5a0ac8e8594eb6dc5c1b4d8dacf72854668c1a687950"
+    },
+    {
+      "bytes": 5313,
+      "file": "TABLE_RELIABILITY_CALIBRATION_PARAMETERS.csv",
+      "sha256": "11ab9d0cc47d33b4873a5d4afa3847d35eb27183795478570cb0728db649615b"
+    },
+    {
+      "bytes": 22255,
+      "file": "TABLE_RELIABILITY_FOLD_METRICS_FULL.csv",
+      "sha256": "345c67a91ad4c743e4611c6f08acc8d30eab9a6c96c19ced6e2c8dca91317bde"
+    },
+    {
+      "bytes": 504,
+      "file": "TABLE_RELIABILITY_PRIMARY_SUMMARY.csv",
+      "sha256": "74fa9639afcaa49c1a3f8f8ca7539903d303458b691d9a8fd73e3f006e0e0862"
+    },
+    {
+      "bytes": 1505,
+      "file": "TABLE_RELIABILITY_SEED_SUMMARY.csv",
+      "sha256": "2c5a4d3a94ddf8c0a1542e18ee00738bc7f5f204d4124cbaab9f2abd27513d5e"
+    }
+  ],
+  "figures": "PNG 600 DPI + vector PDF + SVG",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_final_anchor_reliability_v1",
+  "status": "PASS"
+}

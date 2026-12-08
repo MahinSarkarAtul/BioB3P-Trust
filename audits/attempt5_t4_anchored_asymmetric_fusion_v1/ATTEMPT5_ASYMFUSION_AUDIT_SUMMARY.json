@@ -1,0 +1,79 @@
+{
+  "F1_promotable": false,
+  "bootstrap_primary_delta": {
+    "ci95": [
+      -0.02889056760239663,
+      0.00016335062203852782
+    ],
+    "fraction_positive": 0.0264,
+    "mean_bootstrap_delta": -0.014130934097724175,
+    "median_bootstrap_delta": -0.01412699107357912,
+    "random_seed": 20260828,
+    "replicates": 5000,
+    "unit": "unique development peptide row_index; retain all 3 seed-level OOF records"
+  },
+  "decision": "DO_NOT_PROMOTE_ASYMMETRIC_FUSION",
+  "fusion_parameter_fitting_performed": true,
+  "fusion_threshold_fitting_performed": true,
+  "lock_payload_sha256": "326f6b5104a986a72c48af513be84c99e88ab4136232dfcd78a4b21edf2d2715",
+  "matched_oof_records_per_branch": 21363,
+  "new_base_model_training_performed": false,
+  "outer_evaluations_per_branch": 15,
+  "output_sha256": {
+    "fold": "6c9f120929f84ad2dade105b7d19d5dfa95f3bcfc3893ba09b43d9cdb1efc89e",
+    "oof": "34a3c1f9709403183d49b93e33b6b1b1c7aa80b8c7c9cb4e4d5736e5cb68612e",
+    "params": "17e27eed267a5cc2c1b1e23fe3fe86e4084df02b23491f5849af594bc8d8ffbb",
+    "seed": "039540faa9fffae5a26f8d3b1c22c29ebb706570af0508f676d2b135809df486",
+    "summary": "d6f11cc09799ffa3a6010d6ca8b5b17696ce0179da75d65423c1d23b29b79f06"
+  },
+  "promotion": {
+    "checks": {
+      "auroc_guardrail": true,
+      "fold_wins_at_least_9": false,
+      "mean_target_mcc_delta_positive": false,
+      "ranking_one_positive": true,
+      "seed_wins_at_least_2": false,
+      "sensitivity_guardrail": true,
+      "target_auprc_guardrail": true
+    },
+    "decision": "DO_NOT_PROMOTE_ASYMMETRIC_FUSION",
+    "fold_losses": 10,
+    "fold_ties": 0,
+    "fold_wins": 5,
+    "mean_delta_auroc": 0.0006071234872470669,
+    "mean_delta_sensitivity": 0.005910770105143515,
+    "mean_delta_target_auprc": 0.0004408751984001924,
+    "mean_delta_target_mcc": -0.01325112618959529,
+    "passed": false,
+    "seed_detail": [
+      {
+        "F0_target_mcc": 0.7192646328923002,
+        "F2_target_mcc": 0.6957395707819243,
+        "delta": -0.02352506211037597,
+        "seed": 101,
+        "win": false
+      },
+      {
+        "F0_target_mcc": 0.7234538953281711,
+        "F2_target_mcc": 0.7138799563156042,
+        "delta": -0.009573939012566868,
+        "seed": 202,
+        "win": false
+      },
+      {
+        "F0_target_mcc": 0.7045991555276574,
+        "F2_target_mcc": 0.6979447780818144,
+        "delta": -0.006654377445842963,
+        "seed": 303,
+        "win": false
+      }
+    ],
+    "seed_wins": 0
+  },
+  "promotion_gate_passed": false,
+  "protected_benchmark_accessed": false,
+  "selected_promotable_branch": "F2_ASYM_NEGCONF",
+  "stage": "attempt5_t4_anchored_asymmetric_fusion_v1",
+  "status": "PASS",
+  "version": "1.0.1"
+}

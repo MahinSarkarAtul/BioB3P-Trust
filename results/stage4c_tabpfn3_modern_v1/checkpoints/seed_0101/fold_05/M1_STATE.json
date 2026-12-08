@@ -1,0 +1,26 @@
+{
+  "branch": "M1",
+  "execution_lock_sha256": "55641bee253a0c12312688580e1bac23fdf46f0e0499d6a35ca87b28966c5ac9",
+  "inner_meta": [
+    {
+      "actual_n_estimators": 8,
+      "inner_fold": 1,
+      "model_seed": 1417679767,
+      "peak_cuda_allocated_mib": 2303.85009765625
+    },
+    {
+      "actual_n_estimators": 8,
+      "inner_fold": 2,
+      "model_seed": 551770982,
+      "peak_cuda_allocated_mib": 2303.85009765625
+    },
+    {
+      "actual_n_estimators": 8,
+      "inner_fold": 3,
+      "model_seed": 134137357,
+      "peak_cuda_allocated_mib": 2303.85009765625
+    }
+  ],
+  "outer_train_hash": "352d794588838aaf04587b60dfe4f5c312e30d65cc064b091a29783170a96db9",
+  "status": "IN_PROGRESS"
+}

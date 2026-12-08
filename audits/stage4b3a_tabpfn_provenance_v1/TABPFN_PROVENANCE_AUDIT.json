@@ -1,0 +1,173 @@
+{
+  "classifier_artifacts": [
+    {
+      "global_opcodes": [],
+      "path": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN/models/tabpfn_classifier.pkl",
+      "pickle_opcode_error": "ValueError: at position 0, opcode b'v' unknown",
+      "pickle_opcode_status": "unparsed_joblib_or_nonstandard_pickle",
+      "sha256": "3ce100221a92cdc1be2c08ebd2487887b2bb8d62b8f45bee9f94ed22530b84c8",
+      "size_bytes": 134,
+      "static_ascii_hits": [
+        "version https://git-lfs.github.com/spec/v1"
+      ],
+      "unsafe_deserialization_performed": false
+    }
+  ],
+  "completed_local": "2026-08-22T20:56:48+06:00",
+  "current_environment_is_historical_evidence": false,
+  "current_execution_environment_tabpfn_distribution": null,
+  "explicit_version_evidence": [],
+  "historical_version": null,
+  "historical_version_status": "UNRESOLVED",
+  "interpretation_rule": "If historical_version_status is UNRESOLVED, do not label a modern TabPFN run as an exact historical B3BPFN software reproduction. Keep a separate paper/repository-faithful recipe branch and a current controlled branch.",
+  "nonbinding_binary_version_hints": [],
+  "protected_test_loaded": false,
+  "released_train_script": {
+    "classifier_constructor_arguments": [
+      "device=device"
+    ],
+    "expected_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+    "path": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN/train_peptide_final.py",
+    "sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+    "tabpfn_import_lines": [
+      "from tabpfn import TabPFNClassifier"
+    ]
+  },
+  "repository": "/home/mahin/BioB3P_Trust/external_repos/B3BPFN",
+  "stage": "4B3A-TabPFN-Provenance",
+  "status": "PASS",
+  "textual_tabpfn_hits": [
+    {
+      "file": "README.md",
+      "line": 3,
+      "text": "B3BPFN is a reproducible repository for blood-brain barrier-penetrating peptide (BBBP) prediction. The current pipeline combines ESM2 sequence embeddings, iFeatureOmega physicochemical descriptors, mutual-information-based feature selection, and a TabPFN classifier."
+    },
+    {
+      "file": "README.md",
+      "line": 20,
+      "text": "4. Train a `TabPFNClassifier` on an undersampled training set and apply the saved threshold for final prediction."
+    },
+    {
+      "file": "README.md",
+      "line": 59,
+      "text": "\u2502   \u251c\u2500\u2500 tabpfn_classifier.pkl"
+    },
+    {
+      "file": "README.md",
+      "line": 79,
+      "text": "- `tabpfn`"
+    },
+    {
+      "file": "README.md",
+      "line": 107,
+      "text": "The final TabPFN fitting set used after majority-class undersampling is:"
+    },
+    {
+      "file": "README.md",
+      "line": 111,
+      "text": "- `data/final_model_split/fit_train_mixed_order.fasta`: the shuffled `341:1705` sample order passed to `TabPFNClassifier.fit()`"
+    },
+    {
+      "file": "README.md",
+      "line": 118,
+      "text": "The literature-derived external candidate peptides described in the supplement were used only for post hoc screening with the frozen model. They were not included in the training pool, final TabPFN fit set, or independent balanced test set."
+    },
+    {
+      "file": "README.md",
+      "line": 135,
+      "text": "- train the TabPFN classifier"
+    },
+    {
+      "file": "README.md",
+      "line": 170,
+      "text": "- The final reported model uses ESM2 650M embeddings, iFeatureOmega descriptors, top-700 mutual-information feature selection, and TabPFN classification."
+    },
+    {
+      "file": "README.md",
+      "line": 173,
+      "text": "- The final TabPFN fit set contains `341` positive and `1705` undersampled negative peptides."
+    },
+    {
+      "file": "README.md",
+      "line": 176,
+      "text": "- `tabpfn_classifier.pkl` is tracked with Git LFS because of its size."
+    },
+    {
+      "file": "data/final_model_split/README.md",
+      "line": 15,
+      "text": "The TabPFN classifier was fit after negative-class undersampling of the training pool:"
+    },
+    {
+      "file": "data/final_model_split/README.md",
+      "line": 18,
+      "text": "- `fit_train_mixed_order.fasta` preserves the shuffled sample order passed to `TabPFNClassifier.fit()` after undersampling."
+    },
+    {
+      "file": "data/final_model_split/README.md",
+      "line": 20,
+      "text": "`split_manifest.csv` lists every source sequence, its split, whether it was used in the final TabPFN fit set, and its 1-based fit order when applicable."
+    },
+    {
+      "file": "data/final_model_split/split_summary.json",
+      "line": 2,
+      "text": "\"purpose\": \"Exact raw sequence split used for the reported final BBB peptide TabPFN model.\","
+    },
+    {
+      "file": "data/final_model_split/split_summary.json",
+      "line": 27,
+      "text": "\"final_tabpfn_fit_counts\": {"
+    },
+    {
+      "file": "data/final_model_split/split_summary.json",
+      "line": 35,
+      "text": "\"model\": \"ESM2 t33 650M masked-sum pooled embeddings + iFeature descriptors + variance filter + standard scaler + SelectKBest(k=700) + TabPFN\","
+    },
+    {
+      "file": "predict_peptide.py",
+      "line": 3,
+      "text": "Uses the trained ESM2 650M + TabPFN model to predict BBB permeability for new peptides."
+    },
+    {
+      "file": "predict_peptide.py",
+      "line": 185,
+      "text": "clf = joblib.load(model_path / \"tabpfn_classifier.pkl\")"
+    },
+    {
+      "file": "predict_peptide.py",
+      "line": 209,
+      "text": "print(f\"\\nRunning TabPFN Predictions (Threshold: {threshold:.3f})...\")"
+    },
+    {
+      "file": "predict_peptide.py",
+      "line": 210,
+      "text": "# clf.to(device) # TabPFN might already be on right device, or handles it internally"
+    },
+    {
+      "file": "train_peptide_final.py",
+      "line": 30,
+      "text": "from tabpfn import TabPFNClassifier"
+    },
+    {
+      "file": "train_peptide_final.py",
+      "line": 299,
+      "text": "print(\"BBB Peptide Prediction - FINAL MODEL TRAINING (ESM2 650M + TabPFN)\")"
+    },
+    {
+      "file": "train_peptide_final.py",
+      "line": 377,
+      "text": "clf1 = TabPFNClassifier(device=device)"
+    },
+    {
+      "file": "train_peptide_final.py",
+      "line": 399,
+      "text": "# TabPFN is a scikit-learn compatible estimator"
+    },
+    {
+      "file": "train_peptide_final.py",
+      "line": 400,
+      "text": "joblib.dump(clf1, model_dir / \"tabpfn_classifier.pkl\")"
+    }
+  ],
+  "unsafe_deserialization_performed": false,
+  "version": "1.0"
+}

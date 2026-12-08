@@ -1,0 +1,19 @@
+{
+  "all_inner_oof_csv_sha256": "a544ff7bd54b62721116f34edeb595d8587c2cd9e98ffbe605156dd783088888",
+  "all_inner_oof_mcc_exactly_reproduced": true,
+  "all_thresholds_exactly_reproduced": true,
+  "decision": "E2_150_INNER_OOF_RECONSTRUCTION_VERIFIED",
+  "inner_fits_total": 45,
+  "lock_payload_sha256": "2707fd7dbe502ba2f9eaaec29171a78f1bd7bde3e28ffa24864b98fbbea9bc95",
+  "new_hyperparameter_selection": false,
+  "new_scientific_model_search": false,
+  "new_threshold_policy": false,
+  "outer_folds_reconstructed": 15,
+  "protected_benchmark_accessed": false,
+  "reconstruction_training_performed": true,
+  "selected_expert": "E2_150",
+  "stage": "attempt5_e2150_inner_oof_reconstruction_v1",
+  "status": "PASS",
+  "table_sha256": "e82290d552f7dcf7f0b58eb873240f20add09b88e232c7fe3c6f814e67013e61",
+  "version": "1.0.0"
+}

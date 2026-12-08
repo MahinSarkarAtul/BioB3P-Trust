@@ -1,0 +1,34 @@
+{
+  "calibration_decisions_unchanged": true,
+  "calibration_refitting_performed": false,
+  "completed_local": "2026-08-29T14:30:23+06:00",
+  "edge_cases": [
+    {
+      "exact_pred": 0,
+      "exact_threshold_hex": "0x1.2cb8f40000000p-5",
+      "label": 0,
+      "outer_fold": 4,
+      "probability": 0.0367092862725257,
+      "row_id": "BTR_NEG_01688",
+      "row_index": 2029,
+      "seed": 505,
+      "serialized_pred": 1,
+      "serialized_threshold_hex": "0x1.2cb8f3ffffff3p-5"
+    }
+  ],
+  "issue": "CSV float serialization of a reconstructed D1 threshold can move an exact score-boundary comparison by one floating-point step.",
+  "official_five_seed_D1_target_mcc": 0.707366763669491,
+  "official_five_seed_D1_target_mcc_sd": 0.03932593287365097,
+  "parent_confusion_matrices_reproduced": 25,
+  "protected_benchmark_accessed": false,
+  "reliability_source_decision": "DO_NOT_RETAIN_SOURCE_TEMPERATURE",
+  "reliability_target_decision": "DO_NOT_RETAIN_TARGET_PRIOR_TEMPERATURE",
+  "repair_rule": "For all downstream hard decisions, reconstruct each D1 threshold directly from the hash-bound outer-training inner-OOF state with the frozen D1 target-threshold algorithm. Never use the serialized paired-table threshold as the decision boundary.",
+  "retraining_performed": false,
+  "scientific_change": false,
+  "scope": "provenance/serialization only",
+  "serialized_threshold_decision_edge_cases": 1,
+  "stage": "attempt5_final_anchor_reliability_amendment_v1",
+  "status": "PASS",
+  "version": "1.0.1"
+}

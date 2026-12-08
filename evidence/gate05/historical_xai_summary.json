@@ -1,0 +1,15 @@
+{
+  "surrogate_fold_mean": {
+    "mae": 0.031044114719283394,
+    "max_abs_error": 0.898269807845354,
+    "r2": 0.6292893691132777,
+    "rmse": 0.08531686348366695,
+    "pearson": 0.8047494799113286,
+    "spearman": 0.8477938594761567
+  },
+  "refit_folds_above_ceiling": 22,
+  "refit_folds_with_decision_mismatch": 10,
+  "refit_total_mismatches": 16,
+  "refit_max_delta": 0.0152912437915802,
+  "limitation": "Fold-level surrogate summaries only; no row-level surrogate errors in the archived runner outputs. No new fitting."
+}

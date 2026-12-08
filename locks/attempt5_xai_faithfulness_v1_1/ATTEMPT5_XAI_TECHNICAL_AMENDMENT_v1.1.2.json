@@ -1,0 +1,50 @@
+{
+  "amendment_payload_sha256": "8cd0682e1d36a33f70139a9e55c12f6748496e8aa114b2c6f1360f8c002f02c6",
+  "code_sha256": {
+    "code/174_attempt5_xai_runtime_lineage_amendment_v1_1_2.py": "792376d7c9195d5d319396a147f3497a342c84fe9151a9a484d2e9a0f822afae",
+    "code/175_attempt5_xai_primary_crossfitted_v1_1_2.py": "55ead68eec24e63ce183e02f65ba74404082a3d73b5e2bf417930080ef8b32ed",
+    "code/176_attempt5_xai_primary_analyze_q1_v1_1_2.py": "e40ab193697da437e69a46261500b2444fa7879080aceee2efcabe3e4bbe466c",
+    "code/attempt5_xai_common_v1_1_2.py": "fa7e1ce6432c3bc078a00c63e001f970c52bf0236d7b8d514f3a17cf4d6b9e23",
+    "code/setup_biob3p_xai_historical_runtime_v1_1_2.sh": "61de138f3e6c9ae6a4e0e6b1a308f250e2df2329f43d168c673491ae77c810cd"
+  },
+  "created_local": "2026-09-01T15:58:25+06:00",
+  "lineage_sha256": {
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/32_stage4b3d_t4_5seed_confirm_v1.py": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+    "locks/attempt5_xai_faithfulness_v1_1/ATTEMPT5_XAI_PROTOCOL_LOCK_v1.1.json": "6a68f26f11589c3d17171a635c8af3d9d3d35084ea21a5bdfc7f38c79102b960",
+    "locks/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_EXECUTION_LOCK_v1.0.json": "fdd9926c9de89fb0f81ecb079598d5f68ed2d580298dcd93ec54a5418d494ba7"
+  },
+  "locked_science_unchanged": {
+    "D1_threshold_policy": true,
+    "MoDSF_RandomMean_LRF_MOF_semantics": true,
+    "RichRep_vs_ESM2_supergroups": true,
+    "donor_robustness": true,
+    "five_seed_crossfitted_design": true,
+    "permutation_shapley": true,
+    "predictive_model_selection": false,
+    "primary_682_peptide_cohort": true,
+    "statistics_and_multiplicity": true,
+    "support_aware_stability": true,
+    "twelve_feature_families": true
+  },
+  "new_predictive_training_or_selection": false,
+  "parent_protocol_lock_file_sha256": "6a68f26f11589c3d17171a635c8af3d9d3d35084ea21a5bdfc7f38c79102b960",
+  "parent_protocol_lock_payload_sha256": "04577f41f24cbef70754641fdfb008917070bc9d7b9865bb3ce9fe26d71654a9",
+  "protected_benchmark_accessed_by_amendment": false,
+  "reason": "Mandatory v1.1 runtime canary failed before scientific XAI outputs. Source audit found that v1.1 attempted a current-environment/deployment-style refit, while authoritative development T4 OOF predictions were generated under the historical Stage4B3C/D runtime.",
+  "repair": "Primary cross-fitted XAI must recreate each historical T4 outer-fold model using the exact Stage4B3C/D software/configuration, preprocessing seed, model seed, and original row order; it must reproduce authoritative T4 OOF probabilities and D1 hard decisions before explanation outputs are allowed.",
+  "scientific_outputs_before_amendment": false,
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "XAI_RUNTIME_LINEAGE_TECHNICAL_AMENDMENT_LOCKED_BEFORE_SCIENTIFIC_XAI_RESULTS",
+  "verified_lineage_difference": {
+    "failed_canary_runtime_tabpfn_distribution": "8.4.0",
+    "failed_v1_1_MI_seed_tag": 7701,
+    "failed_v1_1_model_seed_tag": 9901,
+    "failed_v1_1_training_row_policy": "deterministic deployment-style permutation tag 9902",
+    "historical_MI_seed_tag": 5201,
+    "historical_model_seed_tag": 9101,
+    "historical_tabpfn_distribution": "7.1.1",
+    "historical_training_row_policy": "original full-distribution order; no permutation"
+  },
+  "version": "1.1.2"
+}

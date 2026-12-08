@@ -1,0 +1,30 @@
+{
+  "calibration_changed": false,
+  "classification": "D1_DECISION_FIDELITY_FAILURE",
+  "csv_path": "/home/mahin/BioB3P_Trust/audits/attempt5_xai_faithfulness_v1_1/historical_fidelity_census_v219/ATTEMPT5_XAI_ALL25_HISTORICAL_FIDELITY_CENSUS_v219.1.1.csv",
+  "d1_hard_mismatch_rate_over_all_validation_predictions": 0.00044937508776857183,
+  "d1_hard_mismatch_total": 16,
+  "folds_committed": 25,
+  "folds_exceeding_parent_ceiling": 22,
+  "folds_passing_parent_ceiling": 3,
+  "folds_planned": 25,
+  "max_of_fold_max_abs_delta": 0.0152912437915802,
+  "median_of_fold_max_abs_delta": 0.006243273615837097,
+  "next_rule": "Do not resume intervention XAI. Historical reconstruction changes frozen D1 decisions on at least one fold.",
+  "p95_of_fold_max_abs_delta": 0.011549496650695839,
+  "parent_probability_ceiling": 0.005,
+  "payload_sha256": "00aae2e7c441cc561946c1ccb42962460c50084fa653bc0d17ba1a5718bbd6c4",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "scientific_xai_outputs_written": false,
+  "scientific_xai_values_read": false,
+  "status": "COMPLETE",
+  "summary_revision": "219.1.1",
+  "threshold_changed": false,
+  "version": "219.1",
+  "worst_fold": {
+    "fold": 1,
+    "max_abs_delta": 0.0152912437915802,
+    "seed": 202
+  }
+}

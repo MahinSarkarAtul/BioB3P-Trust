@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "final_preprotected_lock_verified": true,
+    "further_predictive_tuning_closed": true,
+    "official_metrics_verified": true,
+    "one_time_protected_prediction_verified": true,
+    "oracle_retained_as_diagnostic_only": true,
+    "prediction_csv_verified": true,
+    "single_posthoc_oracle_verified": true,
+    "xai_allowed_as_analysis_only": true
+  },
+  "closure_lock_payload_sha256": "5792980afdd24498baf77088254a4b8d64d0c3775d058f97bd1dd3fdd0baceb3",
+  "created_local": "2026-08-30T19:29:04.089587+06:00",
+  "official_auprc": 0.9598458637081576,
+  "official_auroc": 0.9516955017301038,
+  "official_mcc": 0.7778174593052023,
+  "posthoc_oracle_mcc": 0.8004987358916189,
+  "posthoc_predictions_changed": 2,
+  "stage": "attempt5_predictive_tuning_closure_v1",
+  "status": "PASS"
+}

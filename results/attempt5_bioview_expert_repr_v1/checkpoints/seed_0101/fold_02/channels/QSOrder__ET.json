@@ -1,0 +1,53 @@
+{
+  "channel": "QSOrder__ET",
+  "fingerprint": "f2612e6ed4f60abddf1fb3ad5ddd0c24d8cc7f319c9917981e2bd64342b57b5d",
+  "inner_done": [
+    1,
+    1,
+    1
+  ],
+  "inner_meta": [
+    {
+      "dimension": 46,
+      "inner_fold": 1,
+      "model_seed": 423129416,
+      "train_index_sha256": "de456efc812d9ef44ef4a9b13165ff91869bbe7dcdabc2c4ad842c6bd82769fb",
+      "train_rows": 3798,
+      "val_index_sha256": "67d66fd1935d5f4e876f094394f63f42715b0623a36580734ad3419ef4cec9d4",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 46,
+      "inner_fold": 2,
+      "model_seed": 248001641,
+      "train_index_sha256": "5470ec245e000b29bd0dbc2ddd12ac5ed97eb362cc66bcd4e3ae9bc00c141dcd",
+      "train_rows": 3798,
+      "val_index_sha256": "e9e27e4adad82096d0e1b27a01eacda3fd771290c72b8e6efacefedf80f1071b",
+      "val_rows": 1899
+    },
+    {
+      "dimension": 46,
+      "inner_fold": 3,
+      "model_seed": 1289468704,
+      "train_index_sha256": "e9add2fa41717caa67a9a5b59d38839d9c12bd2fe6790b3c3e0a39777d71424b",
+      "train_rows": 3798,
+      "val_index_sha256": "14733ab49a5ba0302ede1b3068b00b8bef45bf4014f21bf03ab6a8c32272eeeb",
+      "val_rows": 1899
+    }
+  ],
+  "outer_done": 1,
+  "outer_fold": 2,
+  "outer_meta": {
+    "dimension": 46,
+    "model_seed": 1345577024,
+    "train_index_sha256": "bfad900a7eb11b3adcdffba49a1457322b336529799b714f2bc102cd7b23c542",
+    "train_rows": 5697,
+    "val_index_sha256": "ce34c2e7917db87b5672f35c3cb675b022fe7ed47e2b0736be1958bed65dedeb",
+    "val_rows": 1424
+  },
+  "seed": 101,
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "state_npz_sha256": "168f6c447afe314c8dda39f3d93841e79c16fd5fa5c6240faf8a8d2b2f2322fe",
+  "status": "COMPLETE",
+  "version": "1.0.0"
+}

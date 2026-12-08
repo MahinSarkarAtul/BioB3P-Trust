@@ -1,0 +1,12 @@
+family,columns,nan_values,elapsed_seconds
+AAC,20,0,0.007
+DPC type 1,400,0,0.024
+CTDC,39,0,0.002
+CTDT,39,0,0.002
+CTDD,195,0,0.01
+PAAC,23,0,0.002
+QSOrder,46,0,0.003
+APAAC,26,0,0.002
+GAAC,5,0,0.001
+Moran,24,0,0.004
+Geary,24,0,0.004

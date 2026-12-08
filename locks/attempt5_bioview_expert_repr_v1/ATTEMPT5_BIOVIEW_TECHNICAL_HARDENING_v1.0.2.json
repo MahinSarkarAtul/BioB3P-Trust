@@ -1,0 +1,84 @@
+{
+  "change_scope": {
+    "acceptance": "a model is accepted only when sklearn finishes a fit with no ConvergenceWarning at locked tol=1e-5",
+    "additional_iteration_chunks": [
+      50000,
+      100000,
+      200000,
+      500000
+    ],
+    "affected_model": "SAGA elastic-net logistic meta-model only",
+    "first_attempt": "exact original max_iter=20000, warm_start=False",
+    "forbidden": [
+      "accept a warned model",
+      "change solver",
+      "relax tolerance",
+      "change regularisation",
+      "change splits",
+      "change threshold rule",
+      "change promotion gate",
+      "delete or rescore completed folds"
+    ],
+    "maximum_total_iteration_budget": 870000,
+    "retry_method": "continue from warned coefficients with warm_start=True",
+    "retry_trigger": "ConvergenceWarning only",
+    "unchanged": [
+      "solver=saga",
+      "C=1.0",
+      "penalty=elasticnet",
+      "l1_ratio=0.5",
+      "class_weight=balanced",
+      "tol=1e-5",
+      "StandardScaler",
+      "all data splits",
+      "all 36 base probability channels",
+      "all seeds",
+      "target prior=0.50",
+      "threshold objective/tie-break",
+      "P0/P1/P2 definitions",
+      "promotion rule"
+    ]
+  },
+  "created_local": "2026-08-26T19:55:01+06:00",
+  "failure_trigger": {
+    "accepted_nonconverged_model": false,
+    "location": "P1 elastic-net meta cross-fit",
+    "outer_fold": 2,
+    "seed": 505,
+    "v1_0_0_result": "ConvergenceWarning at max_iter=20000 -> fail closed",
+    "v1_0_1_result": "cold retries at 20000, 50000, 100000 all reached max_iter -> fail closed"
+  },
+  "hardened_packer_script": "code/57_pack_attempt5_bioview_evidence_hardened_v1_0_2.sh",
+  "hardened_packer_script_sha256": "51b775407bf5f1c93be0e56f641c0a9728b727f941aa393b5452d8f5708310b7",
+  "hardened_runner": "code/51_attempt5_bioview_expert_repr_v1.py",
+  "hardened_runner_sha256": "c1266f938c8499e7a3f31202fe31fb5bfe7af786684dbe4f630ad73000233462",
+  "hardening_lock_script": "code/56_attempt5_bioview_convergence_hardening_lock_v1_0_2.py",
+  "hardening_lock_script_sha256": "436b266780310999467518d1d929c39a969634f93cc3657d4c5c02a048ce69ef",
+  "lock_payload_sha256": "bf9b3055f40cb0aef9dff6ae2a23f861f1640b374845982587eedc53b59400a2",
+  "meta_warm_continuation_chunks": [
+    50000,
+    100000,
+    200000,
+    500000
+  ],
+  "original_runner_backup": "code/51_attempt5_bioview_expert_repr_v1_LOCKED_v1_0_0.py",
+  "original_runner_sha256": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+  "parent_scientific_lock": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_EXPERT_REPR_LOCK_v1.0.json",
+  "parent_scientific_lock_sha256": "42d24c6ec5c0de9e278ea1c14697008fba3e2deae96dc5b340b547fd9afa5d40",
+  "parent_v101_hardening_lock": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_TECHNICAL_HARDENING_v1.0.1.json",
+  "parent_v101_hardening_lock_sha256": "1c03e44c77260d8ebcc2e571f47f4a91e7f79b1efade63a781b5fdd96ff10e89",
+  "protected_benchmark_accessed": false,
+  "reuse_policy": {
+    "completed_folds_1_to_21": "REUSE_ALLOWED",
+    "reason": "v1.0.0 wrote PASS only when all fits converged without warning; their scientific model is unchanged",
+    "reason_partial": "all 36 base-view models are unchanged and channel checkpoints were written only after successful fits; failed meta layer has no accepted fold final",
+    "seed505_fold2_base_channel_states": "REUSE_ALLOWED"
+  },
+  "runner_revision": "1.0.2-saga-warm-continuation",
+  "scientific_design_changed": false,
+  "scientific_version": "1.0.0",
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "status": "TECHNICAL_HARDENING_SAGA_WARM_CONTINUATION",
+  "v101_runner_backup": "code/51_attempt5_bioview_expert_repr_v1_HARDENED_v1_0_1.py",
+  "v101_runner_sha256": "117e6b944c010f4db8d04964f29e84b7062a91098b74fa11217470cb2a64e41c"
+}

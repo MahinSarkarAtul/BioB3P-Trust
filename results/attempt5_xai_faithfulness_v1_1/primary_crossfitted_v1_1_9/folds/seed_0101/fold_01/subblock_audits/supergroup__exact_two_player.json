@@ -1,0 +1,17 @@
+{
+  "block": "supergroup",
+  "block_key": "exact_two_player",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/supergroup__exact_two_player.csv",
+  "data_sha256": "e406e941503002b3bf82b3e4860dfd54c9f0ad7c34be10d6c5187b6f38d7f16c",
+  "elapsed_seconds": 114.37084102630615,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "2e2a7efc5d5803a83d5cbb9bfc88d095228168ef04bca0bda0c5ae0878e8148b",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 288,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "e52bc6daa0e35559961174b33a1fc7cdabd337de86e4be7d0d73238fa7fdf66a",
+  "version": "1.1.9"
+}

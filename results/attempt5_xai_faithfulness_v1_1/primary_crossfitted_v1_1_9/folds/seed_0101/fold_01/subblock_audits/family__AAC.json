@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "AAC",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__AAC.csv",
+  "data_sha256": "242286dff2f31d52e7c3c3cace237627c6af0f99be5a11c96269d4231d5e6386",
+  "elapsed_seconds": 38.18067169189453,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "6d1d640cc5dde91eb7b52fe713612906e9e1c73c939890e3acd52ee242dfa163",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "5499315e33e4badd2bedc2dd17c7f5bceb558a17edc6cc6fca2aa6124f406402",
+  "version": "1.1.9"
+}

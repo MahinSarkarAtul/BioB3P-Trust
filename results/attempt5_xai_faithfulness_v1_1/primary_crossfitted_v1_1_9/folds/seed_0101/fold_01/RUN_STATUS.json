@@ -1,0 +1,15 @@
+{
+  "completed_subblocks": 20,
+  "current_block": "PASS faithfulness:Random_3",
+  "elapsed_minutes_this_process": 63.52252295414607,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "new_subblocks_this_process": 20,
+  "outer_fold": 1,
+  "reused_subblocks_this_process": 0,
+  "safe_stop_requested": true,
+  "seed": 101,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "total_subblocks": 70,
+  "version": "1.1.9"
+}

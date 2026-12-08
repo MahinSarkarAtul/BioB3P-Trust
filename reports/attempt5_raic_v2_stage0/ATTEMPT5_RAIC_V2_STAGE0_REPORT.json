@@ -1,0 +1,16 @@
+{
+  "artifacts": {
+    "reports/attempt5_raic_v2_stage0/TABLE_RAIC_STAGE0_Q1_SUMMARY.csv": "eda014fead18c481336b59303562f119055e4306f644a86a3e6efeef6142b1ec",
+    "results/attempt5_raic_v2_stage0/TABLE_RAIC_STAGE0_25FOLD_METRICS.csv": "3f862372eee9e1d0210b7d3c2de4df67f39752bf98045191bea642f6137fee6e"
+  },
+  "completed_local": "2026-08-31T22:02:15+06:00",
+  "distpfn_source": "official DistPFN repository formula; binary specialization",
+  "new_tabpfn_inference": false,
+  "protected_benchmark_accessed": false,
+  "ranking_invariance_check": "PASS in all 25 folds",
+  "report_payload_sha256": "32836bdeb0b0062724d85e79f4f86716418fbf1569e3929d66ecee09dff6c845",
+  "stage": "attempt5_raic_v2_stage0",
+  "status": "PASS",
+  "v2_lock_payload_sha256": "6a482cdce928d54716a9645499dad40258aaaa203167313bd0e3127700125704",
+  "version": "2.0.0"
+}

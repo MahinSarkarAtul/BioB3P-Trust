@@ -1,0 +1,17 @@
+{
+  "exact_development_overlap": 0,
+  "final_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+  "model_prediction_performed": false,
+  "negative_records": 85,
+  "opened_local": "2026-08-30T18:16:17+06:00",
+  "positive_records": 85,
+  "protected_benchmark_opened": true,
+  "protected_manifest_sha256": "8edb39070c1006be6cf667d60f86cad26bd35114ffd3aa533ee475025db5fc12",
+  "split_manifest_label_agreement": true,
+  "split_manifest_membership_agreement": true,
+  "stage": "attempt5_protected_85x85_once_v1",
+  "status": "PASS",
+  "threshold_or_model_change_allowed": false,
+  "total_records": 170,
+  "unique_sequences": 170
+}

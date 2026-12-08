@@ -1,0 +1,54 @@
+{
+  "all_25_d1_full_precision_hex_exact": true,
+  "all_25_historical_final_vs_authoritative_oof_exact": true,
+  "all_25_mi700_reconstructed_exact": true,
+  "amendment_payload_sha256": "ee849cc832552e0ac2b00261c8e912859a78be101169e197897eeab3d22617f0",
+  "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "cohorts": {
+    "donor_positive": 68,
+    "donor_rows": 136,
+    "primary_positive": 341,
+    "primary_rows": 682,
+    "shapley_positive": 32,
+    "shapley_rows": 64
+  },
+  "created_local": "2026-09-01T20:44:48+06:00",
+  "elapsed_seconds": 429.1938827037811,
+  "feature_semantics": {
+    "families": 12,
+    "fusion_dim": 2121,
+    "status": "PASS"
+  },
+  "folds_pass": 25,
+  "historical_runtime": {
+    "cuda_available": true,
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "python": "3.10.19",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.2",
+    "tabpfn_distribution": "7.1.1",
+    "tabpfn_import_path": "/home/mahin/BioB3P_Trust/.runtime_overlays/tabpfn_7_1_1/tabpfn/__init__.py",
+    "torch": "2.7.0+cu128"
+  },
+  "historical_scipy_provenance": "NOT_RECORDED_IN_STAGE4B3D_LOCK; current 1.15.2 checked as compatibility runtime only",
+  "next_gate": "one historical T4 model-fit reproduction + query-context canary",
+  "preflight_payload_sha256": "e5e1a1c2c1b0271d31c6f483be34e49820c509c9ab328e84c24dec5523091fd5",
+  "primary_protected_static_guard": {
+    "forbidden_route_tokens_absent": true,
+    "runner": "code/192_attempt5_xai_primary_crossfitted_v1_1_5.py",
+    "status": "PASS"
+  },
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "PASS",
+  "support": {
+    "rows": 35605,
+    "similarity_field": "support_similarity",
+    "stratum_field": "similarity_stratum"
+  },
+  "tabpfn_model_fit_performed": false,
+  "version": "1.1.5"
+}

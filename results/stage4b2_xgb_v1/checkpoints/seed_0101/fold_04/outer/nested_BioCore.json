@@ -1,0 +1,53 @@
+{
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "outer_fold": 4,
+  "outer_metrics": {
+    "auprc": 0.48253596231705015,
+    "auroc": 0.8769304181849731,
+    "balanced_accuracy": 0.7576782925559604,
+    "f1": 0.5138888888888888,
+    "fn": 31,
+    "fp": 39,
+    "mcc": 0.4889229107411231,
+    "precision": 0.4868421052631579,
+    "sensitivity": 0.5441176470588235,
+    "specificity": 0.9712389380530974,
+    "threshold": 0.7,
+    "tn": 1317,
+    "tp": 37
+  },
+  "outer_train_hash": "9582f9e4a25f8eff15357bb2bd85a66715abcfe8ddfc2c0116ddb0734da730b1",
+  "outer_train_rows": 5697,
+  "outer_val_rows": 1424,
+  "prediction_npz_sha256": "06fbd7227e3fc81cb29c3bf536f3c6823c616dbe2be919fda36dafaa102f15a2",
+  "procedure": "nested_BioCore",
+  "seed": 101,
+  "selected_candidate": {
+    "candidate_id": "BioCore__KNA__XGB_A_BASELINE__weighted_full",
+    "imbalance": "weighted_full",
+    "k": null,
+    "profile": "XGB_A_BASELINE",
+    "representation": "BioCore"
+  },
+  "selected_inner_metrics": {
+    "auprc": 0.3876679096056114,
+    "auroc": 0.8690540347066897,
+    "balanced_accuracy": 0.7025663311614639,
+    "f1": 0.43866171003717475,
+    "fn": 155,
+    "fp": 147,
+    "mcc": 0.4108994919890652,
+    "precision": 0.44528301886792454,
+    "sensitivity": 0.43223443223443225,
+    "specificity": 0.9728982300884956,
+    "threshold": 0.7,
+    "tn": 5277,
+    "tp": 118
+  },
+  "selected_richrep_feature_names": [],
+  "selected_richrep_feature_names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stage": "4B2",
+  "status": "PASS",
+  "threshold": 0.7,
+  "variance_kept_count_outer_train": 841
+}

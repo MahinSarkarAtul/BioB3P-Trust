@@ -1,0 +1,64 @@
+protocol_version: "1.0"
+project: "BioB3P-Trust"
+primary_track: "B-PRIMARY"
+
+protected_test:
+  positive_count: 85
+  negative_count: 85
+  development_access: false
+  rule: "No model-development script may parse protected test FASTAs."
+
+development_pool:
+  positive_count: 341
+  negative_count: 6780
+  total_count: 7121
+
+screening:
+  seeds: [101, 202, 303]
+  outer_folds: 5
+  inner_folds: 3
+  primary_metrics: [MCC, AUPRC]
+  secondary_metrics: [AUROC, balanced_accuracy, sensitivity, specificity, precision, F1]
+
+representations:
+  - BioCore
+  - RichRep
+  - BioHybrid
+
+richrep_k_grid: [100, 300, 500, 700]
+
+imbalance_screen:
+  - weighted_full
+  - undersample_1_to_5
+
+undersampling:
+  screening_draws: 3
+  finalist_draws: 5
+  expansion_rule: "Expand cheap finalist stability to 10 draws only if variance can change the model decision."
+
+selection:
+  all_distribution_or_label_dependent_steps_are_train_only: true
+  threshold_source: "inner OOF predictions only"
+  tie_break_order:
+    - higher_MCC
+    - higher_AUPRC
+    - lower_complexity
+
+classifier_funnel:
+  stage_1: "XGBoost"
+  stage_2: "TabPFN only for top 1-2 surviving representations/configurations"
+  stage_3: "Compare against frozen residue-BiGRU"
+  stage_4: "Nested OOF late fusion only if base models are complementary"
+
+finalists:
+  maximum_count_before_protected_test: 2
+  seeds: [101, 202, 303, 404, 505]
+
+stress_tests:
+  tune_on_final_outcomes: false
+  mandatory: [C_SIM, C_MATCH, C_CPP]
+  optional_if_time_tight: [C_SOURCE]
+
+claim_rule:
+  benchmark_superiority: "Only if paired 95% CI for delta MCC is entirely > 0."
+  comparable_band_note: "abs(delta MCC) < 0.03 is an operational communication band, not a formal non-inferiority margin."

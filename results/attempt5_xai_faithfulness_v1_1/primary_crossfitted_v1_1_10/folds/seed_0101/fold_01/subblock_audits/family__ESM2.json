@@ -1,0 +1,22 @@
+{
+  "block": "family",
+  "block_key": "ESM2",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/family__ESM2.csv",
+  "data_sha256": "5527fd4b6910c09581c3b84b35742ce76b0cba4370bb043191e470d91086a5be",
+  "elapsed_seconds": 0.0,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "29522816d8a602edcc826fc6a17b4986e82b1eefe6ab7bd99eeb91ef8a324594",
+  "migrated_from_v1_1_9": true,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "source_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/family__ESM2.json",
+  "source_audit_sha256": "254af70cba666548fba84a22c3af2ea60be1ff9c9731ed20543ad4480efd9695",
+  "source_data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__ESM2.csv",
+  "source_data_sha256": "0fbaf12643f93e65ee9f7e64794614353d0ae2cc9a1ba61b551ac3582856912a",
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "07aa273075be81e12d4735830855a3ad25484b8009355837fd28e308d40d7669",
+  "version": "1.1.10"
+}

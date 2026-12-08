@@ -1,0 +1,13 @@
+{
+  "challenge_tuning_performed": false,
+  "completed_local": "2026-08-29T18:20:59+06:00",
+  "cpp_challenge_only_count": 998,
+  "cpp_claim_guardrail": "CPP_CHALLENGE_ONLY results are descriptive and are not classification error rates",
+  "deployment_anchor_changed": false,
+  "hard_negative_count": 4,
+  "hard_negative_metrics_claim": "predicted-positive fraction is false-positive rate only for HARD_NEGATIVE_CONFIRMED",
+  "protected_benchmark_accessed": false,
+  "scientific_decision": "CHALLENGE_STRESS_TEST_COMPLETE_NO_TUNING",
+  "stage": "attempt5_deployment_cpp_challenge_v1",
+  "status": "PASS"
+}

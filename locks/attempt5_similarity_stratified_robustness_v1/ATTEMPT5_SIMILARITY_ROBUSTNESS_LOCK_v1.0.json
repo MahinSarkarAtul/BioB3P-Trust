@@ -1,0 +1,116 @@
+{
+  "created_local": "2026-08-29T15:04:41+06:00",
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "development_negative": 6780,
+  "development_positive": 341,
+  "development_rows": 7121,
+  "development_sequence_fingerprint_sha256": "b136f8012c77dcf9b1c47896434ef824c724de7e9c8b16d90be08962fa960939",
+  "input_and_code_sha256": {
+    "audits/attempt5_final_anchor_reliability_amendment_v1/ATTEMPT5_FINAL_ANCHOR_RELIABILITY_TECHNICAL_AMENDMENT_v1.0.1.json": "5a07acad18c1ab03cbcbad779826e6521066ed839fbadac80a2f2242023fe434",
+    "audits/attempt5_final_anchor_reliability_amendment_v1/TABLE_D1_FULL_PRECISION_THRESHOLD_RECONSTRUCTION.csv": "8c2b9b97f61643b72956117af4b427c1e631bfec17fef79778024fe27e34df5c",
+    "audits/attempt5_final_anchor_uncertainty_v1/ATTEMPT5_FINAL_ANCHOR_UNCERTAINTY_AUDIT.json": "2cf5741f30fd9b83b389637e9eca4e5a1bfbcd486b5bdde2ef8477f066f20777",
+    "code/101_attempt5_lock_similarity_robustness_v1.py": "47bdc8d31ed8913731947858867552928ea10cb72c9428679f4b6bcbba17dc1f",
+    "code/102_attempt5_similarity_robustness_preflight_v1.py": "54c72f69fbdcc378abc2cf69e788e08ca9296083eb97be4cf2026b615fbd53c1",
+    "code/103_attempt5_build_similarity_cache_v1.py": "dee6f0adbe82b7cf40eaad86e6fd54e37eaf0ac646763381b8009aa7fd3c4759",
+    "code/104_attempt5_similarity_stratified_robustness_v1.py": "33761489d1acd3069d2624b8ed586752b4044889875e29b7503c6535b1abd4c7",
+    "code/105_attempt5_similarity_robustness_q1_v1.py": "d3209e10591eb5d5d421672aca11608c69a872312d55c7d072d9ff878e1906d3",
+    "code/106_pack_attempt5_similarity_robustness_evidence_v1.sh": "9d5743d52c95af2045c7171c196983c6c417653bab5233006d311584f706170f",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_similarity_common_v1.py": "b9aa25df66365a223ca8268260cfa56e4d3595c40bd9b12dd9a0fd63d72611d9",
+    "code/attempt5_uncertainty_common_v1.py": "46cf41e8c357c17205c503d08d5d798be031444f33cd4ae97021166b11403269",
+    "locks/attempt5_final_anchor_uncertainty_v1/ATTEMPT5_FINAL_ANCHOR_UNCERTAINTY_LOCK_v1.0.json": "32af3a29f963de8e2adf3033483c7630e8dd44a2bcdb1249d1f39bc866c743e6",
+    "reports/attempt5_final_anchor_uncertainty_v1/UNCERTAINTY_Q1_CLOSURE.json": "142b95b8ddeea01d8af5be203ca48a8e1744c90442a4dc4b62b9f12bcd331b2a",
+    "results/attempt5_final_anchor_uncertainty_v1/UNCERTAINTY_OOF_PREDICTIONS.csv": "7d2f8dfdc39459c9f4433de0e8fa4ad15f734af687af661960df68700484074d",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7"
+  },
+  "lock_payload_sha256": "dae0fc3edf4651cb5dd9dc325b9f40e72f02f8e1a53ee80a25a8b3a3406c8eb6",
+  "parent_uncertainty_decision": "SELECTIVE_UNCERTAINTY_SIGNAL_SUPPORTED",
+  "performance_anchor": "T4 + D1 FROZEN",
+  "performance_search": "CLOSED",
+  "probability_source": "RAW T4",
+  "protected_benchmark_accessed": false,
+  "similarity_spec": {
+    "anchor": "frozen T4 + D1; raw T4 probability; no model or threshold change",
+    "fold_policy": {
+      "minimum_rows_per_outer_stratum": 20,
+      "outer_validation": "existing frozen T4 outer fold only",
+      "self_match": "excluded",
+      "strata": [
+        "S1_LOW",
+        "S2_MIDLOW",
+        "S3_MIDHIGH",
+        "S4_HIGH"
+      ],
+      "stratum_boundaries": "q25/q50/q75 of OUTER-TRAINING rows' own nearest-neighbor support similarities, computed with labels unused",
+      "support_pool": "complement outer-training rows only",
+      "tie_rules": "S1 <= q25; S2 (q25,q50]; S3 (q50,q75]; S4 > q75"
+    },
+    "forbidden": [
+      "TabPFN retraining",
+      "new representation search",
+      "new feature/K search",
+      "new D1 threshold fitting",
+      "new uncertainty score search",
+      "similarity threshold tuning using outer labels",
+      "protected benchmark prediction",
+      "protected benchmark similarity analysis",
+      "protected benchmark threshold tuning"
+    ],
+    "low_similarity_uncertainty_gate": {
+      "decision_negative": "LOW_SIMILARITY_UNCERTAINTY_NOT_SUPPORTED",
+      "decision_positive": "UNCERTAINTY_REMAINS_INFORMATIVE_IN_LOW_SIMILARITY",
+      "mean_fold_error_detection_auroc_gt_0_5": true,
+      "minimum_fold_wins": 15,
+      "minimum_seed_wins": 4,
+      "score": "negative frozen D1 logit-margin confidence",
+      "subset": "S1_LOW only"
+    },
+    "primary_signal_gate": {
+      "decision_negative": "SIMILARITY_RISK_SIGNAL_NOT_SUPPORTED",
+      "decision_positive": "SIMILARITY_RISK_SIGNAL_SUPPORTED",
+      "mean_fold_error_S1_minus_S4_gt_0": true,
+      "mean_fold_error_detection_auroc_gt_0_5": true,
+      "minimum_S1_worse_error_fold_wins": 15,
+      "minimum_S1_worse_error_seed_wins": 4,
+      "minimum_error_detection_fold_wins": 15,
+      "similarity_risk_score": "-support_similarity; larger means less supported / higher putative risk"
+    },
+    "protected_benchmark_accessed": false,
+    "reporting": {
+      "bootstrap": {
+        "interval": "percentile 95%",
+        "replicates": 5000,
+        "seed": 20260829,
+        "unit": "unique development peptide row_index; retain all five repeated-seed records and fixed fold-specific strata"
+      },
+      "metrics": [
+        "error_rate",
+        "target_prior_MCC",
+        "AUROC",
+        "source_AUPRC",
+        "sensitivity",
+        "specificity",
+        "balanced_accuracy",
+        "mean_D1_logit_margin",
+        "similarity_error_detection_AUROC",
+        "low_similarity_uncertainty_error_detection_AUROC"
+      ],
+      "primary_comparison": "S1_LOW versus S4_HIGH"
+    },
+    "sequence_support_measure": {
+      "definition": "For each sequence, contiguous 2-mer and 3-mer count vectors are separately L2-normalized, each family is scaled by 1/sqrt(2), and the concatenated vector cosine is used. This is a k-mer neighborhood similarity, NOT sequence identity.",
+      "dimensions": {
+        "2mer": 400,
+        "3mer": 8000,
+        "combined": 8400
+      },
+      "labels_used_to_construct_similarity": false,
+      "name": "equal-weighted contiguous 2-mer + 3-mer cosine support similarity",
+      "top_k_exactness_rule": "Within each fold, the first neighbor in the globally exact top-K list that belongs to the outer-training set is the exact training-support maximum provided at least one training neighbor occurs in top-K; otherwise fail closed.",
+      "top_k_global_neighbors": 128
+    }
+  },
+  "stage": "attempt5_similarity_stratified_robustness_v1",
+  "status": "LOCKED_BEFORE_SIMILARITY_ANALYSIS",
+  "version": "1.0.0"
+}

@@ -1,0 +1,15 @@
+{
+  "candidate_count": 36,
+  "completed_local": "2026-08-22T19:44:30+0600",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "outer_fold": 2,
+  "outer_train_hash": "850cf8a1caa52f8fee1992049be4fc298d81852fc050516b650af7f1ef780d62",
+  "procedures": [
+    "nested_BioCore",
+    "nested_RichRep",
+    "nested_BioHybrid",
+    "nested_GLOBAL"
+  ],
+  "seed": 101,
+  "status": "PASS"
+}

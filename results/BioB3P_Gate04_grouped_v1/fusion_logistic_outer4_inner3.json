@@ -1,0 +1,10 @@
+{
+  "MI_seed": 1304681800,
+  "branch": "fusion_logistic",
+  "fit_predict_seconds": 0.8839711119981075,
+  "inner": 3,
+  "lock_sha256": "2e7c900d1eb925e57ecb18aad9824a715592a4319558ee56d04f34140aaf6e3d",
+  "model_seed": 431088001,
+  "npz_sha256": "eb9098cbf0c63f5cb7392fdd0393ebce2666728e4c81a720f99435c93cb3071a",
+  "outer": 4
+}

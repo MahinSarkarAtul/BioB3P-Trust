@@ -1,0 +1,76 @@
+{
+  "allowed_non_predictive_work": [
+    "XAI and explanation-faithfulness analysis on the frozen predictor",
+    "feature-attribution stability analysis",
+    "perturbation/faithfulness diagnostics that do not alter the predictor",
+    "figures and tables from already-saved predictions/evidence",
+    "error analysis and descriptive subgroup analysis",
+    "literature and novelty verification",
+    "manuscript and supplement preparation",
+    "reproducibility/evidence-pack auditing"
+  ],
+  "bound_artifact_sha256": {
+    "code/139_attempt5_posthoc_protected_threshold_oracle_diagnostic_v1.py": "0e623c2d2080b485eece87688b65e423dcb175aa368e0685c77776af8db7a50c",
+    "locks/attempt5_final_preprotected_freeze_v1/ATTEMPT5_FINAL_PREPROTECTED_FREEZE_LOCK_v1.0.json": "ba65a6fb37ab4657401f1afcbc6233b0f318376263cc9d1003fdb34c0c2325d9",
+    "reports/attempt5_posthoc_protected_threshold_oracle_v1/POSTHOC_THRESHOLD_ORACLE_CURVE.csv": "2162efb0e870b26bbf9e276356d802b3a8d6ee94e7a911065a2800c69821efaa",
+    "reports/attempt5_posthoc_protected_threshold_oracle_v1/POSTHOC_THRESHOLD_ORACLE_SUMMARY.json": "0b0659d0640c2bcbfa5123a46f0ec9c417174472cd662dad2d84d2f20f0b9b9e",
+    "results/attempt5_protected_85x85_once_v1/PROTECTED_85X85_FROZEN_PREDICTIONS.csv": "d9f0db67c890988e60ad908be9552eb45f3990ce8602319d5c6b7fd3a459aae2",
+    "results/attempt5_protected_85x85_once_v1/PROTECTED_85X85_METRICS.json": "40b83c5c049eca28ab27c77f2796c2460897cac2f18ab946c7af2f135f17e3ce",
+    "results/attempt5_protected_85x85_once_v1/PROTECTED_85X85_PREDICTION_AUDIT.json": "0b5645fc5728888e914101205904e2d0e4e1db5f398b379ca3af42b41f01e473"
+  },
+  "created_local": "2026-08-30T19:29:04.089587+06:00",
+  "final_preprotected_lock_payload_sha256": "6f9fb27fd988cc5eb772e68a505589f41d09fcd367c73cd329a57cd74cf75051",
+  "lock_payload_sha256": "5792980afdd24498baf77088254a4b8d64d0c3775d058f97bd1dd3fdd0baceb3",
+  "official_protected_result": {
+    "auprc": 0.9598458637081576,
+    "auroc": 0.9516955017301038,
+    "balanced_accuracy": 0.888235294117647,
+    "event": "ONE_TIME_FROZEN_EVENT",
+    "f1": 0.8848484848484849,
+    "fn": 12,
+    "fp": 7,
+    "mcc": 0.7778174593052023,
+    "precision": 0.9125,
+    "prediction_csv_sha256": "d9f0db67c890988e60ad908be9552eb45f3990ce8602319d5c6b7fd3a459aae2",
+    "sensitivity": 0.8588235294117647,
+    "specificity": 0.9176470588235294,
+    "threshold": 0.050780270248651505,
+    "threshold_hex": "0x1.9ffdf20000000p-5",
+    "tn": 78,
+    "tp": 73
+  },
+  "permanently_forbidden_for_current_paper": [
+    "protected-label-informed threshold tuning",
+    "new threshold objectives or operating-point searches",
+    "post-protected calibration or recalibration",
+    "new feature selection or changing MI K because of protected outcomes",
+    "new architecture/model selection because of protected outcomes",
+    "new hyperparameter search because of protected outcomes",
+    "ensemble seed subset selection or seed weighting using protected outcomes",
+    "post-protected probability fusion or reliability-gate optimization",
+    "retraining/reselection intended to improve the current 85+85 score",
+    "promotion of the post-hoc oracle MCC as the official protected result"
+  ],
+  "scientific_scope": "BioB3P-Trust current manuscript using the released B3BPFN 85+85 protected benchmark.",
+  "single_posthoc_threshold_diagnostic": {
+    "may_replace_official_result": false,
+    "may_update_deployment_threshold": false,
+    "mcc": 0.8004987358916189,
+    "mcc_delta_vs_official": 0.02268127658641661,
+    "predictions_changed": 2,
+    "status": "DIAGNOSTIC_ONLY_NOT_A_VALID_PROTECTED_RESULT",
+    "threshold": 0.04614919126033775
+  },
+  "stage": "attempt5_predictive_tuning_closure_v1",
+  "status": "PREDICTIVE_TUNING_CLOSED_PERMANENTLY_FOR_CURRENT_PAPER",
+  "version": "1.0.0",
+  "xai_boundary": {
+    "xai_is_next_scientific_stage": true,
+    "xai_must_not_change_calibration": true,
+    "xai_must_not_change_features": true,
+    "xai_must_not_change_model": true,
+    "xai_must_not_change_threshold": true,
+    "xai_must_not_select_seed_or_ensemble_weight": true,
+    "xai_results_are_interpretive_not_model_selection": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "basis": {
+    "census_classification": "D1_DECISION_FIDELITY_FAILURE",
+    "census_path": "audits/attempt5_xai_faithfulness_v1_1/historical_fidelity_census_v219/ATTEMPT5_XAI_ALL25_HISTORICAL_FIDELITY_CENSUS_v219.1.1.json",
+    "census_sha256": "b6d313d78c0eda5cac0f9b12c218acd904e4a35ad7ce0d24160d95af2b6b451b",
+    "d1_hard_mismatches_total": null,
+    "folds_gt_0_005": null,
+    "folds_le_0_005": null,
+    "worst_fold": {
+      "fold": 1,
+      "max_abs_delta": 0.0152912437915802,
+      "seed": 202
+    }
+  },
+  "classification": "INTERVENTION_XAI_CLOSED_HISTORICAL_STATE_NOT_RESTORABLE",
+  "payload_sha256": "c83070b37a999ac7e211343b03812e15ae58488cadf1619de6f8a5c9311b850b",
+  "predictor_threshold_calibration_changed": false,
+  "protected_benchmark_accessed": false,
+  "scientific_rule": {
+    "existing_seed101_fold1_intervention_outputs": "archive_exploratory_only",
+    "final_interpretability_route": "cross_fitted_surrogate_of_frozen_teacher_outputs",
+    "fresh_refit_intervention_xai_primary_claims": false,
+    "frozen_predictive_results": "unchanged",
+    "surrogate_claim_semantics": "Explains a validated surrogate approximation to frozen T4 outputs; not the exact historical TabPFN object."
+  },
+  "status": "LOCKED",
+  "version": "220.1"
+}

@@ -1,0 +1,131 @@
+{
+  "code_sha256": {
+    "code/157_attempt5_lock_raic_v2.py": "5985a651ca8683b8aeb516a8a3010efee99edd77db883a9500c47e3156ef7352",
+    "code/158_attempt5_raic_stage0_distpfn_v2.py": "8b8e008d3a9fe9c255328c58a4347e4f3d143bb0ff7ad56f453ab09c3189df27",
+    "code/159_attempt5_raic_stageA_gate_v2.py": "d107ae05ac1e6c4fbcfd01218e96a5457107b3d391645b3141b46a9963e17631",
+    "code/160_cleanup_superseded_raic_v1.py": "da66e5c756b32289471027848a1f3989dd85ed8f12b039b0704ef24f57465995",
+    "code/attempt5_raic_next_v2.py": "87e7f252dc5c50ecc156d8b6987d6d4882fae6befe4919923d22aeac24162939"
+  },
+  "created_local": "2026-08-31T22:01:56+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "rows": 7121
+  },
+  "deferred_until_stageA_pass": [
+    "natural-nearest k=32",
+    "similarity-weighted kNN",
+    "nested R2 global/local fusion",
+    "remaining seeds",
+    "ESM-only/MI-only ablations",
+    "32+32 sensitivity",
+    "homology-exclusion sensitivity",
+    "S1/S2 support-rescue closure"
+  ],
+  "dependency_sha256": {
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_raic_common_v1.py": "e8e03ce7bdc0ece2662b191f1a46edb34edabeb667002f96b0bc9f204e6a6bf5"
+  },
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "8.4.0"
+    }
+  },
+  "execution_thermal_guard": {
+    "cpu_threads": 8,
+    "linux_affinity": "first 8 currently allowed logical CPUs",
+    "pause_resume": "atomic checkpoint after every completed chunk; interrupted current chunk is deterministically recomputed",
+    "stageA_chunk_size": 128,
+    "threadpool_limit": 8
+  },
+  "lock_payload_sha256": "6a482cdce928d54716a9645499dad40258aaaa203167313bd0e3127700125704",
+  "parent_artifact_sha256": {
+    "audits/attempt5_raic_balanced_retrieval_v1/ATTEMPT5_RAIC_RUNTIME_CANARY_v1.0.json": "1df1fba38d10b9162a15bd4291ef3a51b1652aa29968afa7bf54d66bfe714496",
+    "locks/attempt5_raic_balanced_retrieval_v1/ATTEMPT5_RAIC_PROTOCOL_LOCK_v1.0.json": "c2ad9cc7e6aa41e3d6c329f52aaae1794f62c57e2f4d4c3f827054b2fd10d90a",
+    "locks/attempt5_raic_balanced_retrieval_v1/ATTEMPT5_RAIC_TECHNICAL_AMENDMENT_v1.0.1.json": "7819d526772bb9474e6319632c1de7739241440c7c1c944bf5ea01f53415dfd3"
+  },
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_raic_v2",
+  "stage0": {
+    "D1": "existing frozen fold-specific D1 threshold",
+    "distpfn_formula": "official repository recipe: normalize(y_prob * mean_test_y_prob / training_class_prior)",
+    "distpfn_threshold": 0.5,
+    "folds": "5 seeds x 5 outer folds",
+    "name": "DistPFN prior-effect diagnostic",
+    "purpose": "quantify prior correction without retrieval; diagnostic, not a new search branch",
+    "source": "existing frozen T4 outer-OOF predictions only; no new TabPFN inference"
+  },
+  "stageA": {
+    "arms": [
+      "C_BALANCED_RANDOM_16x16",
+      "R1_BALANCED_NEAREST_16x16"
+    ],
+    "borderline_confirmation_seed": 202,
+    "each_development_row": "held out exactly once per Stage-A seed",
+    "gate": {
+      "borderline": "run Seed 202 once under identical frozen protocol; do not retune",
+      "clear_fail": "both mean ranking deltas <=0 OR Random wins AUPRC >=4/5 folds",
+      "clear_pass": "mean \u0394AUPRC>0 AND mean \u0394AUROC>0 AND R1 AUPRC wins >=4/5 folds"
+    },
+    "local_classifier": "frozen TabPFN V2.6 on the same fold-local MI700 rows",
+    "local_context": {
+      "negative": 16,
+      "positive": 16,
+      "total": 32
+    },
+    "name": "retrieval relevance mechanism gate",
+    "no_R2_in_stageA": true,
+    "no_inner_threshold_search": true,
+    "outer": "StratifiedKFold(5, shuffle=True, random_state=seed)",
+    "primary_metrics": [
+      "AUPRC via sklearn average_precision_score",
+      "AUROC"
+    ],
+    "primary_seed": 101,
+    "retrieval_memory": "outer-training rows only",
+    "secondary_fixed_threshold_metrics": {
+      "metrics": [
+        "MCC",
+        "target-MCC",
+        "sensitivity",
+        "specificity",
+        "balanced accuracy"
+      ],
+      "threshold": 0.5
+    },
+    "views": {
+      "ESM2": "1280D row-L2-normalized cosine similarity",
+      "MI700": "outer-training-only Fusion2121 -> impute(0) -> variance -> StandardScaler -> mutual-information top700 -> Euclidean distance",
+      "fusion": "fixed equal 50/50 percentile rank; no learned weights"
+    }
+  },
+  "status": "RAIC_V2_PROTOCOL_LOCKED_DEVELOPMENT_ONLY",
+  "supersedes_execution_route": {
+    "finalized_parent_predictive_folds_seen": 0,
+    "parent_protocol_lock_payload_sha256": "3814dcee7cbb1d4931ba71b110e27cf234963d97832130924caefb868d4c97ef",
+    "parent_seed101_gate_seen": false,
+    "parent_stage": "attempt5_raic_balanced_retrieval_v1",
+    "parent_technical_amendment_payload_sha256": "971614f4737a2e752749e91d1cdb81ae2999f9efa397a5183e96e76d270741ea",
+    "reason": "Pre-performance computational triage after runtime canary PASS. The v1 full nested Seed-101 runner was manually interrupted before any finalized outer-fold predictive metric was emitted; v2 first tests retrieval relevance using one outer-held-out prediction per development peptide before any nested R2 fusion."
+  },
+  "tabpfn": {
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "inference_precision": "autocast",
+    "model_version": "V2.6",
+    "n_estimators": 8,
+    "scientific_batch_size": 64,
+    "softmax_temperature": 0.9
+  },
+  "version": "2.0.0"
+}

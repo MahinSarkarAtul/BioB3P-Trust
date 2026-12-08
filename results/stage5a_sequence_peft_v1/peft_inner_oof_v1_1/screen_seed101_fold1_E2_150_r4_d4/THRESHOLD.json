@@ -1,0 +1,9 @@
+{
+  "execution_lock_sha256": "ba8ef88dce2138c1e20a8e93c74a974272d4d50fe64a17532b0cae77b499cd60",
+  "inner_folds": 3,
+  "inner_oof_mcc": 0.4037277646598095,
+  "n_oof": 5696,
+  "protected_test_loaded": false,
+  "threshold": 0.75,
+  "threshold_signature": "a534409a876f9570a6f10193fc955ca38784f162a95a087cddbdd6570954bc3b"
+}

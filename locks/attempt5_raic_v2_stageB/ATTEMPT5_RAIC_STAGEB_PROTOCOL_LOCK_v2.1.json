@@ -1,0 +1,135 @@
+{
+  "activation": {
+    "parent_v2_lock_payload_sha256": "6a482cdce928d54716a9645499dad40258aaaa203167313bd0e3127700125704",
+    "reason": "Stage B was explicitly deferred in the v2 lock and is activated only after the predeclared Seed-101 Stage-A clear-pass gate. No Stage-B predictive result existed at this lock.",
+    "stageA_gate_decision": "CLEAR_PASS_PROCEED_TO_STAGE_B",
+    "stageA_gate_report_payload_sha256": "b894f4f01d24c3bca0639ac68f653e69473fe25261a744898a3f837dbfcb6b91"
+  },
+  "code_sha256": {
+    "code/161_attempt5_lock_raic_stageB_v2.py": "4aae0400af4583a7db0df4241a165ae05f6be5df61d963a771fa53fb86a06596",
+    "code/162_attempt5_raic_stageB_controls_v2.py": "49117332c09fff62acd5bfee3d63b40d518cb988c99b0d2d5ac8339fa2999dd6",
+    "code/163_pack_attempt5_raic_stageB_evidence_v2.sh": "74a755893323f42e6b9bdb13819ede38aa2f2b4936a2fadfd59c7577cd2e83f8"
+  },
+  "created_local": "2026-09-01T00:49:23+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "negative": 6780,
+    "positive": 341,
+    "rows": 7121
+  },
+  "deferred_until_stageB_pass": [
+    "nested R2 global/local fusion",
+    "remaining four seeds",
+    "ESM-only/MI-only retrieval ablation",
+    "32+32 sensitivity",
+    "homology-exclusion sensitivity",
+    "S1/S2 support-rescue closure",
+    "XAI closure"
+  ],
+  "dependency_sha256": {
+    "code/159_attempt5_raic_stageA_gate_v2.py": "d107ae05ac1e6c4fbcfd01218e96a5457107b3d391645b3141b46a9963e17631",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_raic_common_v1.py": "e8e03ce7bdc0ece2662b191f1a46edb34edabeb667002f96b0bc9f204e6a6bf5",
+    "code/attempt5_raic_next_v2.py": "87e7f252dc5c50ecc156d8b6987d6d4882fae6befe4919923d22aeac24162939"
+  },
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "8.4.0"
+    }
+  },
+  "execution": {
+    "chunk_size": 128,
+    "cpu_threads": 8,
+    "outer_folds": 5,
+    "pause_resume": "atomic checkpoint after every completed chunk; current interrupted chunk is deterministically recomputed",
+    "reuse": "Stage-A random-balanced and nearest-balanced probabilities/neighbors are hash-verified and reused; no Stage-A TabPFN context is recomputed",
+    "seed": 101
+  },
+  "lock_payload_sha256": "b2a0f046e8ce31265a763ece3b55b20c917be830cf1b1f1d14c772c8c391fbb6",
+  "parent_input_sha256": {
+    "locks/attempt5_raic_v2/ATTEMPT5_RAIC_V2_PROTOCOL_LOCK_v2.0.json": "8d82b0d7c6427c26f1809ae914d2de80764b2a0478d124e0161405792124e8b5",
+    "reports/attempt5_raic_v2_stage0/ATTEMPT5_RAIC_V2_STAGE0_REPORT.json": "7ae9429bc2784eecbaa292638e360ef98802762b5f178a6137e1ca55aa8fc3e9",
+    "reports/attempt5_raic_v2_stageA/ATTEMPT5_RAIC_STAGEA_SEED101_GATE.json": "b200d3899bf8fdc2440c4c73c636504c6881e27330014c23951aa3257e2d4a69",
+    "reports/attempt5_raic_v2_stageA/RAIC_STAGEA_SEED101_OOF_PREDICTIONS.csv": "e626ed31eead64f8073cefe79cd82a68288d7c345b8471903461aa4f8a923fe4",
+    "reports/attempt5_raic_v2_stageA/TABLE_RAIC_STAGEA_SEED101_FOLD_METRICS.csv": "f19b4319b72ccc4b14c5973a7b969affbae1656b5d44356b7efe122bb998100e",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_01/RAIC_STAGEA_FOLD_FINAL.json": "1d625e608a73e2b7bf3a28e8e8fa608aae0101fdcf8197dc732093ab72f3cbd4",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_01/RAIC_STAGEA_FOLD_PREDICTIONS.csv": "cb688450a9174d5c4d17068cabfb376ce254f5039f169ee9f8f27ee4aa7ffb52",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_01/RAIC_STAGEA_FOLD_RETRIEVAL.csv": "2bbae9fe5b5018bccf231c718af3714257d17a2b0de48df1222f1f44029357a7",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_02/RAIC_STAGEA_FOLD_FINAL.json": "966c799067199a78f7939f7771c0f9c00fac2b64db85e7dc76db38494114ed17",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_02/RAIC_STAGEA_FOLD_PREDICTIONS.csv": "d6e49f4a28a866fd8970691f3d5873adbd068271661b66a91bc738771a9fb04d",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_02/RAIC_STAGEA_FOLD_RETRIEVAL.csv": "8c1f2cfcd514699293c88a19a6b98fe3cb6bd9d3ccbf840c7aa499054219dc71",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_03/RAIC_STAGEA_FOLD_FINAL.json": "5992882169bc13d673fb13f108e7bf4b04550c2f1d5f2d84e24c0a846154a2a6",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_03/RAIC_STAGEA_FOLD_PREDICTIONS.csv": "063b1d8f267e22b6b823bfe704a5bb26f04b863c051be1293fc20f5194da37ab",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_03/RAIC_STAGEA_FOLD_RETRIEVAL.csv": "ac420427c90e4ba1499b11cc2e92e99820e1302391f06158fe4858a3870bf9ea",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_04/RAIC_STAGEA_FOLD_FINAL.json": "02fed4ebda85ce4c08fb438ad1dbbb9ff0b760bc0a9b00bcc3167a2b5cb1874f",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_04/RAIC_STAGEA_FOLD_PREDICTIONS.csv": "37ce8152f5d0834632dba5d74f4abbe89aa75c4a461fb7a7d710820518803827",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_04/RAIC_STAGEA_FOLD_RETRIEVAL.csv": "c57741ef0d07ed486127f877e0a07b737992595fe5ad6d516acf037fbf643ccd",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_05/RAIC_STAGEA_FOLD_FINAL.json": "b700b2ac0f2345aabcb6296c8ee2e52103224ed4ba2f3bf1f2cb8d8157c0205f",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_05/RAIC_STAGEA_FOLD_PREDICTIONS.csv": "e999092e1d1e0a44f2b26d19e89747087289fa21ea35e7acb920de87e8e3c323",
+    "results/attempt5_raic_v2_stageA/seed_0101/fold_05/RAIC_STAGEA_FOLD_RETRIEVAL.csv": "d54fbbadae535973e12e171ebdce351b7425752e5f29c6700bcb5327637f5711"
+  },
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_raic_v2_stageB",
+  "stageB": {
+    "arms": {
+      "BALANCED_NEAREST_16x16_WEIGHTED_KNN": "new cheap score on the exact Stage-A R1 32 neighbors",
+      "C_BALANCED_RANDOM_16x16": "hash-verified Stage-A reuse",
+      "NATURAL_NEAREST_K32_TABPFN": "new: top 32 over the full outer-training memory without class separation",
+      "R1_BALANCED_NEAREST_16x16_TABPFN": "hash-verified Stage-A reuse"
+    },
+    "gate": {
+      "class_balance_earned": "mean(R1-NATURAL) \u0394AUPRC>0 AND mean \u0394AUROC>=0 AND R1 AUPRC wins >=4/5 folds",
+      "decision_balance_fail": "CLASS_BALANCE_NOT_EARNED_STOP_BEFORE_STAGE_C",
+      "decision_balance_only": "BALANCED_RETRIEVAL_EARNED_BUT_TABPFN_NOT_EARNED_REVIEW_SIMPLER_LOCAL",
+      "decision_both": "CLEAR_PASS_PROCEED_TO_STAGE_C_TABPFN",
+      "tabpfn_earned_over_knn": "mean(R1-KNN) \u0394AUPRC>0 AND mean \u0394AUROC>=0 AND R1 AUPRC wins >=4/5 folds"
+    },
+    "natural_k": 32,
+    "natural_single_class_rule": "If a natural k=32 context contains only one label, do not invoke binary TabPFN; use the empirical single-class probability (0 or 1) and record the fallback. This is fixed before Stage-B inference and exposes majority-class flooding rather than silently injecting an opposite-class example.",
+    "no_threshold_search": true,
+    "primary_metrics": [
+      "AUPRC via sklearn average_precision_score",
+      "AUROC"
+    ],
+    "purpose": "Separate the benefit of class-separated retrieval from ordinary local retrieval, and test whether frozen local TabPFN adds value beyond a cheap similarity-weighted neighbor vote.",
+    "retrieval_geometry": "same fixed equal 50/50 percentile-rank fusion of ESM2 cosine and fold-local MI700 standardized Euclidean used in Stage A",
+    "secondary_fixed_threshold_metrics": {
+      "metrics": [
+        "MCC",
+        "target-MCC",
+        "sensitivity",
+        "specificity",
+        "balanced accuracy",
+        "precision"
+      ],
+      "threshold": 0.5
+    },
+    "weighted_knn": {
+      "learned_parameters": false,
+      "neighbors": "exact Stage-A balanced 16+16 neighbors",
+      "ranks": "within those 32 rows, deterministic one-based ranks separately for MI distance and ESM cosine",
+      "score": "sum(weight * label) / sum(weight)",
+      "weight": "0.5*(1/rank_MI + 1/rank_ESM)"
+    }
+  },
+  "status": "RAIC_V2_STAGEB_PROTOCOL_LOCKED_DEVELOPMENT_ONLY",
+  "tabpfn": {
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "inference_precision": "autocast",
+    "model_version": "V2.6",
+    "n_estimators": 8,
+    "scientific_batch_size": 64,
+    "softmax_temperature": 0.9
+  },
+  "version": "2.1.0"
+}

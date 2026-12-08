@@ -1,0 +1,98 @@
+{
+  "bootstrap_replicates": 5000,
+  "bootstrap_unit": "unique development peptide row_index with all seed records retained",
+  "candidate_ranking_is_promotion": false,
+  "decision": "COMPLEMENTARITY_AUDIT_COMPLETE_NO_FUSION_PROMOTION",
+  "development_rows": 7121,
+  "environment": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "python": "3.10.19"
+  },
+  "hard_error_interpretation": "policy-specific descriptive complementarity; sequence thresholds are not retuned to target prior",
+  "highest_complementarity_candidate": "E2_150",
+  "matched_records_per_pair": 21363,
+  "matched_seeds": [
+    101,
+    202,
+    303
+  ],
+  "new_model_training_performed": false,
+  "new_threshold_fitting_performed": false,
+  "next_action_guardrail": "Do not fit a fusion model from this script. Review this locked audit first. Any fusion must be defined in a new pre-result scientific lock.",
+  "output_sha256": {
+    "SEQCOMP_ALIGNED_OOF.csv": "fa60dac5610770498d4437fdd753ec2744afcd1d44cd660ba0b6aa395fbef29d",
+    "TABLE_SEQCOMP_BY_FOLD.csv": "d59fcce9fd5bce91cfe39185801169a7026fbc0e5308a98e71b62e6108566c9e",
+    "TABLE_SEQCOMP_BY_SEED.csv": "9629b5dc8f3c2032c41b68ccec66aa6beff2b062eba463c9208629f19d22cf03",
+    "TABLE_SEQCOMP_PAIR_SUMMARY.csv": "2cc047cd2d40abd126ee20c17726f27efa00651b5962f803d433bb41f744bb67"
+  },
+  "pair_results": {
+    "E2_150": {
+      "error_indicator_corr": 0.2012252529965221,
+      "median_seed_spearman": 0.7392572661546556,
+      "net_unique_correct_rate": 0.07208725366287506,
+      "net_unique_correct_rate_ci95": [
+        0.06544024715629827,
+        0.07887468988437954
+      ],
+      "pearson_probability": 0.7228703123934498,
+      "sequence_only_correct_rate": 0.09380704957168937,
+      "sequence_only_correct_rate_ci95": [
+        0.08804943125965455,
+        0.09993914712353134
+      ],
+      "spearman_probability": 0.7345056889732172,
+      "t4_error_rescue_rate": 0.8527659574468085,
+      "t4_error_rescue_rate_ci95": [
+        0.8314749999112182,
+        0.8729282882288572
+      ],
+      "t4_fn_rescue_rate": 0.010752688172043012,
+      "t4_fn_rescue_rate_ci95": [
+        0.0,
+        0.027472527472527472
+      ],
+      "t4_fp_rescue_rate": 0.9251386321626618,
+      "t4_fp_rescue_rate_ci95": [
+        0.9109545454545455,
+        0.9389213430758288
+      ]
+    },
+    "E2_650": {
+      "error_indicator_corr": 0.22246310311523734,
+      "median_seed_spearman": 0.763079947656491,
+      "net_unique_correct_rate": 0.07143191499321257,
+      "net_unique_correct_rate_ci95": [
+        0.06492533820156345,
+        0.07803328184243784
+      ],
+      "pearson_probability": 0.7308441444700645,
+      "sequence_only_correct_rate": 0.09235594251743669,
+      "sequence_only_correct_rate_ci95": [
+        0.08673875392032954,
+        0.09830080044937509
+      ],
+      "spearman_probability": 0.7608142394708108,
+      "t4_error_rescue_rate": 0.8395744680851064,
+      "t4_error_rescue_rate_ci95": [
+        0.8185272372523406,
+        0.8589356619083248
+      ],
+      "t4_fn_rescue_rate": 0.03225806451612903,
+      "t4_fn_rescue_rate_ci95": [
+        0.009851009369264948,
+        0.059782608695652176
+      ],
+      "t4_fp_rescue_rate": 0.9089648798521257,
+      "t4_fp_rescue_rate_ci95": [
+        0.894449373167526,
+        0.9225354547756803
+      ]
+    }
+  },
+  "protected_benchmark_accessed": false,
+  "scientific_lock_payload_sha256": "c749fef9a17af0d8b1f01d856c40df61f4e65d9c9dbe055613bb6d4022b71a1d",
+  "stage": "attempt5_sequence_complementarity_v1",
+  "status": "PASS",
+  "version": "1.0.0"
+}

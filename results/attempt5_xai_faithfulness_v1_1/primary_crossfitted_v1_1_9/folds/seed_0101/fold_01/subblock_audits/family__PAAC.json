@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "PAAC",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__PAAC.csv",
+  "data_sha256": "af507a66e2928a58d41786c598245430f283f8c36a2803caa7ddc43c992d2ce8",
+  "elapsed_seconds": 38.006654500961304,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "0d2b6246167c7b737b72013908cacfacee85dc66bf9e6181257897c0876b29f8",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "c0347266ba26397afce812365b10719978697f374f4041bf116a8b8c7eb983cd",
+  "version": "1.1.9"
+}

@@ -1,0 +1,29 @@
+{
+  "completed_local": "2026-08-29T14:32:37+06:00",
+  "conformal_claim_guardrail": "cross-fitted development diagnostic with empirical held-out coverage only; NOT claimed as an exact finite-sample conformal guarantee for the outer model or protected benchmark",
+  "conformal_primary_alpha": 0.1,
+  "conformal_primary_mean_fold_coverage": 0.9151240488862605,
+  "conformal_primary_mean_negative_coverage": 0.914896755162242,
+  "conformal_primary_mean_positive_coverage": 0.9196845694799659,
+  "conformal_primary_mean_set_size": 1.1629018923713779,
+  "conformal_primary_nominal_coverage": 0.9,
+  "full_precision_D1_decisions_reproduced": 35605,
+  "lock_payload_sha256": "ed619ceb3d6418c574cd0e66829b833e5408c36f2c6c713a9ba2cccfc831ffc2",
+  "new_model_training_performed": false,
+  "official_D1_target_mcc_reproduced": 0.707366763669491,
+  "performance_anchor": "T4 + D1",
+  "probability_source": "RAW T4",
+  "protected_benchmark_accessed": false,
+  "selective_uncertainty_decision": "SELECTIVE_UNCERTAINTY_SIGNAL_SUPPORTED",
+  "selective_uncertainty_gate": {
+    "error_detection_fold_wins_gt_0_5": 25,
+    "mean_fold_delta_error_rate_80_minus_full": -0.05816077271831263,
+    "mean_fold_error_detection_auroc": 0.8528242130953312,
+    "pass": true,
+    "risk_reduction_fold_wins": 25,
+    "risk_reduction_seed_wins": 5
+  },
+  "stage": "attempt5_final_anchor_uncertainty_v1",
+  "status": "PASS",
+  "version": "1.0.0"
+}

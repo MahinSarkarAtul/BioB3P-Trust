@@ -1,0 +1,94 @@
+{
+  "amendment_payload_sha256": "c1715fc274da1022aedbf2f8ac9b22d7c53541edee6d2354307e8f60d97eb57e",
+  "asset_sha256": {
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_GROUP_SELECTION_STABILITY.pdf": {
+      "bytes": 19612,
+      "sha256": "26e74827e37b886e6f234bf78f9970d428304b7305f9964a698bace3ce13f914"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_GROUP_SELECTION_STABILITY.png": {
+      "bytes": 527375,
+      "sha256": "101ebe38441767995d5b0a98a1b33bedc50f675f045df8311fd8a000268c8c93"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_GROUP_SELECTION_STABILITY.svg": {
+      "bytes": 54234,
+      "sha256": "1c7c7ca3d96003930cb8b55509968859e7b8d4767d34b7998690ce97c2ab9183"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_PAIRWISE_JACCARD.pdf": {
+      "bytes": 18612,
+      "sha256": "6ccb4d81a41fee2bcd2f8b00b8da089334d23ca996cfe2ee9395cbbf7b2d5923"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_PAIRWISE_JACCARD.png": {
+      "bytes": 274178,
+      "sha256": "7b005ef837aeae894d161195df974e12f69bf680b8fb0d7d7feebc4c9e38a3a7"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_PAIRWISE_JACCARD.svg": {
+      "bytes": 45272,
+      "sha256": "d15d9a4d5ac1ab13b924b4f05e8bd7b8768b054616daa42621076fec3d9dc416"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_RICHREP_ESM_SELECTION_SHARE.pdf": {
+      "bytes": 11495,
+      "sha256": "33e863d108b5691aae241add9530af21f692386240fc8f98b1bd4a33e8f45fe7"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_RICHREP_ESM_SELECTION_SHARE.png": {
+      "bytes": 259508,
+      "sha256": "e1da619df72d0e1cc9516307ae1608ced6cad0f9e27e91f0dab7a75aa1581c5a"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/FIG_MI700_RICHREP_ESM_SELECTION_SHARE.svg": {
+      "bytes": 30427,
+      "sha256": "f9cdf6cfa83ffb7764bd42042dcda9ee7d1bdad7e5febd7596a8dc3b0ba5431e"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/TABLE_MI700_BLOCK_SELECTION_SHARE.csv": {
+      "bytes": 117,
+      "sha256": "c0259dc3a54e157229d52717ec1f5dc4f365127e4c5c95f4d5297b4ad7fa980e"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/TABLE_MI700_FASTCLOSURE_SUMMARY.csv": {
+      "bytes": 268,
+      "sha256": "3140c72945240fd1f119a9939a68cf88616f917fe9ca6bae31cba92d5b03d429"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/TABLE_MI700_GROUP_STABILITY.csv": {
+      "bytes": 2880,
+      "sha256": "53873d732fc3665309d117ed1e9c08657257c259b734fdce99f601d6bfb5b6d0"
+    },
+    "reports/attempt5_explanation_stability_v1/mi_only_fastclosure/TABLE_TOP20_STABLE_RICHREP_FEATURES.csv": {
+      "bytes": 1243,
+      "sha256": "8b927b7af9e99d53b83a7b47fb668d0cf0b0c6ae9431578e1302adfe3e898784"
+    }
+  },
+  "challenge_predictions_used": false,
+  "created_local": "2026-08-29T19:52:45+06:00",
+  "fastclosure_version": "1.0.0",
+  "lock_payload_sha256": "eeea66865de48d31925bcf9bcca542da8518b2b7e0dba23fae6027a268b1b0e9",
+  "main_result": {
+    "esm2_selected_occurrence_share": 0.5570857142857143,
+    "features_selected_all_25_folds": 259,
+    "pairwise_jaccard_mean": 0.6507584746148936,
+    "pairwise_jaccard_median": 0.650943396226415,
+    "richrep_selected_occurrence_share": 0.4429142857142857
+  },
+  "model_fitting_performed_by_fastclosure": false,
+  "official_development_anchor_changed": false,
+  "partial_group_permutation_results_reported": false,
+  "protected_benchmark_accessed": false,
+  "retained_scope": "frozen MI700 selection-set stability only",
+  "scientific_decision": "MI700_STABILITY_CHARACTERIZED_GROUP_PERMUTATION_WITHDRAWN_NO_MODEL_CHANGE",
+  "stage": "attempt5_explanation_stability_v1",
+  "status": "PASS",
+  "summary": {
+    "cross_seed_jaccard_mean": 0.6541348608969261,
+    "esm2_selected_occurrence_share": 0.5570857142857143,
+    "features_never_selected": 848,
+    "features_selected_all_25_folds": 259,
+    "features_selected_at_least_20_folds": 484,
+    "jaccard_max": 0.6887816646562123,
+    "jaccard_mean": 0.6507584746148936,
+    "jaccard_median": 0.6509433962264151,
+    "jaccard_min": 0.6073478760045924,
+    "jaccard_sd": 0.016213079142841078,
+    "mean_variance_eligible_features_per_fold": 2121.0,
+    "overall_selection_rate_within_variance_eligible": 0.33003300330033003,
+    "pair_count": 300,
+    "richrep_selected_occurrence_share": 0.4429142857142857,
+    "same_seed_jaccard_mean": 0.6338765432047304
+  },
+  "withdrawn_scope": "held-out group permutation reliance; incomplete and not scientifically interpreted"
+}

@@ -1,0 +1,21 @@
+{
+  "calibration_changed": false,
+  "decision_basis": "audit metadata only; no scientific CSV values read",
+  "hotfix_payload_sha256": "6a5ccd2c38ae46f7bd88262b1a8d2c61013fd05745098746da9e4e4582a602dc",
+  "hotfix_version": "1.1.10.1",
+  "model_fit_or_inference_during_hotfix": false,
+  "observed_acceleration_status": "FALLBACK_HISTORICAL_REQUIRED",
+  "observed_nested_execution_model": "historical_low_memory",
+  "observed_selected_fit_mode": "low_memory",
+  "observed_v1_1_9_baseline_audit_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblock_audits/baseline__fixed_context.json",
+  "original_213_sha256": "f861f5b6e5827cecf94f4a1d0ccee86d4499ad58498726002735eaa1f6b9c01d",
+  "patched_213_sha256": "0dfaac61b46a1f4380504f43d64ccfdd5e7a5e982c715353f9ad96855d414539",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "reason": "v1.1.9 baseline subblock audit stores historical fallback execution_model inside acceleration_bridge; original v1.1.10/213 incorrectly required a top-level execution_model field",
+  "replication_allocation_changed": false,
+  "scientific_xai_estimands_changed": false,
+  "stage": "ATTEMPT5_XAI_TECHNICAL_HOTFIX",
+  "status": "PASS",
+  "threshold_changed": false
+}

@@ -1,0 +1,98 @@
+{
+  "assets": {
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G1_CKSAAP123.pdf": {
+      "bytes": 23866,
+      "sha256": "4004fb213fa975b3c7cefae1bb70f46af8a3e883fa7ad6b6f7807150bc6da9bd"
+    },
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G1_CKSAAP123.png": {
+      "bytes": 254639,
+      "sha256": "12074668fdf84084b0b6ff888fc6ff84b9319b2dfb3109465403ce0038694b58"
+    },
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G1_CKSAAP123.svg": {
+      "bytes": 47295,
+      "sha256": "a56083eef1cb73a1780c2bc41a08bca9a637a60b09c45ae5895c1aa232324aef"
+    },
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G2_CKSAAP123_ASDC.pdf": {
+      "bytes": 24222,
+      "sha256": "1f9ac602d3b75a09ada45ecec0464e5225072f8f97d4ced6684c3dc3d03d2290"
+    },
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G2_CKSAAP123_ASDC.png": {
+      "bytes": 264615,
+      "sha256": "81c2ec0931453240c8508eeb032e44e2aae4ddc5288b13ac3c2814900c204ba6"
+    },
+    "FIG_NONLOCALPAIR_DELTA_HEATMAP_G2_CKSAAP123_ASDC.svg": {
+      "bytes": 48846,
+      "sha256": "69759492eff420cf7faa9d8f2d63e3d7846415eb5eaf173fb47fa9e8ad506aff"
+    },
+    "FIG_NONLOCALPAIR_FEATURE_FAMILY_STABILITY.pdf": {
+      "bytes": 20039,
+      "sha256": "71342b332ac5a923c56710b120ffd2cc6fbbed9ed8246fd02f2bb054161a5846"
+    },
+    "FIG_NONLOCALPAIR_FEATURE_FAMILY_STABILITY.png": {
+      "bytes": 328916,
+      "sha256": "9dc152de67707bb971efde4684ffbeb8cfb0d4a68a7529dee8909d1e20d17752"
+    },
+    "FIG_NONLOCALPAIR_FEATURE_FAMILY_STABILITY.svg": {
+      "bytes": 39737,
+      "sha256": "5c668e856c74cc02ad7237515f1adb9bd093570e084cf74da9110d7deaf1f584"
+    },
+    "FIG_NONLOCALPAIR_PAIRED_DELTA.pdf": {
+      "bytes": 19903,
+      "sha256": "fa245f146c3c7fec70143c58024a8014ba24c243328f3f74527f67ed74858519"
+    },
+    "FIG_NONLOCALPAIR_PAIRED_DELTA.png": {
+      "bytes": 652213,
+      "sha256": "9e6bd3c3cc92e56a60d0cc1e21346b7799c3c1e8fd431e6ca1b2d2fc8199f2cd"
+    },
+    "FIG_NONLOCALPAIR_PAIRED_DELTA.svg": {
+      "bytes": 42476,
+      "sha256": "4bb563bce0a72635801d94022ae6c4596c68d4914041819e26f0bbf51b9ac7ec"
+    },
+    "FIG_NONLOCALPAIR_PRIMARY_TARGET_MCC.pdf": {
+      "bytes": 17086,
+      "sha256": "14500d103d2d6950aca02e33ad1ec727b60929b2092191b0d116b0c1ddef5f42"
+    },
+    "FIG_NONLOCALPAIR_PRIMARY_TARGET_MCC.png": {
+      "bytes": 368415,
+      "sha256": "814ab69af63eb59ce1d1a2ab2ff7340ae0a4da6c5965c611a6b9e081cf80f693"
+    },
+    "FIG_NONLOCALPAIR_PRIMARY_TARGET_MCC.svg": {
+      "bytes": 38231,
+      "sha256": "259b7d7d3c6b9eb66cc96ca44a45a746dec9962fbfbeba78458683d6d21b128f"
+    },
+    "FIG_NONLOCALPAIR_SEED_REPRODUCIBILITY.pdf": {
+      "bytes": 18786,
+      "sha256": "53dabde3c4ca082c4b8bfb924a1ee4f4f936eeaa07dd67f45c97188fd21def9e"
+    },
+    "FIG_NONLOCALPAIR_SEED_REPRODUCIBILITY.png": {
+      "bytes": 221307,
+      "sha256": "84350cd374c956784157b54b6996da86bbfc796ef15e2c5d27557f8f79de0e11"
+    },
+    "FIG_NONLOCALPAIR_SEED_REPRODUCIBILITY.svg": {
+      "bytes": 35268,
+      "sha256": "a1af4dd3ca181fd7697599275609adcf2e1b9384997db899f9e37dc1d812abf4"
+    },
+    "NONLOCALPAIR_CLUSTER_BOOTSTRAP.json": {
+      "bytes": 1775,
+      "sha256": "3dd2bfa1fda9e6a7635e2459e7b0695053d0bacec5779af1ba7bb2b66c8aa945"
+    },
+    "TABLE_NONLOCALPAIR_FEATURE_FAMILY_STABILITY.csv": {
+      "bytes": 216,
+      "sha256": "64876c5f9b37f9a3d5fd212f73ddee596bf105d5bc424338c10c6090bc93e8ef"
+    },
+    "TABLE_NONLOCALPAIR_PRIMARY_SUMMARY.csv": {
+      "bytes": 1790,
+      "sha256": "e98fadeaa6571c71e0759fc06fd29a0360d4b891e5b3d221cff18b06329868af"
+    },
+    "TABLE_NONLOCALPAIR_PRIMARY_SUMMARY.tex": {
+      "bytes": 667,
+      "sha256": "1f32a69b2ae298e175be39e4ec3f60663097fb7a1ca4ad7491451f7e88489e69"
+    }
+  },
+  "decision": "DO_NOT_PROMOTE_NONLOCALPAIR",
+  "protected_benchmark_accessed": false,
+  "scope": "3-seed screen closure",
+  "stage": "attempt5_nonlocalpair_final_gate_v1",
+  "status": "PASS",
+  "version": "1.0.0"
+}

@@ -1,0 +1,230 @@
+{
+  "aggregation": {
+    "folds_not_treated_as_independent_datasets": true,
+    "group_monte_carlo_probability": "arithmetic mean across the 3 frozen permutation repeats after five-seed aggregation",
+    "per_group_per_repeat": "arithmetic mean of five held-out seed probabilities",
+    "per_peptide_baseline": "arithmetic mean of the five genuinely held-out seed probabilities"
+  },
+  "artifact_sha256": {
+    "/home/mahin/.cache/tabpfn/tabpfn-v2.6-classifier-v2.6_default.ckpt": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+    "audits/attempt5_biofusion700_v1_2/ATTEMPT5_BIOFUSION700_AUDIT_SUMMARY.json": "6864bca7267ebb4f06180edb5e6af32880f5e1cf3378705a64977c058697a9eb",
+    "audits/attempt5_biofusion700_v1_2/ATTEMPT5_TABPFN_ROW_ORDER_CANARY.json": "1c3553cb2bbcdbf93c95ba40f075cd7b7929f27b8f683bbbb2a9d1e868a76be6",
+    "audits/attempt5_deployment_cpp_challenge_v1/ATTEMPT5_CPP_CHALLENGE_ANALYSIS_AUDIT.json": "4d629ac37b94519f6be4c7bd1b8d1dbeb16cadf009db514a21258fa4f41c45d1",
+    "cache/stage4b1_richrep_v1_1/B_PRIMARY_DEVELOPMENT_MANIFEST.csv": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "cache/stage4b1_richrep_v1_1/RICHREP_841_FEATURE_NAMES.json": "ffa445ccd734478021547d4af1a1e8797ea70862bd7b5f4063334fb844805a50",
+    "cache/stage4b3b_fusion2121_v1/FUSED_2121_FEATURE_NAMES.json": "d8e3e6d9e90418fb2efa5132fdba5d981a77f4df238816bde5cbb0c9816d75ae",
+    "cache/stage4b3b_fusion2121_v1/FUSED_RICHREP841_ESM650_1280_RAW_FLOAT32.npy": "1ad142a3e3daa33136ac68324349fbe3a9f5a9d8411928efa3a32444d062f844",
+    "code/117_attempt5_lock_explanation_stability_v1.py": "2a7d3f91493fce34b88578a9e4cb7d19324f3f2a8a844bd7db9119ee9fb7dfe7",
+    "code/118_attempt5_explanation_stability_preflight_v1.py": "f3f53f271c76ff888ace75eaebccf1c2a825cc9c99ba82c1e7172b63ffc483bf",
+    "code/119_attempt5_mi700_stability_v1.py": "88f66fdc6f49afab24249c9b2a22769ab9f97dceb822030ed44195d8bc623464",
+    "code/120_attempt5_group_permutation_reliance_v1.py": "f235e34322797bdb3ca2abe076b693be83a8e758faa7dfcc04d8c2adda6a1c9e",
+    "code/121_attempt5_explanation_stability_q1_v1.py": "03acebf9de861d1674e86a852cf7748e6b936441a7110e6e585fb11476a3a4ca",
+    "code/122_pack_attempt5_explanation_stability_evidence_v1.sh": "378ea7a85e9d9b7f8f89ad1300bcfcf22f283eb70c47a68dec952b7fb5314910",
+    "code/65_attempt5_biofusion700_matched_v1_2_1.py": "b58ceee917a9944ee930482e1c2f4618dc9a4a33e75c7900b36c72c2aa286d37",
+    "code/attempt5_biofusion_common_v1_2.py": "0b86bcd43662351cfa940f47ca1ffce6107239772d0b560e014ef49ef144d566",
+    "code/attempt5_explanation_stability_common_v1.py": "bb6b9f068ab4681a35f57616a46c0a32f5b0b765832a5431bc83a30cf3a9ae33",
+    "locks/attempt5_biofusion700_v1_2/ATTEMPT5_BIOFUSION700_LOCK_v1.2.json": "05e80fd061b4eb006d1b37491249dc67756c624b929342b78ca69eecd5e6827d",
+    "locks/attempt5_deployment_cpp_challenge_v1/ATTEMPT5_CHALLENGE_CORPUS_LOCK_v1.0.json": "c78d88fe3eb463783b96ee5d78210e0e56d0dd031381a16b6292ee832b0eff11",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_01/FOLD_FINAL.json": "398c15b9b9448183da99f6180bb05fcf05e03543f555df91662dd3f159a8e97d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_01/FOLD_FINAL.npz": "097bab7457eb3c3a7e6815179d8465c026c4516abc7f4c2efcc1b6bf4fec5564",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_02/FOLD_FINAL.json": "626b6d002c3b04c1c00c3215c73122c8de3efe378ad998b100717e77bedef4c2",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_02/FOLD_FINAL.npz": "1aba23af48389d10a69cd44c08541a94d32bb8ca6ce9e79c7e151d0d54b4c782",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_03/FOLD_FINAL.json": "c44abef24e3938a97411370ac3c135ba0ca8ab7266af5c1c4f9a24743a6afb4e",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_03/FOLD_FINAL.npz": "885a9eb988a29ba1e14696bbe50c41976449e9da9386437afaf11910a7ec2134",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_04/FOLD_FINAL.json": "f3a22f11a935277c9084d73bf10151af8845876a336f4bc24d2eb1e478501349",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_04/FOLD_FINAL.npz": "cec3be3bb1620052cc35910a6f2405dbee7effc404e160163987e87074dd6d43",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_05/FOLD_FINAL.json": "579675e60acecd747b7c45999a29e74335d84fedca979112a64a9c51be990a55",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0101/fold_05/FOLD_FINAL.npz": "1e224746bfcf79bf56de564135e6236d652916a42ba1a92cc7c1faa1dbc0d93f",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_01/FOLD_FINAL.json": "e9c6b6c2fab4617b4fa90691e69d0b136d4e24247742cab2dc83752d3ae4cfb8",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_01/FOLD_FINAL.npz": "8a7f2ded618ea4946ff74cf6d2ca53602fd546527e803c0170c113a1079072a2",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_02/FOLD_FINAL.json": "0d8bb1f9b0722b1ccbb83197ccf80bc40d6ff795d12456f0e24b12d63499625d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_02/FOLD_FINAL.npz": "ac9e56f398c88540da1e56a9a6921df85c8c0e08968349d42c65c172082994b5",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_03/FOLD_FINAL.json": "5c7b48535159b063375f197e38e52b3c32d035488e5e0f3183810b31984b096b",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_03/FOLD_FINAL.npz": "b7f7c716a84f5696a5a38495bfbca7e225d1c5aa6923c355a36f4741bb04b47f",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_04/FOLD_FINAL.json": "266bb2aa073f9f16ccdb392cb0ffb825eeec34370bde035c950b4def96b5daee",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_04/FOLD_FINAL.npz": "d5e371ca4b5fe2708492a7c001f7cc215a4acbc00f62269ebe015bbbf29101c5",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_05/FOLD_FINAL.json": "9711e55da21b6ca4e417cb5f20735bb193662a21741498b0066831e477dc1d92",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0202/fold_05/FOLD_FINAL.npz": "25d86abeba913ee743c06d30ca7e39e8211cb631c615a5da7fb122cde8f1245d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_01/FOLD_FINAL.json": "7a4928236dab68d48db711bc2274a899d4bab360a81d8febe9e9b1252376040d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_01/FOLD_FINAL.npz": "375a8544c6fb6bab60d2a184fc80d9397181f85a0b8928ff6b960e676a16b8d3",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_02/FOLD_FINAL.json": "8d1a23520f13886d9607cf727147fb21fd083df421f265d2adecfce201f5d46b",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_02/FOLD_FINAL.npz": "d297f4c3a58ab3f4ac2c6833f1aef98ec226c5fba2a19eb3bae8c63459942fa3",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_03/FOLD_FINAL.json": "03df65dc0fbd349b80a2fab9725b96f597c77a22f7adf233346dc0091ce8002a",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_03/FOLD_FINAL.npz": "d974470274086df867463df9ca7fd8feff6dcc64266b9d65b1e5d0d17ce8a23c",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_04/FOLD_FINAL.json": "4dd4ae67ed0172abdc34c62e52dfbc310cc713b5e58f54cd526b8fd5121604ca",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_04/FOLD_FINAL.npz": "bd22501aabb5cadadaea2d2e6d5a09ba1acdc763c08cae87f074037754cdc579",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_05/FOLD_FINAL.json": "860702d45a7b58f65b959cb378ca139791a2122b7c2dfc858c46893b350a5047",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0303/fold_05/FOLD_FINAL.npz": "96d879688e91cfd3265de330a6571f89d86c4e3efc03cca73b8c084a0df405a4",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_01/FOLD_FINAL.json": "53bbb97fd830a6809a12e92874f0bf6bedaf542786aca8a5b1fea9dcab70590a",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_01/FOLD_FINAL.npz": "4ebf1f9b82428996fca169a0150c67bfe5167f0f4be18fd7aa6acfb457ebf7e4",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_02/FOLD_FINAL.json": "a32150ed930284a8e7981e973fe1a9a8db75a175fc47ad951597e63d7bbef8be",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_02/FOLD_FINAL.npz": "60c5c608265605c48675cbf11d1e1864e6e82ba8f1ce17ccceac0c01ae5f7c9c",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_03/FOLD_FINAL.json": "a5e10b74524b8ac1314d11595795bcc87089860b32e68cd1d4399114542578af",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_03/FOLD_FINAL.npz": "bfc5cb76ae3403d4f6ca2f5e4f5610fc7e68578cd52364c15e4b60eae849d49d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_04/FOLD_FINAL.json": "7964c36bee36dae66ca9a69a323bf86159fdf55d436116ad4f9268d7a586eac8",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_04/FOLD_FINAL.npz": "f948b6540814dbd05d5786d18ea2e3c9e232126242bb3f48f825513edf744e0d",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_05/FOLD_FINAL.json": "9a7ea82ea19b19dbb63a2c465af04a619244b461a2836f247d4511d554ad3ec1",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0404/fold_05/FOLD_FINAL.npz": "942d315b52226675ff5ab90f8196e5b2190a83938c714a410c65be59427bf3e2",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_01/FOLD_FINAL.json": "03bff7215148d6466dcdefabe8e6aff15a10a954f6c354f1bae1b74dbf92f148",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_01/FOLD_FINAL.npz": "b227077abe8a5784e80de760c2457c0182ad2c5fd4dd3e02e39a72769d262b1a",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_02/FOLD_FINAL.json": "5fa671909159666acb13511e8ad54daaf81a7189cdf1f75b271a81d0c7870e37",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_02/FOLD_FINAL.npz": "1c74e43afafe726181750c16c40ff6378cd58a57a0c60358ee1744453c5b7627",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_03/FOLD_FINAL.json": "c20d0421643bb395611ac0cb5df7efe7cc38bb1828da0ff6b38286726ad277fc",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_03/FOLD_FINAL.npz": "7d9cd7e02ccc46ea2613767bfa68558f02758b7fb705df09e3d714704b8e25da",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_04/FOLD_FINAL.json": "a151a307f113f4cdee020d5ff3b9d21830c027d9f81eb82d17328727f3a5a5c0",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_04/FOLD_FINAL.npz": "3d867dd6caac5dbcf5fdcf1f9bd63108213e51fee29dafabc1aadf13094122b4",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_05/FOLD_FINAL.json": "5448923ac8536eaaf941fa2e54459f78c5252cdbc096b342a273ce8c817cd9b9",
+    "results/attempt5_biofusion700_v1_2/checkpoints/seed_0505/fold_05/FOLD_FINAL.npz": "0404d0cf1f52d0744d0eb6c4d7bd2bfbfb97665fd3a8af000361e4879de77bd0"
+  },
+  "challenge_predictions_used": false,
+  "created_local": "2026-08-29T18:58:45+06:00",
+  "environment": {
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "python": "3.10.19",
+    "torch": "2.7.0+cu128",
+    "versions": {
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.2",
+      "tabpfn": "8.4.0"
+    }
+  },
+  "feature_selection_stability": {
+    "folds": "5 seeds x 5 outer folds",
+    "no_refitting_required_for_selection_stability": true,
+    "outputs": [
+      "feature selection frequency",
+      "group selection share/enrichment",
+      "pairwise Jaccard",
+      "stable RichRep feature table"
+    ],
+    "selected_k": 700,
+    "source": "hash-bound M0_selected_fusion_indices already stored in 25 BioFusion fold-final JSONs"
+  },
+  "forbidden": [
+    "protected 85+85 prediction or feature extraction",
+    "challenge-prediction-driven group selection",
+    "new feature selection or new model selection",
+    "reopening performance candidate search",
+    "retraining after observing a group-permutation result",
+    "changing the 12 groups after results",
+    "claiming permutation reliance is causal biological importance",
+    "treating 25 folds as 25 independent datasets"
+  ],
+  "group_permutation_reliance": {
+    "baseline_auroc_tolerance": 1e-08,
+    "baseline_max_abs_probability_tolerance": 2e-05,
+    "group_count": 12,
+    "groups": [
+      {
+        "dimension": 20,
+        "end_exclusive": 20,
+        "name": "AAC",
+        "start_inclusive": 0
+      },
+      {
+        "dimension": 400,
+        "end_exclusive": 420,
+        "name": "DPC",
+        "start_inclusive": 20
+      },
+      {
+        "dimension": 39,
+        "end_exclusive": 459,
+        "name": "CTDC",
+        "start_inclusive": 420
+      },
+      {
+        "dimension": 39,
+        "end_exclusive": 498,
+        "name": "CTDT",
+        "start_inclusive": 459
+      },
+      {
+        "dimension": 195,
+        "end_exclusive": 693,
+        "name": "CTDD",
+        "start_inclusive": 498
+      },
+      {
+        "dimension": 23,
+        "end_exclusive": 716,
+        "name": "PAAC",
+        "start_inclusive": 693
+      },
+      {
+        "dimension": 46,
+        "end_exclusive": 762,
+        "name": "QSOrder",
+        "start_inclusive": 716
+      },
+      {
+        "dimension": 26,
+        "end_exclusive": 788,
+        "name": "APAAC",
+        "start_inclusive": 762
+      },
+      {
+        "dimension": 5,
+        "end_exclusive": 793,
+        "name": "GAAC",
+        "start_inclusive": 788
+      },
+      {
+        "dimension": 24,
+        "end_exclusive": 817,
+        "name": "Moran",
+        "start_inclusive": 793
+      },
+      {
+        "dimension": 24,
+        "end_exclusive": 841,
+        "name": "Geary",
+        "start_inclusive": 817
+      },
+      {
+        "dimension": 1280,
+        "end_exclusive": 2121,
+        "name": "ESM2",
+        "start_inclusive": 841
+      }
+    ],
+    "heldout_rows_only": true,
+    "interpretation": "predictive reliance under a marginal group-permutation intervention; correlated representations can share/redundantly encode signal",
+    "labels_used_to_construct_permutation": false,
+    "permutation_seed_rule": "stable_seed(seed, fold, group_index_1based, repeat_1based, 12101)",
+    "primary_metric": "delta_AUROC = baseline_AUROC - group_permuted_AUROC",
+    "procedure": "fit the exact matched outer-fold M0 once; verify baseline against frozen M0 OOF; jointly permute held-out rows for all selected columns belonging to one frozen representation group; no retraining after permutation",
+    "repeats_per_group_per_fold": 3,
+    "secondary_metric": "delta_AUPRC = baseline_AUPRC - group_permuted_AUPRC",
+    "training_rows_permuted": false,
+    "within_group_joint_permutation": true
+  },
+  "lock_payload_sha256": "eeea66865de48d31925bcf9bcca542da8518b2b7e0dba23fae6027a268b1b0e9",
+  "parent_state": {
+    "biofusion_decision": "DO_NOT_PROMOTE_BIOFUSION700",
+    "biofusion_lock_payload_sha256": "f94a257cbeb5fa56c3bab3cd7b3dd33c2fe455bc4ba7c47ea7f9d0484c0dd94c",
+    "challenge_lock_payload_sha256": "0758b93309caf112f5a457d5d76da76e31e28a7f5812697a65c2980ee688b977",
+    "challenge_scientific_decision": "CHALLENGE_STRESS_TEST_COMPLETE_NO_TUNING"
+  },
+  "protected_benchmark_accessed": false,
+  "scientific_scope": {
+    "claim_boundary": "representation reliance/stability for the matched TabPFN-8.4.0 V2.6 M0 implementation; not an exact historical TabPFN-7.1.1 explanation and not causal biological importance",
+    "explained_model": "current-environment matched T4/M0 outer-fold refit lineage",
+    "official_development_anchor_unchanged": "historical T4 + D1",
+    "performance_candidate_search": "CLOSED"
+  },
+  "stage": "attempt5_explanation_stability_v1",
+  "status": "LOCKED_BEFORE_EXPLANATION_RESULTS",
+  "tabpfn_v26_checkpoint_sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+  "uncertainty": {
+    "bootstrap_seed": 685801064,
+    "bootstrap_type": "paired class-stratified peptide bootstrap",
+    "bootstrap_unit": "development peptide row",
+    "confidence_interval": "2.5th and 97.5th percentiles",
+    "replicates": 5000
+  },
+  "version": "1.0.0"
+}

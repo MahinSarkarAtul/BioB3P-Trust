@@ -1,0 +1,29 @@
+{
+  "calibration_changed": false,
+  "classification": "INCOMPLETE_RESUMABLE_CENSUS",
+  "csv_path": "/home/mahin/BioB3P_Trust/audits/attempt5_xai_faithfulness_v1_1/historical_fidelity_census_v219/ATTEMPT5_XAI_ALL25_HISTORICAL_FIDELITY_CENSUS_v219.1.csv",
+  "d1_hard_mismatch_rate_over_all_validation_predictions": 0.0,
+  "d1_hard_mismatch_total": 0,
+  "folds_committed": 1,
+  "folds_exceeding_parent_ceiling": 0,
+  "folds_passing_parent_ceiling": 1,
+  "folds_planned": 25,
+  "max_of_fold_max_abs_delta": 0.004334885627031312,
+  "median_of_fold_max_abs_delta": 0.004334885627031312,
+  "next_rule": "Resume the exact same command until all 25 technical fidelity folds are committed.",
+  "p95_of_fold_max_abs_delta": 0.004334885627031312,
+  "parent_probability_ceiling": 0.005,
+  "payload_sha256": "b2e441d0d78330ccdeeb7bfb24e2af4d40bfced9da79df7f1e98067fae25e4ab",
+  "predictor_changed": false,
+  "protected_benchmark_accessed": false,
+  "scientific_xai_outputs_written": false,
+  "scientific_xai_values_read": false,
+  "status": "PARTIAL",
+  "threshold_changed": false,
+  "version": "219.1",
+  "worst_fold": {
+    "fold": 1,
+    "max_abs_delta": 0.004334885627031312,
+    "seed": 101
+  }
+}

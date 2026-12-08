@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    "results/stage4b2_xgb_v1/STAGE4B2_INNER_CANDIDATE_SCORES.csv",
+    "results/stage4b2_xgb_v1/STAGE4B2_NESTED_OUTER_METRICS.csv",
+    "results/stage4b2_xgb_v1/STAGE4B2_NESTED_OOF_PREDICTIONS.csv",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_NESTED_SUMMARY.csv",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_SELECTION_FREQUENCY.csv",
+    "results/stage4b2_xgb_v1/TABLE_STAGE4B2_CANDIDATE_INNER_STABILITY.csv",
+    "results/stage4b2_xgb_v1/STAGE4B2_POOLED_OOF_METRICS_BY_SEED.csv",
+    "results/stage4b2_xgb_v1/STAGE4B2_SUMMARY.json"
+  ],
+  "candidate_inner_records": 540,
+  "completed_local": "2026-08-22T20:14:21+0600",
+  "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+  "development_rows": 7121,
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "expected_candidate_inner_records": 540,
+  "expected_oof_prediction_records": 85452,
+  "expected_outer_metric_records": 60,
+  "oof_prediction_records": 85452,
+  "outer_metric_records": 60,
+  "protected_test_loaded": false,
+  "resume_contract": "atomic candidate/procedure checkpoints; completed folds skipped on identical rerun",
+  "sha256s": "audits/stage4b2_xgb_v1/SHA256SUMS.txt",
+  "stage": "4B2",
+  "status": "PASS",
+  "version": "1.0"
+}

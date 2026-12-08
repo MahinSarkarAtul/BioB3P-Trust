@@ -1,0 +1,46 @@
+{
+  "challenge_data_accessed": false,
+  "created_local": "2026-08-29T17:35:54+06:00",
+  "deployment_lock_payload_sha256": "7c6134e8200e2b5734c1228cdaa05f2fd8f8c39e23c7aaa9c53d23d00662087b",
+  "model_fitting_performed": false,
+  "protected_benchmark_accessed": false,
+  "records": [
+    {
+      "artifact_sha256": "4b499c6e6c1fb247301ab04434e0bd170c27483201b7bc34726a8ff0f47e575c",
+      "mi_seed": 307330606,
+      "seed": 101,
+      "selected_count": 700,
+      "selected_sha256": "e19d4acd2b1addead873f08d6f4e280ae5469bc02bc9e3f16b4bef5dda1174cc"
+    },
+    {
+      "artifact_sha256": "6227a374e4cd67315b039e9d4f860db83723f4182f287a49610fa413acdcd7d1",
+      "mi_seed": 1184989178,
+      "seed": 202,
+      "selected_count": 700,
+      "selected_sha256": "b51829b67d7e0f8b4f0b1b99d270ef4ed10d1a151d5c37428d01adefb9bb2fe0"
+    },
+    {
+      "artifact_sha256": "8a255f3a9124db8bea7acbebf29ed44c30bd432ae8fb2509381e8598578c939c",
+      "mi_seed": 205849368,
+      "seed": 303,
+      "selected_count": 700,
+      "selected_sha256": "f370348cd768400927e219a48662fd9e1e56c08bcf1676327d2d860712f6df40"
+    },
+    {
+      "artifact_sha256": "76666882421e45867b9ff1e56c6580b8b44062a1a736818efa854f5e674831db",
+      "mi_seed": 245265890,
+      "seed": 404,
+      "selected_count": 700,
+      "selected_sha256": "2e6295558792d007b313d0b411d45510f17a4a1c82076e72608bc2718bfda446"
+    },
+    {
+      "artifact_sha256": "828d9d850943de567586489449be476a7deb23c46ceacacd31a42d31d5e38b80",
+      "mi_seed": 1135753695,
+      "seed": 505,
+      "selected_count": 700,
+      "selected_sha256": "7ee518df4dfdf3b1058f2d76afaecfd1278bd3106d058638b9c4c497616262d9"
+    }
+  ],
+  "stage": "attempt5_deployment_cpp_challenge_v1",
+  "status": "PASS"
+}

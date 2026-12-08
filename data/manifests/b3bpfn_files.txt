@@ -1,0 +1,12 @@
+external_repos/B3BPFN/data/all_negative.fasta
+external_repos/B3BPFN/data/all_positive.fasta
+external_repos/B3BPFN/data/final_model_split/fit_train_mixed_order.fasta
+external_repos/B3BPFN/data/final_model_split/fit_train_neg_undersampled.fasta
+external_repos/B3BPFN/data/final_model_split/fit_train_pos.fasta
+external_repos/B3BPFN/data/final_model_split/README.md
+external_repos/B3BPFN/data/final_model_split/split_manifest.csv
+external_repos/B3BPFN/data/final_model_split/split_summary.json
+external_repos/B3BPFN/data/final_model_split/test_neg.fasta
+external_repos/B3BPFN/data/final_model_split/test_pos.fasta
+external_repos/B3BPFN/data/final_model_split/train_neg_pool.fasta
+external_repos/B3BPFN/data/final_model_split/train_pos.fasta

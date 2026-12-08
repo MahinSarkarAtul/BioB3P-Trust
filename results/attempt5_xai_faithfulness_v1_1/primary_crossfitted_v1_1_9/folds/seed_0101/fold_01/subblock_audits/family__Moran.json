@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "Moran",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__Moran.csv",
+  "data_sha256": "87aeeaa22ca7e1be0a9cec689bc15de802384c175661e0ee495e7d3a31b869ce",
+  "elapsed_seconds": 38.23900389671326,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "1ae81bbfa6d044f1546f8e88073b82ffcd11d33cfeb59677111133b1bd5b9ca2",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "ad510aea55bf8f5ab278fe519c8807f68a925a3fcd0e1f5335fb3d770a8dc412",
+  "version": "1.1.9"
+}

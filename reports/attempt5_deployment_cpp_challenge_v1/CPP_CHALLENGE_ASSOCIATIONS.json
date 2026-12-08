@@ -1,0 +1,10 @@
+{
+  "CPP_CHALLENGE_ONLY": {
+    "support_vs_confidence_spearman": 0.2908352070039573,
+    "support_vs_probability_spearman": 0.24586278388721616
+  },
+  "HARD_NEGATIVE_CONFIRMED": {
+    "support_vs_confidence_spearman": -0.19999999999999998,
+    "support_vs_probability_spearman": 0.0
+  }
+}

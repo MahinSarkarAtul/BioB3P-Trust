@@ -1,0 +1,36 @@
+{
+  "candidate_id": "BioCore__KNA__XGB_A_BASELINE__weighted_full",
+  "execution_lock_sha256": "80ee371f694d74079e84cf9df22d68e581668cb8e59a917773105ede7cb6c3ab",
+  "outer_fold": 3,
+  "outer_train_hash": "b76b60cfd1f3b09cb2e453e0a95a7c6a93495ebba67de01789c800cf8893fb27",
+  "result": {
+    "candidate": {
+      "candidate_id": "BioCore__KNA__XGB_A_BASELINE__weighted_full",
+      "imbalance": "weighted_full",
+      "k": null,
+      "profile": "XGB_A_BASELINE",
+      "representation": "BioCore"
+    },
+    "elapsed_seconds": 0.466,
+    "feature_count": 13,
+    "inner_metrics": {
+      "auprc": 0.36849998790666755,
+      "auroc": 0.8549963126843657,
+      "balanced_accuracy": 0.6379714496418036,
+      "f1": 0.38613861386138615,
+      "fn": 195,
+      "fp": 53,
+      "mcc": 0.3932358808010899,
+      "precision": 0.5954198473282443,
+      "sensitivity": 0.2857142857142857,
+      "specificity": 0.9902286135693216,
+      "threshold": 0.815,
+      "tn": 5371,
+      "tp": 78
+    },
+    "threshold": 0.815
+  },
+  "seed": 303,
+  "stage": "4B2",
+  "status": "PASS"
+}

@@ -1,0 +1,31 @@
+{
+  "audit_version": "1.0",
+  "timestamp_local": "2026-08-22T18:15:20+0600",
+  "checks": {
+    "B_all_pos_equals_exact_dedup_A_train_plus_test_pos": true,
+    "B_all_neg_equals_exact_dedup_A_train_plus_test_neg": true,
+    "B_train_test_pos_exact_overlap": 0,
+    "B_train_test_neg_exact_overlap": 0,
+    "A_train_test_pos_exact_overlap": 1,
+    "A_train_test_neg_exact_overlap": 85
+  },
+  "set_sizes": {
+    "A_train_pos": 329,
+    "A_test_pos": 98,
+    "A_train_neg": 6851,
+    "A_test_neg": 99,
+    "B_all_pos": 426,
+    "B_all_neg": 6865,
+    "B_train_pos": 341,
+    "B_train_neg": 6780,
+    "B_test_pos": 85,
+    "B_test_neg": 85
+  },
+  "set_differences": {
+    "positive_B_minus_A_union": [],
+    "positive_A_union_minus_B": [],
+    "negative_B_minus_A_union": [],
+    "negative_A_union_minus_B": []
+  },
+  "note": "Exact sequence genealogy only. Similarity analysis is kept separate from exact-set identity."
+}

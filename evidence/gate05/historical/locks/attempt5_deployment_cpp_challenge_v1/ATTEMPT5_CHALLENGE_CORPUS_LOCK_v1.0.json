@@ -1,0 +1,26 @@
+{
+  "analysis_rows": 1002,
+  "analysis_rule": "one deterministic exact-sequence representative; exclusions frozen before model prediction",
+  "artifact_sha256": {
+    "audits/attempt5_deployment_cpp_challenge_v1/ATTEMPT5_DEPLOYMENT_PREPROCESSOR_AUDIT.json": "76a4a091d9b8b3742abedd8d3416df3aabc8f2a9d675de83fa95a581e4f1d1c3",
+    "audits/attempt5_deployment_cpp_challenge_v1/challenge_corpus/CHALLENGE_ANALYSIS_MANIFEST.csv": "22af0dee4bbc58876f8d8b5f2c3ffef3236a1adcb80a1fa5fab25a1743d108a9",
+    "audits/attempt5_deployment_cpp_challenge_v1/challenge_corpus/CHALLENGE_AUDITED_MANIFEST.csv": "24b359c25d0caba41b85253f39e785e21f330c0fdfd10cfdb31bace62913c5af",
+    "audits/attempt5_deployment_cpp_challenge_v1/challenge_corpus/CHALLENGE_CORPUS_AUDIT.json": "f1923e69f2ce26e1575239a810b980093b390aa083665b6b10fcf695f4000bd4",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0101.npz": "4b499c6e6c1fb247301ab04434e0bd170c27483201b7bc34726a8ff0f47e575c",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0202.npz": "6227a374e4cd67315b039e9d4f860db83723f4182f287a49610fa413acdcd7d1",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0303.npz": "8a255f3a9124db8bea7acbebf29ed44c30bd432ae8fb2509381e8598578c939c",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0404.npz": "76666882421e45867b9ff1e56c6580b8b44062a1a736818efa854f5e674831db",
+    "results/attempt5_deployment_cpp_challenge_v1/deployment_preprocessors/DEPLOY_PREPROCESSOR_seed_0505.npz": "828d9d850943de567586489449be476a7deb23c46ceacacd31a42d31d5e38b80"
+  },
+  "cpp_challenge_only": 998,
+  "created_local": "2026-08-29T18:06:06+06:00",
+  "deployment_lock_payload_sha256": "7c6134e8200e2b5734c1228cdaa05f2fd8f8c39e23c7aaa9c53d23d00662087b",
+  "hard_negative_confirmed": 4,
+  "lock_payload_sha256": "0758b93309caf112f5a457d5d76da76e31e28a7f5812697a65c2980ee688b977",
+  "prediction_rule": "single frozen five-seed deployment ensemble; no challenge-driven tuning",
+  "protected_benchmark_accessed": false,
+  "raw_input_sha256": "95a2666bdae224f471fcff9cdeb7cec89d9072f01010501d667a00f7fa2699b9",
+  "stage": "attempt5_deployment_cpp_challenge_v1",
+  "status": "CHALLENGE_CORPUS_LOCKED_BEFORE_FEATURES_OR_PREDICTIONS",
+  "version": "1.0.0"
+}

@@ -1,0 +1,12 @@
+family_order,family,nan_values
+1,AAC,0
+2,DPC type 1,0
+3,CTDC,0
+4,CTDT,0
+5,CTDD,0
+6,PAAC,0
+7,QSOrder,0
+8,APAAC,0
+9,GAAC,0
+10,Moran,36
+11,Geary,36

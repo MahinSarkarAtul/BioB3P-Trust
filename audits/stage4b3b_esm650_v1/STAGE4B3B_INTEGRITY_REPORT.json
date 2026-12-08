@@ -1,0 +1,64 @@
+{
+  "builder_script_sha256": "57f127edcfe31c6bbe9537c5d59c54d992fe3f584b06ff9db1b2a29d39f7dbd3",
+  "chunk_size": 128,
+  "chunks": 56,
+  "completed_local": "2026-08-22T21:14:41+06:00",
+  "dataset": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "manifest_sha256": "8193da1c795e95bec80df34dc71a2b1da1db468b2f8291fbac394740964e5d19",
+    "negative": 6780,
+    "positive": 341,
+    "role": "development only",
+    "rows": 7121,
+    "track": "B-PRIMARY"
+  },
+  "elapsed_hms": "00:00:54",
+  "elapsed_seconds": 53.56374168395996,
+  "features": {
+    "dtype": "float32",
+    "inf_values": 0,
+    "nan_values": 0,
+    "path": "cache/stage4b3b_esm650_v1/ESM2_650M_MASKED_SUM_1280_FLOAT32.npy",
+    "pooling": "masked sum over last_hidden_state using tokenizer attention_mask",
+    "shape": [
+      7121,
+      1280
+    ]
+  },
+  "isolation": {
+    "labels_used_for_feature_extraction": false,
+    "model_training_applied": false,
+    "mutual_information_applied": false,
+    "protected_test_loaded": false,
+    "resampling_applied": false,
+    "scaling_applied": false,
+    "variance_filter_applied": false
+  },
+  "model_provenance": {
+    "config_commit_hash": "08e4846e537177426273712802403f7ba8261b6c",
+    "config_name_or_path": "facebook/esm2_t33_650M_UR50D",
+    "fine_tuned": false,
+    "hidden_size": 1280,
+    "max_length": 512,
+    "model_name": "facebook/esm2_t33_650M_UR50D",
+    "model_type": "esm",
+    "num_hidden_layers": 33,
+    "padding": true,
+    "pooling": "masked sum over last_hidden_state using tokenizer attention_mask",
+    "precision_policy": "FP32 model inference; no autocast",
+    "tokenizer_commit_hash": null,
+    "tokenizer_name_or_path": "facebook/esm2_t33_650M_UR50D",
+    "truncation": true
+  },
+  "model_provenance_key": "d525f72a71e1136a084edbcfdeb44e585bcadcd55e896c8e4fe38b0f7b62ac0d",
+  "observed_batch_sizes": [
+    1,
+    8
+  ],
+  "released_train_script_sha256": "7841ad9072783ba75390069099c66cca2d5f4d90e4b85a334e3f6654a2c77809",
+  "requested_batch_size": 8,
+  "resume_contract": "validated atomic chunk checkpoints; rerun identical command to reuse completed chunks",
+  "stage": "4B3B",
+  "status": "PASS",
+  "version": "1.0"
+}

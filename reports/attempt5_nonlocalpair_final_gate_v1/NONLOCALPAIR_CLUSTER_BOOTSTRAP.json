@@ -1,0 +1,50 @@
+{
+  "G1_CKSAAP123": {
+    "G0_MATCHED_T4": {
+      "candidate": "G1_CKSAAP123",
+      "ci95_high": 0.02022602063866414,
+      "ci95_low": -0.00801009569767087,
+      "observed_pooled_target_mcc_delta": 0.005290167970327664,
+      "positive_fraction": 0.778,
+      "random_seed": 20260828,
+      "reference": "G0_MATCHED_T4",
+      "replicates": 5000,
+      "unit": "unique development peptide row_index; retain all available seed OOF records"
+    },
+    "HIST_T4_D1": {
+      "candidate": "G1_CKSAAP123",
+      "ci95_high": 0.011088701574275486,
+      "ci95_low": -0.01678090656247932,
+      "observed_pooled_target_mcc_delta": -0.003139199968201889,
+      "positive_fraction": 0.3298,
+      "random_seed": 20260828,
+      "reference": "HIST_T4_D1",
+      "replicates": 5000,
+      "unit": "unique development peptide row_index; retain all available seed OOF records"
+    }
+  },
+  "G2_CKSAAP123_ASDC": {
+    "G0_MATCHED_T4": {
+      "candidate": "G2_CKSAAP123_ASDC",
+      "ci95_high": 0.01528251840178525,
+      "ci95_low": -0.014760548077009454,
+      "observed_pooled_target_mcc_delta": 0.0001207944195141808,
+      "positive_fraction": 0.5048,
+      "random_seed": 20260828,
+      "reference": "G0_MATCHED_T4",
+      "replicates": 5000,
+      "unit": "unique development peptide row_index; retain all available seed OOF records"
+    },
+    "HIST_T4_D1": {
+      "candidate": "G2_CKSAAP123_ASDC",
+      "ci95_high": 0.005714151540027141,
+      "ci95_low": -0.02202730586118448,
+      "observed_pooled_target_mcc_delta": -0.008308573519015372,
+      "positive_fraction": 0.1196,
+      "random_seed": 20260828,
+      "reference": "HIST_T4_D1",
+      "replicates": 5000,
+      "unit": "unique development peptide row_index; retain all available seed OOF records"
+    }
+  }
+}

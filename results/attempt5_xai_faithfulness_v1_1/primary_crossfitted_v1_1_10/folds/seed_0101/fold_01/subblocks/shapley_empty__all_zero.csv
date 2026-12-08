@@ -1,0 +1,16 @@
+seed,outer_fold,row_index,empty_baseline_probability,empty_baseline_logit,value_function_context
+101,1,37,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,68,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,151,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,200,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,220,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,224,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,278,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,334,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,740,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,2114,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,2472,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,3556,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,4945,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,5376,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition
+101,1,6896,0.032685324549674988,-3.3875976699969828,fixed_primary_cohort_all_rows_zero_shared_coalition

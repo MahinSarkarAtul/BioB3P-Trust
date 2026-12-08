@@ -1,0 +1,28 @@
+{
+  "completed_local": "2026-08-29T15:08:52+06:00",
+  "labels_used_to_define_similarity_or_strata": false,
+  "lock_payload_sha256": "dae0fc3edf4651cb5dd9dc325b9f40e72f02f8e1a53ee80a25a8b3a3406c8eb6",
+  "low_similarity_uncertainty_decision": "UNCERTAINTY_REMAINS_INFORMATIVE_IN_LOW_SIMILARITY",
+  "low_similarity_uncertainty_gate": {
+    "fold_wins_gt_0_5": 25,
+    "mean_fold_error_detection_auroc": 0.8372417471866623,
+    "pass": true,
+    "seed_wins_gt_0_5": 5
+  },
+  "new_model_training_performed": false,
+  "performance_anchor": "T4 + D1",
+  "protected_benchmark_accessed": false,
+  "similarity_metric": "equal-weight contiguous 2-mer + 3-mer cosine",
+  "similarity_risk_decision": "SIMILARITY_RISK_SIGNAL_SUPPORTED",
+  "similarity_risk_gate": {
+    "S1_worse_error_fold_wins": 25,
+    "S1_worse_error_seed_wins": 5,
+    "error_detection_fold_wins_gt_0_5": 25,
+    "mean_fold_delta_error_S1_minus_S4": 0.08572398938568337,
+    "mean_fold_error_detection_auroc": 0.5839930694942885,
+    "pass": true
+  },
+  "stage": "attempt5_similarity_stratified_robustness_v1",
+  "status": "PASS",
+  "version": "1.0.0"
+}

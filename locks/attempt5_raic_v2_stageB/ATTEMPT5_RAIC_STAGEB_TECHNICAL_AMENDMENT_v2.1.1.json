@@ -1,0 +1,46 @@
+{
+  "amendment_payload_sha256": "aad1acabd5e65043d13ac6a95095f51232a351889975be1236a8fecc75358202",
+  "bug": {
+    "aggregator_expected_keys": [
+      "delta_auprc_R1_minus_NATURAL",
+      "delta_auroc_R1_minus_NATURAL",
+      "delta_auprc_R1_minus_KNN",
+      "delta_auroc_R1_minus_KNN"
+    ],
+    "failure_point": "stageb_decision() after all five finalized folds",
+    "fold_audit_keys": [
+      "auprc_R1_minus_NATURAL",
+      "auroc_R1_minus_NATURAL",
+      "auprc_R1_minus_KNN",
+      "auroc_R1_minus_KNN"
+    ],
+    "type": "aggregation_column_alias_mismatch"
+  },
+  "created_local": "2026-09-01T11:52:02+06:00",
+  "fold_audit_payload_sha256": [
+    "350f7943f8d44fef1f63f42a5badd13d6356d841d06caf3d7bffe122319d6aa9",
+    "466d22c3e935a59c9494019b7a7ed56b0e540efdfd0fbe40f5e2d6f3f714ec5f",
+    "23b8ce1875aa4a9ecfc8ee045ed2d208b335e38d1dbab66e23063b1f8010e137",
+    "cb642c54ca42caa546c20ba548f0048a0c342f74adce8f0c85e1e572eca14de2",
+    "46e6f12b90c400d88ea95e7f57ef8a3fd4f3bf8c873fde80eacabf2c85baa1ed"
+  ],
+  "gate_changed": false,
+  "metrics_changed": false,
+  "new_inference": false,
+  "new_training": false,
+  "original_runner": {
+    "expected_sha256": "49117332c09fff62acd5bfee3d63b40d518cb988c99b0d2d5ac8339fa2999dd6",
+    "path": "code/162_attempt5_raic_stageB_controls_v2.py",
+    "sha256": "49117332c09fff62acd5bfee3d63b40d518cb988c99b0d2d5ac8339fa2999dd6"
+  },
+  "predictions_changed": false,
+  "protected_benchmark_accessed": false,
+  "repair": "Inject exact delta_* aliases into in-memory copies of already-finalized fold audits, then call the original locked aggregate() implementation.",
+  "retrieval_changed": false,
+  "scientific_settings_changed": false,
+  "stage": "attempt5_raic_v2_stageB_technical_amendment",
+  "stageB_lock_payload_sha256": "b2a0f046e8ce31265a763ece3b55b20c917be830cf1b1f1d14c772c8c391fbb6",
+  "status": "TECHNICAL_AGGREGATION_HOTFIX_ONLY",
+  "threshold_changed": false,
+  "version": "2.1.1"
+}

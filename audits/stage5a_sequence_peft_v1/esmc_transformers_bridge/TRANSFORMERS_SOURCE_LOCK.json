@@ -1,0 +1,19 @@
+{
+  "accelerate": "1.14.0",
+  "direct_url": {
+    "url": "https://github.com/huggingface/transformers.git",
+    "vcs_info": {
+      "commit_id": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+      "requested_revision": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+      "vcs": "git"
+    }
+  },
+  "esmc_config_class": "EsmcConfig",
+  "esmc_model_type": "esmc",
+  "peft": "0.20.0",
+  "resolved_commit": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+  "status": "PASS",
+  "torch": "2.7.0+cu128",
+  "transformers_commit": "fe1dfb3800706aee1445d451a691795d1bcc3265",
+  "transformers_version": "5.16.0.dev0"
+}

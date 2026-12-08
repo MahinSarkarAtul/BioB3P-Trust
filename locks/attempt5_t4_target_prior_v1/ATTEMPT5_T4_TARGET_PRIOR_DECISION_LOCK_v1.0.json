@@ -1,0 +1,144 @@
+{
+  "artifact_sha256": {
+    "audits/stage4b3d_t4_5seed_v1/STAGE4B3D_INTEGRITY_REPORT.json": "fc36929420873edec39b80abc228739d20dae37e391ae7c7715947fd37d5c67e",
+    "code/29_stage4b3c_nested_tabpfn26_v1.py": "81127e6d0d70c9612b1e5e131087aa39c88544069d1ea4ca0cad63e7e445d6ff",
+    "code/32_stage4b3d_t4_5seed_confirm_v1.py": "b43aab6f8d9507ff886f245e60db554d9b8b6000c3c6e66de629eb8c92d4cd9b",
+    "code/40_attempt5_lock_t4_target_prior_v1.py": "17c33420d54494f5412956ee1e7553e910549f55327bd626968573b18827bfa4",
+    "code/41_attempt5_t4_target_prior_decision_audit_v1.py": "afaa0d4a0a7075fef0e8ab19dc88e7013b6af16d15e6f19f45509beeda8a2fa5",
+    "code/42_pack_attempt5_t4_target_prior_evidence.sh": "a6ae38c912a51c704d666af1f71bf42d80497fc5e19719dc7b94afb0270aa80a",
+    "locks/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_EXECUTION_LOCK_v1.0.json": "fdd9926c9de89fb0f81ecb079598d5f68ed2d580298dcd93ec54a5418d494ba7",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4_STATE.json": "d95ae9857ed3e48bc1701c93ab4515f331af4fc5808446fc4392f1a82502e61f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_01/T4_STATE.npz": "1ed72df8488377a0ca204c1ea965e25afa0598d97dc71d4b343aa656ff9c891f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4_STATE.json": "0073c49a1819ad6894ea7839843d048bcc70a68947c9f4cbfd29680f044fc5f1",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_02/T4_STATE.npz": "b9679d7d5e6e46f6537206405e0e2708431c88f2a0d6dc18fbe3f2ffc29ad41d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4_STATE.json": "e9824e879362cbc053afa4d89718a6819fbd0265cdf03c1c197f0d0673bbb899",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_03/T4_STATE.npz": "0d7d01b4dab724d70b29ded94fa0fab142a23da0cf6bd824bc8eee839698812e",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4_STATE.json": "f4b54bf6b6b53bfc73295b3c5a65ffba77bc92b9fb3e071f540724da06df9f61",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_04/T4_STATE.npz": "da3be8a7b2b9ef6a1b1e9d0d811cff42e171b2be0c00e0b469d5d37835e03063",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4_STATE.json": "53839eb89568f292e31ab2303c010e456c883a484e49e5216f407d853a80c16c",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0101/fold_05/T4_STATE.npz": "a12f020868747e009aa5c2f96fe72fd949e972b3efaf66213f7e4d5ecc90e242",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4_STATE.json": "bd96804a150cc21cca9e28d26d3efc0f9a64ce627302d75ea9e9e17f988d2729",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_01/T4_STATE.npz": "20d5039cf099f86ed8229cc908b5a551625f7df652aa1a9c479d9239909a297b",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4_STATE.json": "1a3fdacf07229553acf7045350d8037171cc95c471476310b54d7b299401c1dc",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_02/T4_STATE.npz": "8fb3d1b17f69f5295423a52ae54b6d0cb450eee1b1dac2c38e01bcb4a7ee345d",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4_STATE.json": "cd3d7a1ab6e6bd402ec4c43293835314aa1df110c914d9b774669f3578f1c700",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_03/T4_STATE.npz": "9e5ddbc6a5ed7b46d265f40bda1c08631f8555ecfdefd8922643fc1479515521",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4_STATE.json": "3f83566142cd2a1896b2f8458bfb722c3d36375cc607895a9a346beac57ddd01",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_04/T4_STATE.npz": "56bffdc7b675c11ea1f1ec126125a95190fbaf10a695d886e4a516003bc0ee97",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4_STATE.json": "3af2601c69bca801de31dd72e12a9a49fc3c7e1342c1fb16f9fa82621468fc69",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0202/fold_05/T4_STATE.npz": "cdbbc5bcb73008b76390b5ec26f5242902b6d4ad3d8f43bbd26ec716a792514e",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4_STATE.json": "73872804f1531c8b50ecf751efc56953808207d8427908a28a5e3be62515503f",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_01/T4_STATE.npz": "e5c932d84df19e52ca6a499e862a205ac6c16b0e6c944e8ab3024b7ecfb3c71a",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4_STATE.json": "5de91d47b24511ab022ecd70d01e195fbb3e826cc6a878ef97189b7c2be7f451",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_02/T4_STATE.npz": "838629c9f72b878a237cee3b4d619b45e26c6d7baec02134a89c257c0b43dccb",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4_STATE.json": "73d396b63498849333316f90ba85bb1643b5565c8cf6ec725c366cb1e01a4893",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_03/T4_STATE.npz": "870dc5fc54a7e4b4c676769372c83555887c5839d3a60898206ffb5f92615aa2",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4_STATE.json": "b608568477f5fd7c1a9e7f42cbbdb89545e2f3361917d0dddb5a72b83479d4d5",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_04/T4_STATE.npz": "7b3320ab739c1dbee33d12c9e9d02faf0ca893f09d2d2b10fafe9e227ebccb12",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4_STATE.json": "f1ae456260af49b43dc46f97ebb256199049b5ea92740d8e46928fc756fde9e1",
+    "results/stage4b3c_tabpfn26_v1/checkpoints/seed_0303/fold_05/T4_STATE.npz": "2d5038d1587732ff58fe92accb130e4477a3902a9666af21797420b24dd2f5a0",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OUTER_METRICS.csv": "2ba4ff9519f5ddc61a9a30f5ee07b8e6b1c7d0d8280783748a714bccb01af4cf",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4_STATE.json": "38659b074fac22246e9cabc058205a66beae2b6c93d32d979ff8177146282e15",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_01/T4_STATE.npz": "87c7068a55817f21fe85f232d24b9c2cb8d6779bcdb08232afe1748866720b99",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4_STATE.json": "b2ee353aa8260826b5ad031370b1bb006b7619aac61889c5d63924671005827a",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_02/T4_STATE.npz": "5f8b95dfd9c57cab5841e8d51227c7f544a35e6f2eebb3e5536a5978e441489f",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4_STATE.json": "65fc8857b609c70e3388c6fa8cc801ed6977dfe34d508d800f2368503b9f7eed",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_03/T4_STATE.npz": "c937ca62d04ca4ecf2307fabe1b8dcb55f70ef5fbc9d61808a750afc2b6105ff",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4_STATE.json": "c30e465f9db9be3372e2f49f86af213c2576a1ec3ca0ee659fba1691f9e9b27e",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_04/T4_STATE.npz": "62a971212f9f01c6668c3167d018f548973fba8946dc9510f7a787cc5bf029a0",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4_STATE.json": "09932058d5fbc5b3d87767864eafc59bcff0347096973ef7a6902395a11bf366",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0404/fold_05/T4_STATE.npz": "91cba6bebec9c804dc8697d05f64291df2a93ea65b634ef475ffc17e67dca780",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4_STATE.json": "7b3f48a692238fc183f529b40a37b8c8f6b7ce304f392d982e9fc42b48e63322",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_01/T4_STATE.npz": "2955b30f8db6855849d4c95d643c6f04cc37181a70e92c3da189bb04a5eb862c",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4_STATE.json": "599642ecdf87369ff0f53e35686db0f8cce95e55b9b4a34a49bb7cce9b6b61cf",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_02/T4_STATE.npz": "575ed69404e4b821831d1073c62dce9dd5b0749ea3a9484ff48aa0c55733b2b4",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4_STATE.json": "8c39ae42e503414af1a5121ee28d4a9dd9deb2460188f2b9a36d9feaa40fd9a8",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_03/T4_STATE.npz": "f1646601d35002a644a7fb3d5dd2cf6dd033ef70a43f94821e1fb0f7d8f363ea",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4_STATE.json": "b02f4466b6f0ba2faec27481571126591f95869418e0a9167452fd5589b46e7c",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_04/T4_STATE.npz": "113ba3c6ab24e6e95586efcec46a3160273d1a810c2f192e1d039535a0115d87",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4_STATE.json": "44bc76b6356f174cafe828c11c545e760322b3c0c1e5c7db5a39141ad0e97c9d",
+    "results/stage4b3d_t4_5seed_v1/checkpoints/seed_0505/fold_05/T4_STATE.npz": "cc20b76589102da38b5f374768fa9b32ee54a917123938fe1239bf84d49893c7"
+  },
+  "comparison": {
+    "D0": {
+      "definition": "reuse the exact Stage4B3D historical fold threshold",
+      "historical_grid": "0.05..0.95 inclusive step 0.005",
+      "name": "historical_source_prevalence_mcc",
+      "selection_data": "current outer-training partition inner OOF only"
+    },
+    "D1": {
+      "candidate_thresholds": "all unique finite inner-OOF score boundaries plus one all-negative boundary above max",
+      "name": "target_prior_mcc",
+      "objective": "maximize target-prior MCC computed from inner-OOF sensitivity and specificity",
+      "selection_data": "same current outer-training partition inner OOF only",
+      "target_positive_prior": 0.5,
+      "tie_break": [
+        "higher target-prior MCC",
+        "threshold closer to 0.5",
+        "lower threshold"
+      ]
+    }
+  },
+  "created_local": "2026-08-26T17:56:12+06:00",
+  "execution_lock_sha256": "97244bc8a3ffc6e3ecc3826f33da74a530ddc20b520b19013f22bfbe7efdf2c9",
+  "forbidden": [
+    "protected benchmark predictions or labels",
+    "protected-test threshold optimization",
+    "model retraining",
+    "feature refitting",
+    "calibration fitting",
+    "new K search",
+    "new TabPFN tuning",
+    "new model-family search"
+  ],
+  "parent": {
+    "dataset_signature_sha256": "a958c71c2907572b6607d78d4a4a1322b386a44333223bf4b77c546f2638c96d",
+    "execution_lock_sha256": "9e040c661f2f26827d18c5050e68688845047f2441acef4ad3c5b9f2ea212e8e",
+    "expected_oof_records": 35605,
+    "outer_folds_per_seed": 5,
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "stage": "4B3D",
+    "survivor": {
+      "id": "T4",
+      "k": 700,
+      "representation": "Fusion2121",
+      "sampling": "full"
+    }
+  },
+  "promotion_rule": {
+    "consistency": "D1 target-prior MCC must exceed D0 in at least 4 of 5 seed-level pooled OOF evaluations",
+    "interpretation": "promotion changes only the balanced-target decision policy; it is not evidence of protected-test improvement",
+    "primary": "mean seed-level D1 minus D0 target-prior MCC must be > 0"
+  },
+  "reporting": {
+    "primary_threshold_dependent_metric": "target-prior MCC at target positive prior 0.50",
+    "probability_reference": [
+      "Brier"
+    ],
+    "secondary": [
+      "sensitivity",
+      "specificity",
+      "balanced_accuracy",
+      "source-prevalence MCC",
+      "precision",
+      "NPV",
+      "F1",
+      "accuracy"
+    ],
+    "threshold_free_reference": [
+      "AUROC",
+      "AUPRC"
+    ],
+    "uncertainty_note": "25 outer folds reuse the same 7,121 peptides across repeated seeds; fold-level intervals are descriptive, not independent-sample inference"
+  },
+  "stage": "ATTEMPT5_T4_TARGET_PRIOR_DECISION_AUDIT",
+  "status": "LOCKED_BEFORE_OFFICIAL_TARGET_PRIOR_AUDIT",
+  "version": "1.0"
+}

@@ -1,0 +1,5 @@
+checkpoint,description,id,model_input,selector
+v3_default,TabPFN-3 default; exact T4 external preprocessing including StandardScaler,M0,scaled,MI700
+v3_default,TabPFN-3 default; no external scaling fed to model,M1,unscaled,MI700
+v3_binary,TabPFN-3 binary-specialized checkpoint; MI700; unscaled model input,M2,unscaled,MI700
+v3_binary,TabPFN-3 binary-specialized; 5x stability-MI700; unscaled model input,M3,unscaled,STABMI700

@@ -1,0 +1,47 @@
+{
+  "amendment_payload_sha256": "ffa900e5492a77b9b63e257f296f018252707811effb3dc721e5899bb9f57a52",
+  "code_sha256": {
+    "code/177_attempt5_xai_dynamic_import_amendment_v1_1_3.py": "2790fca8e16af905fd8371e12b9ec3789c9babd1884269485380a95077f7fb87",
+    "code/178_attempt5_xai_primary_crossfitted_v1_1_3.py": "9a58cc3ed82486c8a4208a05e4cd594b7883b0a1fb32d2d045130454f2c3c475",
+    "code/179_attempt5_xai_primary_analyze_q1_v1_1_3.py": "4044e5514fba686767985b1e8d2ad6cab87bb3f41f18a263fa099dc2a99cd4c9",
+    "code/attempt5_xai_common_v1_1_3.py": "8ee8e0a897e461cefbdd1a5fd8329c730d2d0ceec91e5ce70349fecbad3ce69d"
+  },
+  "created_local": "2026-09-01T16:12:50+06:00",
+  "locked_science_unchanged": {
+    "D1_policy": true,
+    "calibration": true,
+    "donor_protocol": true,
+    "faithfulness_semantics": true,
+    "feature_families_and_supergroups": true,
+    "permutation_shapley_protocol": true,
+    "predictive_model": true,
+    "primary_cohort": true,
+    "statistics": true,
+    "support_aware_analysis": true,
+    "threshold": true
+  },
+  "new_predictive_training_or_selection": false,
+  "observed_failure": {
+    "exception": "AttributeError in Python 3.10 dataclasses while dynamically importing attempt5_biofusion_common_v1_2.py",
+    "phase": "mandatory historical-runtime canary before scientific XAI outputs",
+    "root_cause": "file-backed module was executed before being registered in sys.modules; dataclasses resolves cls.__module__ through sys.modules during class processing"
+  },
+  "parent_code_sha256": {
+    "code/175_attempt5_xai_primary_crossfitted_v1_1_2.py": "55ead68eec24e63ce183e02f65ba74404082a3d73b5e2bf417930080ef8b32ed",
+    "code/attempt5_xai_common_v1_1_2.py": "fa7e1ce6432c3bc078a00c63e001f970c52bf0236d7b8d514f3a17cf4d6b9e23"
+  },
+  "parent_protocol_lock_payload_sha256": "04577f41f24cbef70754641fdfb008917070bc9d7b9865bb3ce9fe26d71654a9",
+  "parent_v1_1_2_amendment_file_sha256": "6d27b74314221ce559b94c063db54eae0644abcbf0f060ee4bde47a52d40a4af",
+  "parent_v1_1_2_amendment_path": "locks/attempt5_xai_faithfulness_v1_1/ATTEMPT5_XAI_TECHNICAL_AMENDMENT_v1.1.2.json",
+  "parent_v1_1_2_amendment_payload_sha256": "8cd0682e1d36a33f70139a9e55c12f6748496e8aa114b2c6f1360f8c002f02c6",
+  "protected_benchmark_accessed_by_amendment": false,
+  "repair": {
+    "historical_TabPFN_runtime": "unchanged from v1.1.2: distribution 7.1.1 overlay, MI tag 5201, model tag 9101, original training-row order",
+    "implementation": "insert module into sys.modules before exec_module; restore prior registry state if execution fails",
+    "scope": "Python dynamic-import registry semantics only"
+  },
+  "scientific_outputs_before_amendment": false,
+  "stage": "attempt5_xai_faithfulness_v1_1",
+  "status": "XAI_DYNAMIC_IMPORT_TECHNICAL_AMENDMENT_LOCKED_BEFORE_SCIENTIFIC_XAI_RESULTS",
+  "version": "1.1.3"
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_lock_payload_sha256": "0758b93309caf112f5a457d5d76da76e31e28a7f5812697a65c2980ee688b977",
+  "challenge_tuning_performed": false,
+  "completed_local": "2026-08-29T18:19:44+06:00",
+  "deployment_lock_payload_sha256": "7c6134e8200e2b5734c1228cdaa05f2fd8f8c39e23c7aaa9c53d23d00662087b",
+  "feature_matrix_sha256": "15ed645875316d9b35325c7d29ac5b02ff32f33c2d1d1716886a2841b80325f7",
+  "prediction_csv_sha256": "4fb29666c9722df60f13163993e4a04f6464634682d84c5f0823e48adfe5e02a",
+  "probability_aggregation": "arithmetic mean",
+  "protected_benchmark_accessed": false,
+  "rows": 1002,
+  "seed_models": 5,
+  "stage": "attempt5_deployment_cpp_challenge_v1",
+  "status": "PASS",
+  "threshold": 0.050780270248651505,
+  "threshold_hex": "0x1.9ffdf20000000p-5"
+}

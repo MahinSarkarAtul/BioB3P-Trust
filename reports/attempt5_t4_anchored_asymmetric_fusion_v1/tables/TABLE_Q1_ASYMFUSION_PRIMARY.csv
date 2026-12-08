@@ -1,0 +1,4 @@
+Model,target_mcc_mean,target_mcc_sd,auroc_mean,auroc_sd,target_auprc_mean,target_auprc_sd,sensitivity_mean,specificity_mean,balanced_accuracy_mean
+F0: T4+D1,0.716,0.028,0.938,0.010,0.944,0.009,0.818,0.894,0.856
+F1: equal-margin,0.703,0.025,0.935,0.010,0.940,0.008,0.822,0.877,0.850
+F2: asymmetric NC,0.703,0.026,0.939,0.010,0.944,0.008,0.824,0.875,0.849

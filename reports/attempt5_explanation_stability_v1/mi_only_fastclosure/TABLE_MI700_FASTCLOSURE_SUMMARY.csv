@@ -1,0 +1,7 @@
+metric,value
+pairwise_jaccard_mean,0.65075847461489356
+pairwise_jaccard_median,0.65094339622641495
+features_selected_25_of_25,259
+core_fraction_of_MI700_budget,0.37
+richrep_selected_occurrence_share,0.4429142857142857
+esm2_selected_occurrence_share,0.5570857142857143

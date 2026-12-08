@@ -1,0 +1,104 @@
+{
+  "asset_count": 24,
+  "assets": {
+    "FIG_LOW_SIMILARITY_UNCERTAINTY_AUROC.pdf": {
+      "bytes": 16722,
+      "sha256": "b8bce1e4fc1e1051bf2c4993f0bd1ee155e23dd219ebde0aef9c287635c65edf"
+    },
+    "FIG_LOW_SIMILARITY_UNCERTAINTY_AUROC.png": {
+      "bytes": 256608,
+      "sha256": "522c29b92e7f85536b5784c6bf784bbb527313904b93f56579a4b255ddf6f810"
+    },
+    "FIG_LOW_SIMILARITY_UNCERTAINTY_AUROC.svg": {
+      "bytes": 41390,
+      "sha256": "cd0d3b9cdd9901d11f8943b37723d577160e32a5689875db05fe67e1e61133a5"
+    },
+    "FIG_SIMILARITY_BY_CORRECTNESS.pdf": {
+      "bytes": 12690,
+      "sha256": "0fd1eb0e1e0c9de1a7087c7226472efea83b98dc2402a7bfc90c452f4bb96c2d"
+    },
+    "FIG_SIMILARITY_BY_CORRECTNESS.png": {
+      "bytes": 176182,
+      "sha256": "1fe7ce5c1e81916515a1c0a34c608e5ae1fe32c5ea77a39d6868cb2fee42df9e"
+    },
+    "FIG_SIMILARITY_BY_CORRECTNESS.svg": {
+      "bytes": 29116,
+      "sha256": "0ee8861dc3f836e85d22eee0eed0c2ff39d714de704fe16f67cc9eb9c3e675dd"
+    },
+    "FIG_SIMILARITY_CONFIDENCE_BY_STRATUM.pdf": {
+      "bytes": 14330,
+      "sha256": "8c518771fb0dcfc6ef535987d313c590d2a4c7d4566102ecee000686423bfe34"
+    },
+    "FIG_SIMILARITY_CONFIDENCE_BY_STRATUM.png": {
+      "bytes": 197823,
+      "sha256": "1d7b2ded05b5f710bbc30668258a22fcd7d602c1deed8d9a7ff93ce45304c69f"
+    },
+    "FIG_SIMILARITY_CONFIDENCE_BY_STRATUM.svg": {
+      "bytes": 36018,
+      "sha256": "f087bb7072018b3acbab026636840d117b367e3880e6c7db37ff75aabb59849b"
+    },
+    "FIG_SIMILARITY_ERROR_BY_STRATUM.pdf": {
+      "bytes": 15013,
+      "sha256": "452a0ff586db7b265a583129202b6dc972b14bbc1dc4d1a019e6742f97fa657e"
+    },
+    "FIG_SIMILARITY_ERROR_BY_STRATUM.png": {
+      "bytes": 281596,
+      "sha256": "7c098da5156cc6413f3ebca87541048b90804dacc2a4627d74e05af1acf5569f"
+    },
+    "FIG_SIMILARITY_ERROR_BY_STRATUM.svg": {
+      "bytes": 38690,
+      "sha256": "19053f3734993550d002d7e503e3cf5326a59a28352eb63c9bfa79e609cdaf20"
+    },
+    "FIG_SIMILARITY_ERROR_DETECTION_AUROC.pdf": {
+      "bytes": 16246,
+      "sha256": "17db316ba709384b817302304ab10a75383d19b17d5cee26ef28a13bc9526a27"
+    },
+    "FIG_SIMILARITY_ERROR_DETECTION_AUROC.png": {
+      "bytes": 255422,
+      "sha256": "6ed481c78e773f44816d7309c259a78a907cbb3f3bf9e85b8685ce11d1b22b0c"
+    },
+    "FIG_SIMILARITY_ERROR_DETECTION_AUROC.svg": {
+      "bytes": 39639,
+      "sha256": "2d9b3860930a374f9dc4b2db9c2d85c2b134ec2cf919d465fd0094157218f4cc"
+    },
+    "FIG_SIMILARITY_TARGET_MCC_BY_STRATUM.pdf": {
+      "bytes": 18104,
+      "sha256": "bcec15c0563f4e559a85044ed9fbb0c8c2b82dd2104e970c974ec098c4ce6c2a"
+    },
+    "FIG_SIMILARITY_TARGET_MCC_BY_STRATUM.png": {
+      "bytes": 302249,
+      "sha256": "e4da7b21ded62ea45a554ed9d354b545b761212b492c3c04da979a7772920925"
+    },
+    "FIG_SIMILARITY_TARGET_MCC_BY_STRATUM.svg": {
+      "bytes": 44120,
+      "sha256": "ca113fdfe2ee6c77e363cbb08ae9b575f1d7984f70543f19a1bd760816e2a57d"
+    },
+    "SIMILARITY_CLUSTER_BOOTSTRAP.json": {
+      "bytes": 803,
+      "sha256": "e025fce1a0df3336271838cd62044c5347f71dd94817639f46b25f88db423704"
+    },
+    "SIMILARITY_Q1_CLOSURE.json": {
+      "bytes": 1433,
+      "sha256": "357b73a426540f73b588aca45ba88391a59e87fbbb860a7f1d01598d59fd9bf3"
+    },
+    "TABLE_SIMILARITY_FOLD_SUMMARY.csv": {
+      "bytes": 4764,
+      "sha256": "dffd9008f51d01069350bd7c88b0865d9a04d4401dd7c32ef1aa4962fa7930a3"
+    },
+    "TABLE_SIMILARITY_PRIMARY_SUMMARY.csv": {
+      "bytes": 1101,
+      "sha256": "ec71322fdccc25241b3158c531fe571f48680d2a2d668ca58a015b7d2b4a8a80"
+    },
+    "TABLE_SIMILARITY_SEED_SUMMARY.csv": {
+      "bytes": 880,
+      "sha256": "9f4acce70a5e2d9298d00e8d72ca7c761805030dca060962f9d443165d4ad21b"
+    },
+    "TABLE_SIMILARITY_STRATUM_METRICS.csv": {
+      "bytes": 25325,
+      "sha256": "42a107bc192192cd2e2549204ae33a3f4acebf9a7a92886490d5084a719ddd29"
+    }
+  },
+  "figures": "PNG 600 DPI + vector PDF + SVG",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_similarity_stratified_robustness_v1"
+}

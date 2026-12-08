@@ -1,0 +1,50 @@
+{
+  "P2_vs_P0_completed_fold_wins": 9,
+  "claim_boundary": "The original BioView phase remains incomplete/fail-closed. This closure preserves valid completed-fold negative evidence and proves the predeclared fold-consistency promotion gate became unreachable; it does not claim a completed 25-fold BioView experiment.",
+  "closure_version": "1.1.0",
+  "completed_outer_folds": 21,
+  "created_local": "2026-08-26T20:55:58+06:00",
+  "decision": "DO_NOT_PROMOTE_P2_BIOVIEW_FUSION",
+  "max_possible_final_fold_wins": 13,
+  "missing_outer_folds": 4,
+  "operator_attestation": {
+    "confirmed": true,
+    "event": "P1 elastic-net SAGA meta-model failed to converge after deterministic warm continuation",
+    "scientific_settings_relaxed": false,
+    "total_iteration_budget": 870000,
+    "type": "OPERATOR_ATTESTED_TERMINAL_EVENT_NOT_MACHINE_CAPTURED"
+  },
+  "original_phase_status": "INCOMPLETE_FAIL_CLOSED",
+  "phase_version": "1.0.0",
+  "predeclared_required_fold_wins": 15,
+  "promotion_gate_mathematically_reachable": false,
+  "protected_benchmark_used_for_model_selection": false,
+  "runner_lineage": {
+    "current_runner_bound_by_technical_amendment": true,
+    "current_runner_matches_original_scientific_lock": false,
+    "current_runner_sha256": "c1266f938c8499e7a3f31202fe31fb5bfe7af786684dbe4f630ad73000233462",
+    "original_scientific_lock_runner_sha256": "b260d6b12571b67b282b5b3678db7d82bd94795d35b82325b7c539e00df9d13d",
+    "runner_path": "code/51_attempt5_bioview_expert_repr_v1.py",
+    "technical_hardening_artifacts": [
+      {
+        "contains_current_runner_sha256": true,
+        "path": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_TECHNICAL_HARDENING_v1.0.2.json",
+        "sha256": "01b224040eff807b5d50b7791c8cf5ba3ddf2e4095e005d3187899b8b31bc164"
+      },
+      {
+        "contains_current_runner_sha256": false,
+        "path": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_TECHNICAL_HARDENING_v1.0.1.json",
+        "sha256": "1c03e44c77260d8ebcc2e571f47f4a91e7f79b1efade63a781b5fdd96ff10e89"
+      }
+    ]
+  },
+  "scientific_lock": {
+    "file_sha256": "42d24c6ec5c0de9e278ea1c14697008fba3e2deae96dc5b340b547fd9afa5d40",
+    "path": "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_EXPERT_REPR_LOCK_v1.0.json",
+    "recalculated_lock_payload_sha256": "06e4355750fb1257f9a29d91f07d8126f9a1f71aaf93d8dd51552b0661b3ba0b",
+    "self_integrity_pass": true,
+    "stored_lock_payload_sha256": "06e4355750fb1257f9a29d91f07d8126f9a1f71aaf93d8dd51552b0661b3ba0b"
+  },
+  "stage": "ATTEMPT5_BIOVIEW_EXPERT_REPRESENTATION",
+  "status": "CLOSED_NOT_PROMOTED"
+}

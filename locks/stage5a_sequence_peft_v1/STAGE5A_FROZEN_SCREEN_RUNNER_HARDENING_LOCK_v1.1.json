@@ -1,0 +1,20 @@
+{
+  "created_before_results": true,
+  "hardening": [
+    "require CUBLAS_WORKSPACE_CONFIG=:4096:8 before execution",
+    "enforce torch deterministic algorithms",
+    "checkpoint Python/NumPy/Torch CPU/CUDA RNG states",
+    "checkpoint optimizer/model state",
+    "checkpoint partial-epoch loss_sum and seen counters",
+    "fail closed on incompatible legacy/incomplete checkpoints"
+  ],
+  "kind": "technical_runner_hardening",
+  "protected_test_loaded": false,
+  "runner": "/home/mahin/BioB3P_Trust/code/44_stage5a_frozen_screen_v1.py",
+  "runner_revision": "1.1-exact-resume-determinism-hardened",
+  "runner_sha256": "7af469e79bd194d1cd67d01721b5d547fc053d3ea98d1903ccb9bdbea7af70c4",
+  "scientific_lock": "/home/mahin/BioB3P_Trust/locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_EXECUTION_LOCK_v1.0.json",
+  "scientific_lock_sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b",
+  "scientific_protocol_changed": false,
+  "stage": "5A-1"
+}

@@ -1,0 +1,105 @@
+{
+  "status": "COMPLETE",
+  "protected_test_read": false,
+  "rows": 7121,
+  "positive": 341,
+  "negative": 6780,
+  "dimensions": {
+    "esm_meanpool": 640,
+    "physchem": 13,
+    "fused": 653
+  },
+  "cv": {
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "threshold_rule": "maximize MCC on inner OOF outer-training predictions only"
+  },
+  "experiments": {
+    "esm2_meanpool_xgboost": {
+      "runs": 15,
+      "mean": {
+        "mcc": 0.46126014432873347,
+        "auprc": 0.4980816936008419,
+        "auroc": 0.897586657680472,
+        "balanced_accuracy": 0.7174673139744546,
+        "sensitivity": 0.4574026712134129,
+        "specificity": 0.9775319567354966,
+        "f1": 0.48106922387649653,
+        "threshold": 0.5813333333333333
+      },
+      "sd": {
+        "mcc": 0.048432965208306734,
+        "auprc": 0.04274017003047309,
+        "auroc": 0.01394219276752864,
+        "balanced_accuracy": 0.028078177711308265,
+        "sensitivity": 0.06091849664512621,
+        "specificity": 0.008581533770441718,
+        "f1": 0.04271943572817753,
+        "threshold": 0.08477842268160546
+      }
+    },
+    "esm2_meanpool_plus_physchem_logistic": {
+      "runs": 15,
+      "mean": {
+        "mcc": 0.39997163210312864,
+        "auprc": 0.41707777395754486,
+        "auroc": 0.8841703927520305,
+        "balanced_accuracy": 0.7096363734669191,
+        "sensitivity": 0.4537368570616653,
+        "specificity": 0.965535889872173,
+        "f1": 0.4236085211237581,
+        "threshold": 0.8083333333333332
+      },
+      "sd": {
+        "mcc": 0.04750503152416038,
+        "auprc": 0.04956286861272836,
+        "auroc": 0.016948534638353017,
+        "balanced_accuracy": 0.040647951671992616,
+        "sensitivity": 0.09263150262465163,
+        "specificity": 0.014530260594167252,
+        "f1": 0.0436574687653682,
+        "threshold": 0.11211707316567844
+      }
+    },
+    "esm2_meanpool_plus_physchem_xgboost": {
+      "runs": 15,
+      "mean": {
+        "mcc": 0.47829173631829736,
+        "auprc": 0.5061652926318555,
+        "auroc": 0.9007595828293269,
+        "balanced_accuracy": 0.7209791599081598,
+        "sensitivity": 0.4623614663256606,
+        "specificity": 0.9795968534906588,
+        "f1": 0.49511899128819525,
+        "threshold": 0.595
+      },
+      "sd": {
+        "mcc": 0.044616404914943016,
+        "auprc": 0.043235309549014535,
+        "auroc": 0.014827997160186467,
+        "balanced_accuracy": 0.03193146506902858,
+        "sensitivity": 0.0699463962353465,
+        "specificity": 0.009380853428575553,
+        "f1": 0.04161470182070919,
+        "threshold": 0.07106335201775948
+      }
+    }
+  },
+  "input_hashes": {
+    "esm_meanpool_npy": "0ee09a608c47b123c63823d65c2e64ca53e195980c62bfe85777dd982cb1660e",
+    "esm_manifest_csv": "5c0e3893f481118322f61317a2b73209c9fc3a119a6fa82155e9c51562c79579",
+    "physchem_csv": "1be9d8bfc9250daa4e399996e0d4762830cfe9d14ba7c76e2d8d977c4b8800b8"
+  },
+  "notes": [
+    "Protected B3BPFN test FASTAs are not parsed.",
+    "No new features were introduced.",
+    "No feature selection was performed.",
+    "XGBoost parameters match the frozen Stage 0/1 XGBoost setup.",
+    "This is a complementarity screen before residue-aware sequence heads."
+  ]
+}

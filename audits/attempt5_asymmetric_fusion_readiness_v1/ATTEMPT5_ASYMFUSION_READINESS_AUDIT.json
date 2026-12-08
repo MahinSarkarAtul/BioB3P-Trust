@@ -1,0 +1,75 @@
+{
+  "authoritative_input_sha256": {
+    "audits/attempt5_sequence_complementarity_v1/ATTEMPT5_SEQUENCE_COMPLEMENTARITY_AUDIT_SUMMARY.json": "3e9ab47c86e6d81634044d53ea1a2d1e18a6d2d055dc9866026923255bbdea25",
+    "audits/attempt5_t4_target_prior_v1/ATTEMPT5_T4_TARGET_PRIOR_AUDIT_SUMMARY.json": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "cache/stage5a_sequence_peft_v1/DEV_MANIFEST.csv": "85836973bf6e3c069ef992b4a2d2aebf0456ba871c57b6a89e4a80b4b54840f2",
+    "locks/attempt5_bioview_expert_repr_v1/ATTEMPT5_BIOVIEW_EXPERT_REPR_LOCK_v1.0.json": "42d24c6ec5c0de9e278ea1c14697008fba3e2deae96dc5b340b547fd9afa5d40",
+    "locks/attempt5_sequence_complementarity_v1/ATTEMPT5_SEQUENCE_COMPLEMENTARITY_LOCK_v1.0.json": "619348e1dc37d110dcaf42de3933d3553c853df95636c30ea21ed45e34d27c15",
+    "locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_EXECUTION_LOCK_v1.0.json": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b",
+    "results/attempt5_t4_target_prior_v1/TABLE_ATTEMPT5_T4_TARGET_PRIOR_PAIRED_OUTER.csv": "2b1acc591e091f170f9e55c02fa596f7704f6e5f152461a10a758e7ff814ae36",
+    "results/stage4b3d_t4_5seed_v1/STAGE4B3D_T4_5SEED_OOF_PREDICTIONS.csv": "35b678ebf76ba58468a1c8cde6718b61e5cdd106e16bb5324446c920a55c08a7",
+    "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_OOF_PREDICTIONS.csv": "5619066b5c0e1e549d215cbd138b654788a8919b0815c3b84702332387f341a5",
+    "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_OUTER_METRICS.csv": "a3fcf62851725a9b1f7103be1383369a0bacd17e0005a49a74c31818d705fd51",
+    "results/stage5a_sequence_peft_v1/STAGE5A1_FROZEN_SUMMARY.csv": "ef162a69edf00fc2e76e51a3a4d5c10aed70dbeda2bcc4e466f06ec2da5aa37f"
+  },
+  "d1_parent": {
+    "audit_sha256": "f386d51c43950e022a44ebea04a211a9a1e1b6053564c6f4b0df4d9c046c63c2",
+    "decision": "PROMOTE_D1_TARGET_PRIOR_POLICY"
+  },
+  "dataset": {
+    "negative": 6780,
+    "outer_folds": 5,
+    "positive": 341,
+    "rows": 7121,
+    "seeds": [
+      101,
+      202,
+      303
+    ]
+  },
+  "e2_150_inner_oof_ready": false,
+  "e2_150_outer_oof": {
+    "fold_alignment": "EXACT",
+    "probabilities_finite": true,
+    "rows": 21363,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "selected_expert": "E2_150",
+    "sha256": "5619066b5c0e1e549d215cbd138b654788a8919b0815c3b84702332387f341a5"
+  },
+  "e2_150_verified_inner_artifacts": [],
+  "guardrail": "This stage is only a readiness/provenance gate. It must never train a fusion model. A learned fusion may be evaluated only after its exact inner-OOF inputs are proven and a separate pre-result scientific lock freezes its formulation and promotion rule.",
+  "new_model_training_performed": false,
+  "new_threshold_fitting_performed": false,
+  "next_action": "T4 inner-OOF is fully verified, but E2_150 preserved inner-OOF could not be proven with explicit row indices for all 15 folds. Do not fit a fusion on outer OOF. Use the packaged Stage5A1 runner/source inventory to implement the minimum exact E2_150 inner-OOF reconstruction before any fusion lock.",
+  "output_files": {
+    "results/attempt5_asymmetric_fusion_readiness_v1/STAGE5A1_SOURCE_REFERENCE_HITS.txt": "376b662dcc4bbc6a9289540bfa3db56e5478b5ecffe1c677c2b4271779531252",
+    "results/attempt5_asymmetric_fusion_readiness_v1/TABLE_E2_150_INNER_OOF_MAPPING.csv": "673cda297ed0462d3914fe066d4aefd51fd55740b8a73e70e14e3def50bf3adf",
+    "results/attempt5_asymmetric_fusion_readiness_v1/TABLE_STAGE5A1_INNER_ARTIFACT_INVENTORY.csv": "5704bdb0fab424e46a9cae18efbf930d90854560356da81d9883c3b75a4d091b",
+    "results/attempt5_asymmetric_fusion_readiness_v1/TABLE_STAGE5A1_SOURCE_HITS.csv": "43205528de60d866224d787d73b95bff49a9714d80c08bc5a40a342d663183c2",
+    "results/attempt5_asymmetric_fusion_readiness_v1/TABLE_T4_INNER_STATE_VERIFICATION.csv": "185fe5da11d54535d05915171c8d672691caefd923048555d939ab0f86d86bed"
+  },
+  "protected_benchmark_accessed": false,
+  "readiness_status": "NEEDS_MINIMAL_E2_150_INNER_OOF_RECONSTRUCTION",
+  "scientific_result_created": false,
+  "selected_sequence_expert": "E2_150",
+  "sequence_complementarity_parent": {
+    "audit_sha256": "3e9ab47c86e6d81634044d53ea1a2d1e18a6d2d055dc9866026923255bbdea25",
+    "lock_file_sha256": "619348e1dc37d110dcaf42de3933d3553c853df95636c30ea21ed45e34d27c15",
+    "lock_payload_sha256": "c749fef9a17af0d8b1f01d856c40df61f4e65d9c9dbe055613bb6d4022b71a1d",
+    "selected_sequence_expert": "E2_150"
+  },
+  "stage": "attempt5_asymmetric_fusion_readiness_v1",
+  "stage5a1_lock": {
+    "path": "locks/stage5a_sequence_peft_v1/STAGE5A_FROZEN_SCREEN_EXECUTION_LOCK_v1.0.json",
+    "sha256": "9b2bf8b43d9236a910f141e01458853856c6d215d10c1a101960dd320224ff7b"
+  },
+  "stage5a_candidate_artifacts_scanned": 344,
+  "stage5a_source_hits": 208,
+  "status": "PASS",
+  "t4_inner_state_ready": true,
+  "version": "1.0.0"
+}

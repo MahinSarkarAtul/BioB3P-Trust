@@ -1,0 +1,19 @@
+{
+  "antithetic_pair": 3,
+  "block": "shapley_path",
+  "block_key": "path_06",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_10/folds/seed_0101/fold_01/subblocks/shapley_path__path_06.csv",
+  "data_sha256": "c3ea87d9fe6da74128afdd7f01dc6f8f54cd4f6eeadedd272e6a04675a6978c8",
+  "elapsed_seconds": 462.74759125709534,
+  "evidence_tier": "CORE_25_FOLD+FAITH_5_SEED+DONOR_TARGETED+SHAPLEY_TARGETED",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "bfb619b550f3cb041ca248bccec9689efca3d03658d791c562a7de4937d15c15",
+  "path_index": 6,
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 180,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.10",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "106960de8facf086b7d56995bf01942839d48b6d4f4263a8538281bceca41f00",
+  "version": "1.1.10"
+}

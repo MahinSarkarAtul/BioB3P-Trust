@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "protected_test_read": false,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "max_epochs": 40,
+  "patience": 6,
+  "experiments": {
+    "attention": {
+      "runs": 15,
+      "mean": {
+        "mcc": 0.49205160364417994,
+        "auprc": 0.525701747920017,
+        "auroc": 0.9031194753135318,
+        "balanced_accuracy": 0.7146672174063933,
+        "sensitivity": 0.44668940039784033,
+        "specificity": 0.9826450344149458,
+        "f1": 0.49511033023415163,
+        "threshold": 0.8983333333333332
+      },
+      "sd": {
+        "mcc": 0.04598092169812609,
+        "auprc": 0.03598693604784444,
+        "auroc": 0.010471970023213895,
+        "balanced_accuracy": 0.048473910525898556,
+        "sensitivity": 0.10741757048813337,
+        "specificity": 0.012656731855647885,
+        "f1": 0.056047123048187916,
+        "threshold": 0.06791977059807579
+      }
+    },
+    "bigru": {
+      "runs": 15,
+      "mean": {
+        "mcc": 0.5109139475925735,
+        "auprc": 0.5680124506877503,
+        "auroc": 0.909678548645742,
+        "balanced_accuracy": 0.7287935027801039,
+        "sensitivity": 0.47607274793975557,
+        "specificity": 0.9815142576204522,
+        "f1": 0.5185120585987552,
+        "threshold": 0.9039999999999997
+      },
+      "sd": {
+        "mcc": 0.06212754962793358,
+        "auprc": 0.03945149398178507,
+        "auroc": 0.013917130804725378,
+        "balanced_accuracy": 0.04024816757904694,
+        "sensitivity": 0.09004406757858108,
+        "specificity": 0.014205819164424843,
+        "f1": 0.0601702550484267,
+        "threshold": 0.054746167511003536
+      }
+    }
+  },
+  "notes": [
+    "Frozen ESM2 residue embeddings only.",
+    "No PhysChem fusion in Stage 3.",
+    "Weighted BCE uses only the active training partition.",
+    "Inner OOF probabilities select the MCC threshold.",
+    "Median inner best epoch is used for outer-training refit.",
+    "Protected B3BPFN test set is not parsed.",
+    "Attention weights are not treated as causal explanations."
+  ]
+}

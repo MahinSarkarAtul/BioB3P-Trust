@@ -1,0 +1,68 @@
+{
+  "asset_count": 15,
+  "assets": {
+    "CPP_CHALLENGE_ASSOCIATIONS.json": {
+      "bytes": 290,
+      "sha256": "b81c45eda4fea171924998d32cc4fa682d227bdfe43a05a31a47dc3d81f53ed6"
+    },
+    "FIG_CPP_CHALLENGE_MARGIN_BY_CATEGORY.pdf": {
+      "bytes": 13489,
+      "sha256": "184361f652455845b92ab1e2b80440be1d597f5c13b285a4bca114d7562a3463"
+    },
+    "FIG_CPP_CHALLENGE_MARGIN_BY_CATEGORY.png": {
+      "bytes": 175360,
+      "sha256": "5a6f0da70faaeed8dee3b7c2e8df88d050859688a1611ebe3773f1f45c25fc15"
+    },
+    "FIG_CPP_CHALLENGE_MARGIN_BY_CATEGORY.svg": {
+      "bytes": 30568,
+      "sha256": "895b1bde3e91a65bc31db870ed2d99336b26e00bbcf556ada0a0c8044e4ec992"
+    },
+    "FIG_CPP_CHALLENGE_PREDICTED_POSITIVE_FRACTION.pdf": {
+      "bytes": 12694,
+      "sha256": "502f43ad6a1bb33fa6b0f90215d8dbbd7c5fd20925aee6d98dfa7e0e8161eff4"
+    },
+    "FIG_CPP_CHALLENGE_PREDICTED_POSITIVE_FRACTION.png": {
+      "bytes": 161903,
+      "sha256": "535cf9128b5e77036aebdffed906bbf4d9cdd7d74484320aaeac58b33af02b6a"
+    },
+    "FIG_CPP_CHALLENGE_PREDICTED_POSITIVE_FRACTION.svg": {
+      "bytes": 25853,
+      "sha256": "b7ceb0268684873ebc7d40ea106483625c288ef129c0233a89c96adef7eab3a8"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_BY_CATEGORY.pdf": {
+      "bytes": 13034,
+      "sha256": "c12f3fc4d2a1249a60085ed37100e9b1d15c0d10c1cd3b5d63c7c6ca1ffdcc2c"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_BY_CATEGORY.png": {
+      "bytes": 202040,
+      "sha256": "844bf22a475c5206667b459dab2152fb46741c07f5dc3408d52c33accc5e7328"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_BY_CATEGORY.svg": {
+      "bytes": 31371,
+      "sha256": "96b2524604af92c4892465020fdd2a7856f49e448d331c93b79580f1f9846413"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_VS_SUPPORT.pdf": {
+      "bytes": 32444,
+      "sha256": "f11f03dd35ec1b9fdc3429f44ea6bb6dfdc65f0917b579502dd0c348b875b592"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_VS_SUPPORT.png": {
+      "bytes": 1268423,
+      "sha256": "f92b8158b3fe28bb618575e72378709f21cf344010570e52189e09fef90ac26c"
+    },
+    "FIG_CPP_CHALLENGE_PROBABILITY_VS_SUPPORT.svg": {
+      "bytes": 188443,
+      "sha256": "c092f82f6eaab39e22a81e70d50a1384e97f54276ff6978bad1a908914dc7959"
+    },
+    "TABLE_CPP_CHALLENGE_PRIMARY_SUMMARY.csv": {
+      "bytes": 562,
+      "sha256": "a6dcf582d6a879507ef0570f4a961f60e15d6840512bd7fed9806036ec3d2630"
+    },
+    "TABLE_CPP_CHALLENGE_SUPPORT_STRATA.csv": {
+      "bytes": 1231,
+      "sha256": "323df58e7be2ff11658f959da4b3e9936d0d6078d8a8543d0e84f0f88e48f89b"
+    }
+  },
+  "figures": "PNG 600 DPI + vector PDF + SVG",
+  "protected_benchmark_accessed": false,
+  "stage": "attempt5_deployment_cpp_challenge_v1"
+}

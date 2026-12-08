@@ -1,0 +1,17 @@
+{
+  "block": "family",
+  "block_key": "CTDD",
+  "data_relative_path": "results/attempt5_xai_faithfulness_v1_1/primary_crossfitted_v1_1_9/folds/seed_0101/fold_01/subblocks/family__CTDD.csv",
+  "data_sha256": "1c9585cf806081e56c56c2b3956cebf65601cf07d8905ccc44875392330e6cbb",
+  "elapsed_seconds": 37.956058740615845,
+  "evidence_tier": "FIVE_SEED_EXPENSIVE_AUDIT",
+  "execution_model": "historical_low_memory",
+  "fingerprint": "0cbcb69d5ddf9307f4f2673d3465b98690fb4b164a2feb4969d0bd175c4fd23b",
+  "predictive_model_changed": false,
+  "protected_benchmark_accessed": false,
+  "rows": 144,
+  "stage": "ATTEMPT5_XAI_PRIMARY_CROSSFITTED_v1.1.9",
+  "status": "PASS",
+  "subblock_audit_payload_sha256": "e2b4f0ab0b207526dfcbf5701082f0466925d22d6d935eda2ba227688ce587f7",
+  "version": "1.1.9"
+}

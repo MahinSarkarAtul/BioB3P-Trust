@@ -1,0 +1,12 @@
+{
+  "base_trainable_parameters": 0,
+  "best_cal_auprc": 0.3301645534309551,
+  "best_epoch": 7,
+  "execution_lock_sha256": "8aa4119a27b96c839f7771b92981e869574b5f4a937c864041f7f87242fdef33",
+  "inner_fold": 1,
+  "inner_signature": "d3d83c82c6799308098c5efc8383f4fc6609223e6640e4492cc90ca30698e12c",
+  "n_cal": 570,
+  "n_fit": 3227,
+  "n_val": 1899,
+  "protected_test_loaded": false
+}

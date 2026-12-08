@@ -1,0 +1,13 @@
+{
+  "figure_standard": {
+    "bold_text": true,
+    "raster": "PNG 600 dpi",
+    "vector": "PDF + SVG"
+  },
+  "figures_dir": "/home/mahin/BioB3P_Trust/reports/stage4c_tabpfn3_modern_v1/figures_600dpi",
+  "protected_test_loaded": false,
+  "screen_winner_by_locked_rule": "M0",
+  "stage": "4C",
+  "status": "PASS",
+  "tables_dir": "/home/mahin/BioB3P_Trust/reports/stage4c_tabpfn3_modern_v1/tables"
+}
